@@ -6,7 +6,7 @@ import path from 'node:path';
 const ROOT = path.dirname(path.dirname(new URL(import.meta.url).pathname));
 const args = Object.fromEntries(process.argv.slice(2).map((a) => { const [k, v] = a.replace(/^--/, '').split('='); return [k, v ?? '1']; }));
 const CHECK = path.join(ROOT, args.check || 'check.json');
-const MAX_PER_CHANNEL = parseInt(args.max || '5', 10);
+const MAX_PER_CHANNEL = parseInt(args.max || '1', 10);
 
 const items = JSON.parse(fs.readFileSync(path.join(ROOT, 'items-zh.json'), 'utf8'));
 const check = JSON.parse(fs.readFileSync(CHECK, 'utf8'));
@@ -89,7 +89,16 @@ for (const it of items) {
 const order = { cctv: 0, satellite: 1, local: 2, hktw: 3, '影视剧场': 4, '体育': 5, '音乐': 6, '少儿': 7, '新闻财经': 8, '戏曲曲艺': 9, '广播': 10, other: 11 };
 const cctvNo = (n) => { const m = n.match(/^CCTV(\d+)/); return m ? Number(m[1]) : 99; };
 const list = [...channels.values()].sort((a, b) => (order[a.group] - order[b.group]) || (a.group === 'cctv' ? cctvNo(a.name) - cctvNo(b.name) : a.name.localeCompare(b.name, 'zh')));
-const score = (u) => (/hwltc\.tv\.cdn\.zj\.chinamobile\.com/.test(u) ? 10 : 0) + (/^https:/.test(u) ? 2 : 0) + (/\.m3u8/i.test(u) ? 1 : 0);
+const score = (u) => {
+  let s = 0;
+  if (/hwltc\.tv\.cdn\.zj\.chinamobile\.com/.test(u)) s += 1000;
+  else if (/chinamobile\.com/.test(u)) s += 300;
+  if (/^https:/.test(u)) s += 20;
+  if (/\.m3u8/i.test(u)) s += 10;
+  const ms = (check.results[u] && check.results[u].ms) || 0;
+  s -= Math.min(20, ms / 400);
+  return s;
+};
 for (const ch of list) ch.urls = [...new Set(ch.urls)].sort((a, b) => score(b) - score(a)).slice(0, MAX_PER_CHANNEL);
 
 function render(chs) {

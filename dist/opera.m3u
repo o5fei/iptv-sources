@@ -1,1 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="安徽戏曲广播动听995" tvg-logo="https://pic.qtfm.cn/2020/0110/20200110041347.jpeg" group-title="戏曲曲艺",安徽戏曲广播动听995
+https://satellitepull.cnr.cn/live/wxahxqgb/playlist.m3u8
+#EXTINF:-1 tvg-name="潮州戏曲广播FM1031" group-title="戏曲曲艺",潮州戏曲广播FM1031
+http://ls.qingting.fm/live/4595.m3u8
+#EXTINF:-1 tvg-name="河南戏曲广播" tvg-logo="https://cmsres.dianzhenkeji.com/files/images/2017/06/23/1498188274587475.png" group-title="戏曲曲艺",河南戏曲广播
+https://satellitepull.cnr.cn/live/wxhnxqgb/playlist.m3u8
