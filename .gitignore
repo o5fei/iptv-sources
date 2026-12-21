@@ -1,0 +1,5 @@
+raw/
+items-*.json
+check-*.json
+check.log
+node_modules/

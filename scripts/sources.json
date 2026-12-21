@@ -1,0 +1,15 @@
+[
+  { "repo": "Yonsm/IPTV", "include": ".*" },
+  { "repo": "imDazui/Tvlist-awesome-m3u-m3u8", "include": "(浙江|移动|CCTV|央视|卫视|全国|综合|中国广电|4K|国内|港澳|台湾|香港|凤凰)" },
+  { "repo": "vbskycn/iptv", "include": ".*" },
+  { "repo": "fanmingming/live", "include": "tv/m3u/(index|ipv6|itv)\\.m3u$" },
+  { "repo": "suxuang/myIPTV", "include": "(ipv4|ipv6|移动IPTV|APTV).*\\.m3u$" },
+  { "repo": "ssili126/tv", "include": ".*" },
+  { "repo": "Kimentanm/aptv", "include": "m3u/.*" },
+  { "repo": "hujingguang/ChinaIPTV", "include": "(cnTV|grouped|Global|HongKong|TaiWan|Macao)" },
+  { "repo": "iptv-org/iptv", "include": "streams/(cn|hk|tw|mo)\\.m3u$" },
+  { "repo": "qwerttvv/Beijing-IPTV", "include": ".*" },
+  { "repo": "Meroser/IPTV", "include": ".*" },
+  { "repo": "ngo5/IPTV", "include": ".*" },
+  { "repo": "nanxunzlq/iptv", "include": "\\.m3u$" }
+]
