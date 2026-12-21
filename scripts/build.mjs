@@ -10,7 +10,13 @@ const MAX_PER_CHANNEL = parseInt(args.max || '5', 10);
 
 const items = JSON.parse(fs.readFileSync(path.join(ROOT, 'items-zh.json'), 'utf8'));
 const check = JSON.parse(fs.readFileSync(CHECK, 'utf8'));
+try { const rt = JSON.parse(fs.readFileSync(path.join(ROOT, args.retry || 'check-retry.json'), 'utf8')); for (const [u, r] of Object.entries(rt.results)) { if (r.ok && !(check.results[u] && check.results[u].ok)) check.results[u] = r; } } catch {}
 const okUrls = new Set(Object.entries(check.results).filter(([, r]) => r.ok).map(([u]) => u));
+let v2ok = null;
+try {
+  const v2 = JSON.parse(fs.readFileSync(path.join(ROOT, args.v2 || 'verify2.json'), 'utf8'));
+  v2ok = new Set(Object.entries(v2.results).filter(([, r]) => r.ok).map(([u]) => u));
+} catch {}
 const dropHosts = new Set(check.hostsDead || []);
 
 // ---------- 频道名归一化 ----------
@@ -27,12 +33,13 @@ const CCT_ALIAS = [
   [/央视农业农村|央视农业|中央电视台农业农村/, 'CCTV17'],
 ];
 const NOISE = /(超高清|超清|高清|标清|蓝光|原画|测试|备用|线路\d+|直播|HD|FHD|UHD|4K|8K|1080P|720P|576P|\d{3,4}[xX*]\d{3,4}|\(.*?\)|（.*?）|\[.*?\]|【.*?】)/g;
+const CJK_NUM = '[\\u4e00-\\u9fff]';
 
 function coreName(raw) {
-  let s = (raw || '').trim();
+  let s = (raw || '').trim().replace(/(\d)\s*-(?=\s*[\d\u4e00-\u9fff])/g, '$1');
   for (const [re, to] of CCT_ALIAS) { if (re.test(s)) { s = to; break; } }
-  const m = s.match(/CCTV[\s-]?(\d{1,2})(\+)?/i);
-  if (m) return `CCTV${m[1]}${m[2] ? '+' : ''}`;
+  const m = s.match(/CCTV[\s-]?(\d{1,2})(\+)?(?![\d.])/i);
+  if (m) return `CCTV${Number(m[1])}${m[2] ? '+' : ''}`;
   s = s.replace(NOISE, '').replace(/[\s\-_.·:：]/g, '').trim();
   return s;
 }
@@ -45,17 +52,32 @@ function classify(name) {
   if (/卫视$/.test(name)) return 'satellite';
   if (HK_RE.test(name)) return 'hktw';
   if (LOCAL_RE.test(name)) return 'local';
+  for (const [re, g] of MISC_RULES) if (re.test(name)) return g;
   return 'other';
 }
-const GROUP_TITLE = { cctv: '央视', satellite: '卫视', local: '地方台', hktw: '港澳台', other: '其他' };
+const GROUP_TITLE = { cctv: '央视', satellite: '卫视', local: '地方台', hktw: '港澳台', '影视剧场': '影视剧场', '体育': '体育', '音乐': '音乐', '少儿': '少儿', '新闻财经': '新闻财经', '戏曲曲艺': '戏曲曲艺', '广播': '广播', other: '其他' };
+const SLUG = { cctv: 'cctv', satellite: 'satellite', local: 'local', hktw: 'hktw', '影视剧场': 'movie', '体育': 'sports', '音乐': 'music', '少儿': 'kids', '新闻财经': 'news', '戏曲曲艺': 'opera', '广播': 'radio', other: 'other' };
+
+
+const MISC_RULES = [
+  [/影视|电影|剧场|剧集|电视剧|纪录片|动漫|综艺|短剧|影院|院线/, '影视剧场'],
+  [/体育|足球|篮球|NBA|英超|赛事|赛车|奥运/, '体育'],
+  [/音乐|金曲|演唱会|MV|舞曲|DJ|音悦/, '音乐'],
+  [/少儿|卡通|动漫|动画|儿童|幼教|玩具|动漫/, '少儿'],
+  [/新闻|资讯|财经|证券|经济/, '新闻财经'],
+  [/戏曲|越剧|京剧|豫剧|黄梅戏|相声/, '戏曲曲艺'],
+  [/广播|FM|之声|电台/, '广播'],
+];
 
 // ---------- 聚合 ----------
 const channels = new Map();
 let usable = 0;
 for (const it of items) {
   if (!okUrls.has(it.url)) continue;
+  if (v2ok && check.results[it.url].kind === 'm3u8' && !v2ok.has(it.url)) continue;
   const name = coreName(it.name);
   if (!name) continue;
+  if (/\/audio\/|_audio\/|audio\.m3u8/i.test(it.url)) continue;
   usable++;
   if (!channels.has(name)) channels.set(name, { name, group: classify(name), logos: new Set(), ids: new Set(), urls: [] });
   const ch = channels.get(name);
@@ -64,9 +86,11 @@ for (const it of items) {
   if (!ch.urls.includes(it.url)) ch.urls.push(it.url);
 }
 
-const order = { cctv: 0, satellite: 1, local: 2, hktw: 3, other: 4 };
-const list = [...channels.values()].sort((a, b) => (order[a.group] - order[b.group]) || a.name.localeCompare(b.name, 'zh'));
-for (const ch of list) ch.urls = ch.urls.slice(0, MAX_PER_CHANNEL);
+const order = { cctv: 0, satellite: 1, local: 2, hktw: 3, '影视剧场': 4, '体育': 5, '音乐': 6, '少儿': 7, '新闻财经': 8, '戏曲曲艺': 9, '广播': 10, other: 11 };
+const cctvNo = (n) => { const m = n.match(/^CCTV(\d+)/); return m ? Number(m[1]) : 99; };
+const list = [...channels.values()].sort((a, b) => (order[a.group] - order[b.group]) || (a.group === 'cctv' ? cctvNo(a.name) - cctvNo(b.name) : a.name.localeCompare(b.name, 'zh')));
+const score = (u) => (/hwltc\.tv\.cdn\.zj\.chinamobile\.com/.test(u) ? 10 : 0) + (/^https:/.test(u) ? 2 : 0) + (/\.m3u8/i.test(u) ? 1 : 0);
+for (const ch of list) ch.urls = [...new Set(ch.urls)].sort((a, b) => score(b) - score(a)).slice(0, MAX_PER_CHANNEL);
 
 function render(chs) {
   const lines = ['#EXTM3U'];
@@ -85,7 +109,7 @@ function render(chs) {
 const OUT = path.join(ROOT, 'dist');
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, 'all.m3u'), render(list));
-for (const g of Object.keys(GROUP_TITLE)) fs.writeFileSync(path.join(OUT, `${g}.m3u`), render(list.filter((c) => c.group === g)));
+for (const g of Object.keys(GROUP_TITLE)) fs.writeFileSync(path.join(OUT, `${SLUG[g]}.m3u`), render(list.filter((c) => c.group === g)));
 
 const stats = {
   generated_at: new Date().toISOString(),

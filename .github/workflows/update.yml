@@ -24,8 +24,14 @@ jobs:
         run: node scripts/parse.mjs
       - name: check
         run: node scripts/check.mjs --concurrency=600 --hostlimit=10 --timeout=6000 --out=check.json
+      - name: retry
+        run: node scripts/retry.mjs --check=check.json --out=check-retry.json --concurrency=150 --timeout=12000
+      - name: merge
+        run: node scripts/merge.mjs
+      - name: verify2
+        run: node scripts/verify2.mjs --check=check-merged.json --out=verify2.json
       - name: build
-        run: node scripts/build.mjs --check=check.json
+        run: node scripts/build.mjs --check=check-merged.json --v2=verify2.json
       - name: commit
         run: |
           git config user.name "github-actions[bot]"

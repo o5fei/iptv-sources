@@ -1,5 +1,6 @@
 raw/
 items-*.json
-check-*.json
+check*.json
+verify2*.json
 check.log
 node_modules/
