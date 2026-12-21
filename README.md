@@ -1,31 +1,31 @@
 # iptv-sources
 
-多源聚合的中文 IPTV 直播源。脚本每天自动抓取公开仓库的 M3U 列表，逐条探测可用性，按频道去重后生成可直接导入 TiviMate / Kodi / PotPlayer 的播放列表。
+多源聚合的中文 IPTV 直播源。脚本抓取公开仓库的 M3U 列表，逐条探测可用性，按频道归一化去重，每个频道保留一条最稳的线路，生成可直接导入 TiviMate / Kodi / PotPlayer 的播放列表。
 
 ## 直接使用
 
 全部列表：`https://raw.githubusercontent.com/o5fei/iptv-sources/main/dist/all.m3u`
 
-TiviMate 里选“添加节目列表”，填上面任一地址即可，每天自动更新。
+TiviMate 里选“添加节目列表”，填上面的地址即可；更新时重新加载列表就会拿到最新内容。
 
 ## 当前规模
 
-生成时间：2026-12-21T03:55:00.532Z，候选 41837 条（实测 14783 条，其余为主机熔断或静态过滤），通过 1963 条可用线路，覆盖 1468 个频道。
+生成时间：2026-12-21T04:55:04.773Z，候选通过 1963 条，最终 1468 个频道各保留 1 条线路。
 
-| 分组 | 文件 | 频道数 | 线路数 |
-| --- | --- | --- | --- |
-| 央视 | `dist/cctv.m3u` | 24 | 34 |
-| 卫视 | `dist/satellite.m3u` | 39 | 157 |
-| 地方台 | `dist/local.m3u` | 214 | 294 |
-| 港澳台 | `dist/hktw.m3u` | 37 | 45 |
-| 影视剧场 | `dist/影视剧场.m3u` | 78 | 82 |
-| 体育 | `dist/体育.m3u` | 13 | 14 |
-| 音乐 | `dist/音乐.m3u` | 69 | 96 |
-| 少儿 | `dist/少儿.m3u` | 17 | 22 |
-| 新闻财经 | `dist/新闻财经.m3u` | 145 | 193 |
-| 戏曲曲艺 | `dist/戏曲曲艺.m3u` | 3 | 6 |
-| 广播 | `dist/广播.m3u` | 233 | 323 |
-| 其他 | `dist/other.m3u` | 596 | 686 |
+| 分组 | 文件 | 频道数 |
+| --- | --- | --- |
+| 央视 | `dist/cctv.m3u` | 24 |
+| 卫视 | `dist/satellite.m3u` | 39 |
+| 地方台 | `dist/local.m3u` | 214 |
+| 港澳台 | `dist/hktw.m3u` | 37 |
+| 影视剧场 | `dist/movie.m3u` | 78 |
+| 体育 | `dist/sports.m3u` | 13 |
+| 音乐 | `dist/music.m3u` | 69 |
+| 少儿 | `dist/kids.m3u` | 17 |
+| 新闻财经 | `dist/news.m3u` | 145 |
+| 戏曲曲艺 | `dist/opera.m3u` | 3 |
+| 广播 | `dist/radio.m3u` | 233 |
+| 其他 | `dist/other.m3u` | 596 |
 
 ## 说明
 
@@ -47,7 +47,7 @@ scripts/merge.mjs      合并两轮探测结果
 scripts/verify2.mjs    二级验证 m3u8 子列表与分片
 scripts/build.mjs      频道归一化 + 去重 + 分组，生成 dist/
 dist/stats.json        最近一次生成的统计
-.github/workflows/update.yml  每天 UTC 18:00（北京时间 02:00）自动更新
+.github/workflows/update.yml  仅手动触发（workflow_dispatch）
 ```
 
 本地运行：
