@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="湖南湘潭新闻综合" tvg-country="CN" group-title="综合",湖南湘潭新闻综合
+http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8?zhund
+#EXTINF:-1 tvg-name="湘潭新闻综合" tvg-id="湘潭新闻综合频道" tvg-logo="http://tv.haoqu99.com/d/file/2016/0928/130c1fe3c0165a7cad1f0bf2a12229cd.jpg" tvg-country="CN" group-title="综合",湘潭新闻综合
+http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8

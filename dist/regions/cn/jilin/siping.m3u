@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="四平新闻综合" tvg-country="CN" group-title="综合",四平新闻综合
+https://stream2.jlntv.cn/sptv/sd/live.m3u8
+#EXTINF:-1 tvg-name="双辽" tvg-id="双辽" tvg-logo="https://tb.zbds.top/logo/双辽.png" tvg-country="CN" group-title="纪录",双辽
+http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild

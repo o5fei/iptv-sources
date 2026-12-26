@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="BRTV Kaku Childrens Channel" tvg-id="BRTVKakuChildrensChannel.cn@SD" tvg-country="CN" group-title="地方台·北京",BRTV Kaku Childrens Channel
+http://221.120.140.115:8000/play/a01f
+#EXTINF:-1 tvg-name="NBTV-1" tvg-id="NBTV-1" tvg-logo="https://live.fanmingming.cn/tv/NBTV1.png" tvg-country="CN" group-title="地方台·北京",NBTV-1
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235593/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="NBTV-2" tvg-id="NBTV-2" tvg-logo="https://live.fanmingming.cn/tv/NBTV2.png" tvg-country="CN" group-title="地方台·北京",NBTV-2
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235608/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="NBTV-3" tvg-id="NBTV-3" tvg-logo="https://live.fanmingming.cn/tv/NBTV3.png" tvg-country="CN" group-title="地方台·北京",NBTV-3
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235612/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="NBTV-4" tvg-id="NBTV-4" tvg-logo="https://live.fanmingming.cn/tv/NBTV4.png" tvg-country="CN" group-title="地方台·北京",NBTV-4
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235597/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="卡酷动画" tvg-country="CN" group-title="地方台·北京",卡酷动画
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228375/42613213.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="卡酷少儿" tvg-id="卡酷少儿" tvg-logo="https://live.fanmingming.cn/tv/卡酷少儿.png" tvg-country="CN" group-title="地方台·北京",卡酷少儿
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228375/1/index.m3u8?fmt=ts2hls

@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="梨园" tvg-id="梨园" tvg-logo="https://www.xn--rgv465a.top/tvlogo/梨园.png" tvg-country="CN" group-title="地方台·河南",梨园
+https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549
+#EXTINF:-1 tvg-name="安阳新闻综合" tvg-country="CN" group-title="地方台·河南",安阳新闻综合
+http://zhpull.dxhmt.cn:80/anyang/7e3b40563af54e2f9f48e2c67c5d9fab/playlist.m3u8
+#EXTINF:-1 tvg-name="安阳科教" tvg-country="CN" group-title="地方台·河南",安阳科教
+http://zhpull.dxhmt.cn:80/anyang/24edb37167474b17948c6fbaf09890b8/playlist.m3u8
+#EXTINF:-1 tvg-name="焦作公共" tvg-id="焦作公共频道" tvg-logo="http://tv.haoqu99.com/d/file/2018/0121/small42d5a4e950d55b0ac14cfe7bb749aac61516503566.jpg" tvg-country="CN" group-title="地方台·河南",焦作公共
+http://zhpull.dxhmt.cn/jiaozuo/29b65b69130c4ef1a3283cc7b913da05/playlist.m3u8
+#EXTINF:-1 tvg-name="焦作新闻综合" tvg-id="焦作新闻综合频道" tvg-logo="http://tv.haoqu99.com/d/file/2018/0121/small3bfaba9eb8cbcba34fca856b738d8b981516502348.jpg" tvg-country="CN" group-title="地方台·河南",焦作新闻综合
+http://zhpull.dxhmt.cn/jiaozuo/b75a92c9503e47cf9e89f7ff247b65f2/playlist.m3u8
+#EXTINF:-1 tvg-name="焦作综合" tvg-country="CN" group-title="地方台·河南",焦作综合
+http://zhpull.dxhmt.cn/jiaozuo/b75a92c9503e47cf9e89f7ff247b65f2/playlist.m3u8?zhend
+#EXTINF:-1 tvg-name="河南新野综合" tvg-country="CN" group-title="地方台·河南",河南新野综合
+http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8
+#EXTINF:-1 tvg-name="新野综合" tvg-id="新野综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/新野综合.png" tvg-country="CN" group-title="地方台·河南",新野综合
+http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8?zhend?
+#EXTINF:-1 tvg-name="永城综合" tvg-id="永城综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/永城综合.png" tvg-country="CN" group-title="地方台·河南",永城综合
+http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8
+#EXTINF:-1 tvg-name="延津综合" tvg-country="CN" group-title="地方台·河南",延津综合
+http://tvpull.dxhmt.cn:9081/tv/10726-1.m3u8
+#EXTINF:-1 tvg-name="河南上街电视台" tvg-country="CN" group-title="地方台·河南",河南上街电视台
+http://tvpull.dxhmt.cn:9081/tv/10106-1.m3u8
+#EXTINF:-1 tvg-name="荥阳综合" tvg-id="荥阳综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/荥阳综合.png" tvg-country="CN" group-title="地方台·河南",荥阳综合
+http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8

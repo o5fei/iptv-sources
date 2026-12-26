@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Al-Bahjah TV" tvg-id="AlBahjahTV.id@SD" tvg-country="ID" group-title="海外·印度尼西亚",Al-Bahjah TV
+http://202.150.161.117:8000/play/AlBahjahTV
+#EXTINF:-1 tvg-name="Bandung TV" tvg-id="BandungTV.id@SD" tvg-country="ID" group-title="海外·印度尼西亚",Bandung TV
+http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
+#EXTINF:-1 tvg-name="Batam TV" tvg-id="BatamTV.id@SD" tvg-country="ID" group-title="海外·印度尼西亚",Batam TV
+http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-name="Jawa Pos TV Jakarta" tvg-id="JawaPosTV.id@Jakarta" tvg-country="ID" group-title="海外·印度尼西亚",Jawa Pos TV Jakarta
+http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-name="Jek TV" tvg-id="JekTV.id@SD" tvg-country="ID" group-title="海外·印度尼西亚",Jek TV
+http://27.124.81.245:1935/jektv/myStream/playlist.m3u8
+#EXTINF:-1 tvg-name="JTV Kediri" tvg-id="JTV.id@Kediri" tvg-country="ID" group-title="海外·印度尼西亚",JTV Kediri
+http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-name="JTV Malang" tvg-id="JTV.id@Malang" tvg-country="ID" group-title="海外·印度尼西亚",JTV Malang
+http://122.248.43.242:1935/JTVMALANG/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-name="Nabawi TV" tvg-id="NabawiTV.id@SD" tvg-country="ID" group-title="海外·印度尼西亚",Nabawi TV
+http://202.150.161.117:8000/play/NabawiTV
+#EXTINF:-1 tvg-name="PONTV" tvg-id="PONTV.id@SD" tvg-country="ID" group-title="海外·印度尼西亚",PONTV
+http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-name="SMTV" tvg-id="SMTV.id@SD" tvg-country="ID" group-title="海外·印度尼西亚",SMTV
+http://122.248.43.242:1935/SMTV/_definst_/myStream/playlist.m3u8

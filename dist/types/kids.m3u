@@ -1,0 +1,197 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="CCTV14" tvg-country="CN" group-title="中国·央视",CCTV14
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228335/42329999.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="卡酷动画" tvg-country="CN" group-title="中国·北京",卡酷动画
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228375/42613213.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="卡酷少儿" tvg-id="卡酷少儿" tvg-logo="https://live.fanmingming.cn/tv/卡酷少儿.png" tvg-country="CN" group-title="中国·北京",卡酷少儿
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228375/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="黑龙江少儿" tvg-id="黑龙江少儿频道" tvg-logo="http://tv.haoqu99.com/d/file/2016/0623/20160623113127226.jpg" tvg-country="CN" group-title="中国·黑龙江·齐齐哈尔",黑龙江少儿
+https://idclive.hljtv.com:4430/live/hljse_hd.m3u8
+#EXTINF:-1 tvg-name="优漫卡通" tvg-id="优漫卡通" tvg-logo="https://live.fanmingming.cn/tv/优漫卡通.png" tvg-country="CN" group-title="中国·江苏",优漫卡通
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228378/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="浙江少儿" tvg-id="浙江少儿" tvg-logo="https://live.fanmingming.cn/tv/浙江少儿.png" tvg-country="CN" group-title="中国·浙江",浙江少儿
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233011/396328929.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="FZTV-4 Children 少儿" tvg-id="FZTVkids.cn" tvg-logo="https://i.imgur.com/J4WtNTX.png" tvg-country="CN" group-title="中国·福建·福州",FZTV-4 Children 少儿
+http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-id="金鹰卡通" tvg-logo="https://live.fanmingming.cn/tv/金鹰卡通.png" tvg-country="CN" group-title="中国·湖南",金鹰卡通
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228362/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-id="嘉佳卡通" tvg-logo="https://live.fanmingming.cn/tv/嘉佳卡通.png" tvg-country="CN" group-title="中国·广东",嘉佳卡通
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228593/59463357.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="Disney Channel Latin America" tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-country="AR" group-title="海外·阿根廷",Disney Channel Latin America
+http://190.14.10.19:16000/play/a06z/index.m3u8
+#EXTINF:-1 tvg-name="Disney Channel Latin America Center" tvg-id="DisneyChannelLatinAmerica.ar@Center" tvg-country="AR" group-title="海外·阿根廷",Disney Channel Latin America Center
+http://181.78.8.199:8000/play/a0dn/index.m3u8
+#EXTINF:-1 tvg-name="Disney Channel Latin America Mexico" tvg-id="DisneyChannelLatinAmerica.ar@Mexico" tvg-country="AR" group-title="海外·阿根廷",Disney Channel Latin America Mexico
+http://45.166.93.156:9999/play/a0f3/index.m3u8
+#EXTINF:-1 tvg-name="Disney Channel Latin America North" tvg-id="DisneyChannelLatinAmerica.ar@North" tvg-country="AR" group-title="海外·阿根廷",Disney Channel Latin America North
+http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
+#EXTINF:-1 tvg-name="Disney Jr. Latin America" tvg-id="DisneyJrLatinAmerica.ar@Panregional" tvg-country="AR" group-title="海外·阿根廷",Disney Jr. Latin America
+http://190.93.224.42/DISNEY-JR/index.m3u8
+#EXTINF:-1 tvg-name="Disney Jr. Latin America South" tvg-id="DisneyJrLatinAmerica.ar@South" tvg-country="AR" group-title="海外·阿根廷",Disney Jr. Latin America South
+http://45.185.163.75:8000/play/a016/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network Arabic" tvg-id="CartoonNetworkArabic.ae@SD" tvg-country="AE" group-title="海外·阿联酋",Cartoon Network Arabic
+http://149.100.11.252:8000/play/a056/index.m3u8
+#EXTINF:-1 tvg-name="Nick Jr. Arabia" tvg-id="NickJrArabia.ae@SD" tvg-country="AE" group-title="海外·阿联酋",Nick Jr. Arabia
+http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
+#EXTINF:-1 tvg-name="Nickelodeon Arabia" tvg-id="NickelodeonArabia.ae@SD" tvg-country="AE" group-title="海外·阿联酋",Nickelodeon Arabia
+http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
+#EXTINF:-1 tvg-name="Nicktoons Arabia" tvg-id="NicktoonsArabia.ae@SD" tvg-country="AE" group-title="海外·阿联酋",Nicktoons Arabia
+http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
+#EXTINF:-1 tvg-name="波兰Disney Channel" tvg-id="DisneyChannel.pl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="PL" group-title="海外·波兰",波兰Disney Channel
+http://185.227.34.179:8080/disney-channel-hd/index.m3u8
+#EXTINF:-1 tvg-name="波兰Nickelodeon" tvg-id="Nickelodeon.pl@SD" tvg-country="PL" group-title="海外·波兰",波兰Nickelodeon
+http://edge02.cdn.omxx.net/live/pl/pl/nickelodeon/nickelodeon/index.m3u8
+#EXTINF:-1 tvg-name="Disney XD Ⓢ" tvg-id="DisneyXD.pl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg" tvg-country="PL" group-title="海外·波兰",Disney XD Ⓢ
+http://185.227.34.179:8080/disney-xd/index.m3u8
+#EXTINF:-1 tvg-name="Baby Time" tvg-id="BabyTime.ru@SD" tvg-country="RU" group-title="海外·俄罗斯",Baby Time
+http://178.134.1.158:8081/babytime/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Classics" tvg-id="CartoonClassics.ru@SD" tvg-country="RU" group-title="海外·俄罗斯",Cartoon Classics
+http://88.218.242.237:8001/Cartoon_Classics
+#EXTINF:-1 tvg-name="法国Disney Channel" tvg-id="DisneyChannel.fr@SD" tvg-country="FR" group-title="海外·法国",法国Disney Channel
+http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8
+#EXTINF:-1 tvg-name="韩国EBS儿童" tvg-country="KR" group-title="海外·韩国",韩国EBS儿童
+http://ebsonairios.ebs.co.kr/ebsutablet500k/_definst_/tablet500k/chunklist_w1965791004.m3u8
+#EXTINF:-1 tvg-name="韩国EBS少儿" tvg-id="韩国EBS少儿" tvg-logo="https://live.fanmingming.cn/tv/韩国EBS少儿.png" tvg-country="KR" group-title="海外·韩国",韩国EBS少儿
+http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
+#EXTINF:-1 tvg-name="荷兰Nickelodeon" tvg-id="Nickelodeon.nl@HD" tvg-country="NL" group-title="海外·荷兰",荷兰Nickelodeon
+http://edge02.cdn.omxx.net/live/hu/hu/nickelodeon/nickelodeon/index.m3u8
+#EXTINF:-1 tvg-name="捷克Disney Channel" tvg-id="DisneyChannel.cz@SD" tvg-country="CZ" group-title="海外·捷克",捷克Disney Channel
+http://88.212.15.50/live/test_disney/playlist.m3u8
+#EXTINF:-1 tvg-name="捷克Disney Junior" tvg-id="DisneyJunior.cz@SD" tvg-country="CZ" group-title="海外·捷克",捷克Disney Junior
+http://88.212.15.50/live/test_disney_junior/playlist.m3u8
+#EXTINF:-1 tvg-name="捷克Nick Jr." tvg-id="NickJr.cz@SD" tvg-country="CZ" group-title="海外·捷克",捷克Nick Jr.
+http://88.212.15.50/live/test_nick_jr/playlist.m3u8
+#EXTINF:-1 tvg-name="捷克Nickelodeon" tvg-id="Nickelodeon.cz@SD" tvg-country="CZ" group-title="海外·捷克",捷克Nickelodeon
+http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="捷克Nicktoons" tvg-id="Nicktoons.cz@SD" tvg-country="CZ" group-title="海外·捷克",捷克Nicktoons
+http://88.212.15.50/live/test_nicktoons/playlist.m3u8
+#EXTINF:-1 tvg-name="罗马尼亚Nick Jr." tvg-id="NickJr.ro@SD" tvg-country="RO" group-title="海外·罗马尼亚",罗马尼亚Nick Jr.
+http://91.235.165.117:8001/play/a038/index.m3u8
+#EXTINF:-1 tvg-name="罗马尼亚Nickelodeon" tvg-id="Nickelodeon.ro@SD" tvg-country="RO" group-title="海外·罗马尼亚",罗马尼亚Nickelodeon
+http://91.235.165.117:8001/play/a05z/index.m3u8
+#EXTINF:-1 tvg-name="罗马尼亚Nicktoons" tvg-id="Nicktoons.ro@SD" tvg-country="RO" group-title="海外·罗马尼亚",罗马尼亚Nicktoons
+http://91.235.165.117:8001/play/a061/index.m3u8
+#EXTINF:-1 tvg-name="美国 KidsFlix" tvg-country="US" group-title="海外·美国",美国 KidsFlix
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50&amp;live=1&amp;app_bundle=com.plexapp.desktop
+#EXTINF:-1 tvg-name="美国Boomerang" tvg-id="Boomerang.us@SD" tvg-country="US" group-title="海外·美国",美国Boomerang
+http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+#EXTINF:-1 tvg-name="美国Cartoon Network" tvg-id="CartoonNetwork.us@East" tvg-country="US" group-title="海外·美国",美国Cartoon Network
+http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-name="美国Disney Channel" tvg-id="DisneyChannel.us@East" tvg-country="US" group-title="海外·美国",美国Disney Channel
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
+#EXTINF:-1 tvg-name="美国Disney Junior" tvg-id="DisneyJunior.us@East" tvg-country="US" group-title="海外·美国",美国Disney Junior
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
+#EXTINF:-1 tvg-name="美国Nick Jr." tvg-id="NickJr.us@East" tvg-country="US" group-title="海外·美国",美国Nick Jr.
+http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8
+#EXTINF:-1 tvg-name="美国Nickelodeon" tvg-id="Nickelodeon.us@East" tvg-country="US" group-title="海外·美国",美国Nickelodeon
+http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
+#EXTINF:-1 tvg-name="美国Nicktoons" tvg-id="Nicktoons.us@East" tvg-country="US" group-title="海外·美国",美国Nicktoons
+http://edge02.cdn.omxx.net/live/en/us/unit/nicktoons/index.m3u8
+#EXTINF:-1 tvg-name="BabyFirst Spanish" tvg-id="BabyFirst.us@Spanish" tvg-country="US" group-title="海外·美国",BabyFirst Spanish
+http://186.33.57.100:8000/play/a1i2/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network Latin America South Atlantic" tvg-id="CartoonNetworkLatinAmerica.us@SouthAtlantic" tvg-country="US" group-title="海外·美国",Cartoon Network Latin America South Atlantic
+http://158.172.217.18:8000/play/a03a/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network Latin America South Pacific" tvg-id="CartoonNetworkLatinAmerica.us@SouthPacific" tvg-country="US" group-title="海外·美国",Cartoon Network Latin America South Pacific
+http://45.167.1.138:8000/play/a00w
+#EXTINF:-1 tvg-name="Disney XD" tvg-id="DisneyXD.us@East" tvg-country="US" group-title="海外·美国",Disney XD
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
+#EXTINF:-1 tvg-name="HappyKids" tvg-id="HappyKids.us@SD" tvg-country="US" group-title="海外·美国",HappyKids
+https://mumbai-edge.smartplaytv.in/HappyKids/index.m3u8
+#EXTINF:-1 tvg-name="Nickelodeon Latin America" tvg-id="NickelodeonLatinAmerica.us@Panregional" tvg-country="US" group-title="海外·美国",Nickelodeon Latin America
+http://190.93.224.42/NICK/index.m3u8
+#EXTINF:-1 tvg-name="挪威Nickelodeon" tvg-id="Nickelodeon.no@SD" tvg-country="NO" group-title="海外·挪威",挪威Nickelodeon
+http://edge02.cdn.omxx.net/live/no/no/nickelodeon/nickelodeon_hd/index.m3u8
+#EXTINF:-1 tvg-name="瑞典Nickelodeon" tvg-id="Nickelodeon.se@SD" tvg-country="SE" group-title="海外·瑞典",瑞典Nickelodeon
+http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nickelodeon/index.m3u8
+#EXTINF:-1 tvg-name="土耳其Cartoon Network" tvg-id="CartoonNetwork.tr@SD" tvg-country="TR" group-title="海外·土耳其",土耳其Cartoon Network
+http://176.65.153.40:6002/play/a013/index.m3u8
+#EXTINF:-1 tvg-name="西班牙Nickelodeon" tvg-id="Nickelodeon.es@HD" tvg-country="ES" group-title="海外·西班牙",西班牙Nickelodeon
+http://edge02.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Disney Channel" tvg-id="DisneyChannel.hu@SD" tvg-country="HU" group-title="海外·匈牙利",匈牙利Disney Channel
+http://88.212.7.14/live/disney_channel_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Nick Jr." tvg-id="NickJr.hu@SD" tvg-country="HU" group-title="海外·匈牙利",匈牙利Nick Jr.
+http://88.212.7.14/live/nick_junior_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Nickelodeon" tvg-id="Nickelodeon.hu@SD" tvg-country="HU" group-title="海外·匈牙利",匈牙利Nickelodeon
+http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-name="匈牙利Nicktoons" tvg-id="Nicktoons.hu@SD" tvg-country="HU" group-title="海外·匈牙利",匈牙利Nicktoons
+http://88.212.7.14/live/nicktoons_hungary/index.m3u8
+#EXTINF:-1 tvg-name="TV2 Kids" tvg-id="TV2Kids.hu@SD" tvg-country="HU" group-title="海外·匈牙利",TV2 Kids
+http://88.212.7.14/live/tv2_kids/index.m3u8
+#EXTINF:-1 tvg-name="意大利Nick Jr." tvg-id="NickJr.it@SD" tvg-country="IT" group-title="海外·意大利",意大利Nick Jr.
+http://102.129.186.182:81/nick/index.m3u8
+#EXTINF:-1 tvg-name="意大利Nickelodeon" tvg-id="Nickelodeon.it@SD" tvg-country="IT" group-title="海外·意大利",意大利Nickelodeon
+http://edge02.cdn.omxx.net/live/it/it/unit/nickelodeon/index.m3u8
+#EXTINF:-1 tvg-name="英国Boomerang" tvg-id="Boomerang.uk@SD" tvg-country="GB" group-title="海外·英国",英国Boomerang
+http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
+#EXTINF:-1 tvg-name="英国Cartoon Network" tvg-id="CartoonNetwork.uk@SD" tvg-country="GB" group-title="海外·英国",英国Cartoon Network
+http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
+#EXTINF:-1 tvg-name="英国Nick Jr." tvg-id="NickJr.uk@SD" tvg-country="GB" group-title="海外·英国",英国Nick Jr.
+http://edge02.cdn.omxx.net/live/en/uk/unit/nick_jr/index.m3u8
+#EXTINF:-1 tvg-name="英国Nickelodeon" tvg-id="Nickelodeon.uk@SD" tvg-country="GB" group-title="海外·英国",英国Nickelodeon
+http://edge02.cdn.omxx.net/live/en/uk/unit/nickelodeon/index.m3u8
+#EXTINF:-1 tvg-name="BabyTV Latin America" tvg-id="BabyTV.uk@LatinAmerica" tvg-country="GB" group-title="海外·英国",BabyTV Latin America
+http://138.121.15.230:9002/BABY-TV/index.m3u8
+#EXTINF:-1 tvg-name="BabyTV MENA" tvg-id="BabyTV.uk@MENA" tvg-country="GB" group-title="海外·英国",BabyTV MENA
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
+#EXTINF:-1 tvg-name="BabyTV Netherlands" tvg-id="BabyTV.uk@Netherlands" tvg-country="GB" group-title="海外·英国",BabyTV Netherlands
+http://edge02.cdn.omxx.net/live/nl/nl/unit/baby_tv/index.m3u8
+#EXTINF:-1 tvg-name="BabyTV Spain" tvg-id="BabyTV.uk@Spain" tvg-country="GB" group-title="海外·英国",BabyTV Spain
+http://edge02.cdn.omxx.net/live/fr/fr/unit/baby_tv/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network CEE" tvg-id="CartoonNetworkCEE.uk@Hungary" tvg-country="GB" group-title="海外·英国",Cartoon Network CEE
+http://edge02.cdn.omxx.net/live/hu/hu/cartoon_network/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network CEE Bulgary" tvg-id="CartoonNetworkCEE.uk@Bulgary" tvg-country="GB" group-title="海外·英国",Cartoon Network CEE Bulgary
+http://213.91.179.28:8000/play/a08g
+#EXTINF:-1 tvg-name="Cartoon Network CEE Czech Republic" tvg-id="CartoonNetworkCEE.uk@CzechRepublic" tvg-country="GB" group-title="海外·英国",Cartoon Network CEE Czech Republic
+http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network CEE France" tvg-id="CartoonNetworkCEE.uk@France" tvg-country="GB" group-title="海外·英国",Cartoon Network CEE France
+http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network CEE Poland" tvg-id="CartoonNetworkCEE.uk@Poland" tvg-country="GB" group-title="海外·英国",Cartoon Network CEE Poland
+http://edge02.cdn.omxx.net/live/pl/pl/cartoon_network/cartoon_network_hd/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network CEE Ukraine" tvg-id="CartoonNetworkCEE.uk@Ukraine" tvg-country="GB" group-title="海外·英国",Cartoon Network CEE Ukraine
+http://45.132.87.69:8080/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network MENA" tvg-id="CartoonNetworkMENA.uk@SD" tvg-country="GB" group-title="海外·英国",Cartoon Network MENA
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network Western Europe Sweden" tvg-id="CartoonNetworkWesternEurope.uk@Sweden" tvg-country="GB" group-title="海外·英国",Cartoon Network Western Europe Sweden
+http://edge02.cdn.omxx.net/live/se/se/cartoon_network/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-name="Cartoonito" tvg-id="Cartoonito.uk@SD" tvg-country="GB" group-title="海外·英国",Cartoonito
+http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8
+#EXTINF:-1 tvg-name="Cartoonito CEE Bulgary" tvg-id="CartoonitoCEE.uk@Bulgary" tvg-country="GB" group-title="海外·英国",Cartoonito CEE Bulgary
+http://213.91.179.28:8000/play/a0c7
+#EXTINF:-1 tvg-name="Cartoonito CEE Czechia" tvg-id="CartoonitoCEE.uk@Czechia" tvg-country="GB" group-title="海外·英国",Cartoonito CEE Czechia
+http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="Cartoonito CEE Germany" tvg-id="CartoonitoCEE.uk@Germany" tvg-country="GB" group-title="海外·英国",Cartoonito CEE Germany
+http://edge02.cdn.omxx.net/live/de/de/unit/cartoonito/index.m3u8
+#EXTINF:-1 tvg-name="Cartoonito MENA" tvg-id="CartoonitoMENA.uk@SD" tvg-country="GB" group-title="海外·英国",Cartoonito MENA
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
+#EXTINF:-1 tvg-name="Cartoonito Western Europe Norway" tvg-id="CartoonitoWesternEurope.uk@Norway" tvg-country="GB" group-title="海外·英国",Cartoonito Western Europe Norway
+http://edge02.cdn.omxx.net/live/no/no/unit/cartoonito_hd/index.m3u8
+#EXTINF:-1 tvg-name="Disney Channel EMEA" tvg-id="DisneyChannelEMEA.uk@SD" tvg-country="GB" group-title="海外·英国",Disney Channel EMEA
+http://5.57.74.130/Disney/index.m3u8
+#EXTINF:-1 tvg-name="Disney Channel Scandinavia" tvg-id="DisneyChannelScandinavia.uk@SD" tvg-country="GB" group-title="海外·英国",Disney Channel Scandinavia
+http://edge02.cdn.omxx.net/live/se/se/disney/disney_channel/index.m3u8
+#EXTINF:-1 tvg-name="Moonbug Kids" tvg-id="MoonbugKids.uk@SD" tvg-country="GB" group-title="海外·英国",Moonbug Kids
+http://edge02.cdn.omxx.net/live/ar/ae/osn/moonbug_kids/index.m3u8
+#EXTINF:-1 tvg-name="Sky Kids" tvg-id="SkyKids.uk@SD" tvg-country="GB" group-title="海外·英国",Sky Kids
+http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
+#EXTINF:-1 tvg-name="Kids Street" tvg-country="INT" group-title="海外·国际",Kids Street
+http://181.78.121.15:8000/play/a00a/index.m3u8
+#EXTINF:-1 tvg-name="爱玩具" tvg-id="爱玩具" tvg-logo="https://live.fanmingming.cn/tv/爱玩具.png" tvg-country="CN" group-title="无明确地区",爱玩具
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235626/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="爱幼教" tvg-id="爱幼教" tvg-logo="https://live.fanmingming.cn/tv/爱幼教.png" tvg-country="CN" group-title="无明确地区",爱幼教
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235622/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="哆啦A梦" tvg-id="哆啦A梦" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/哆啦A梦.png" tvg-country="CN" group-title="无明确地区",哆啦A梦
+https://live.metshop.top/huya/11601963
+#EXTINF:-1 tvg-name="黑莓动画" tvg-id="黑莓动画" tvg-logo="https://live.fanmingming.cn/tv/黑莓动画.png" tvg-country="CN" group-title="无明确地区",黑莓动画
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236261/index.m3u8
+#EXTINF:-1 tvg-name="假面骑士" tvg-country="CN" group-title="无明确地区",假面骑士
+http://117.148.187.37/PLTV/88888888/224/3221226178/index.m3u8
+#EXTINF:-1 tvg-name="少儿" tvg-country="CN" group-title="无明确地区",少儿
+http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
+#EXTINF:-1 tvg-name="少儿动漫" tvg-country="CN" group-title="无明确地区",少儿动漫
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228387/42613922.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="中华小当家" tvg-id="中华小当家" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/中华小当家.png" tvg-country="CN" group-title="无明确地区",中华小当家
+https://live.metshop.top/huya/11342413
+#EXTINF:-1 tvg-name="iHOT 爱玩具" tvg-id="爱玩具" tvg-logo="https://epg.iill.top/logo/iHOT爱玩具.png" tvg-country="CN" group-title="无明确地区",iHOT 爱玩具
+http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235626/smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="iHOT 爱幼教" tvg-id="爱幼教" tvg-logo="https://epg.iill.top/logo/iHOT爱幼教.png" tvg-country="CN" group-title="无明确地区",iHOT 爱幼教
+http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235622/smil/index.m3u8?fmt=ts2hls

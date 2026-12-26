@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="河南上街电视台" tvg-country="CN" group-title="综合",河南上街电视台
+http://tvpull.dxhmt.cn:9081/tv/10106-1.m3u8
+#EXTINF:-1 tvg-name="荥阳综合" tvg-id="荥阳综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/荥阳综合.png" tvg-country="CN" group-title="综合",荥阳综合
+http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8

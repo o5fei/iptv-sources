@@ -1,157 +1,575 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="爱院线" tvg-id="爱院线" tvg-logo="https://live.fanmingming.cn/tv/爱院线.png" group-title="影视剧场",爱院线
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230019/133451219.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="成龙电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",成龙电影
+#EXTINF:-1 tvg-name="爱谍战" tvg-id="爱谍战" tvg-logo="https://live.fanmingming.cn/tv/爱谍战.png" tvg-country="CN" group-title="影视剧场",爱谍战
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230092/index.m3u8
+#EXTINF:-1 tvg-name="爱科幻" tvg-id="爱科幻" tvg-logo="https://live.fanmingming.cn/tv/爱科幻.png" tvg-country="CN" group-title="影视剧场",爱科幻
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230025/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="爱浪漫" tvg-id="爱浪漫" tvg-logo="https://live.fanmingming.cn/tv/爱浪漫.png" tvg-country="CN" group-title="影视剧场",爱浪漫
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230005/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="爱情公寓" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/爱情公寓.png" tvg-country="CN" group-title="影视剧场",爱情公寓
+https://live.metshop.top/huya/11336726
+#EXTINF:-1 tvg-name="爱喜剧" tvg-id="爱喜剧" tvg-logo="https://live.fanmingming.cn/tv/爱喜剧.png" tvg-country="CN" group-title="影视剧场",爱喜剧
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230022/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="爱院线" tvg-id="爱院线" tvg-logo="https://live.fanmingming.cn/tv/爱院线.png" tvg-country="CN" group-title="影视剧场",爱院线
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230019/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="冰冰影剧" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" tvg-country="CN" group-title="影视剧场",冰冰影剧
+http://www.goodiptv.club/douyu/74374
+#EXTINF:-1 tvg-name="波兰HBO 2" tvg-id="HBO2.pl" tvg-logo="https://i.imgur.com/2e3muOJ.png" tvg-country="PL" group-title="影视剧场",波兰HBO 2
+http://185.227.34.179:8080/hbo-2-hd/index.m3u8
+#EXTINF:-1 tvg-name="波兰HBO 3" tvg-id="HBO3.pl" tvg-logo="https://i.imgur.com/3QIHh2V.png" tvg-country="PL" group-title="影视剧场",波兰HBO 3
+http://185.227.34.179:8080/hbo-3-hd/index.m3u8
+#EXTINF:-1 tvg-name="波兰Paramount Network" tvg-id="ParamountNetwork.pl@SD" tvg-country="PL" group-title="影视剧场",波兰Paramount Network
+http://edge02.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8
+#EXTINF:-1 tvg-name="潮婆辣妈" tvg-id="潮婆辣妈" tvg-logo="https://live.fanmingming.cn/tv/潮婆辣妈.png" tvg-country="CN" group-title="影视剧场",潮婆辣妈
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236167/index.m3u8
+#EXTINF:-1 tvg-name="陈情令" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/陈情令.png" tvg-country="CN" group-title="影视剧场",陈情令
+https://live.metshop.top/huya/29465862
+#EXTINF:-1 tvg-name="成龙电影" tvg-id="成龙电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",成龙电影
 https://live.metshop.top/huya/11342386
-#EXTINF:-1 tvg-name="刀刀影院" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" group-title="影视剧场",刀刀影院
+#EXTINF:-1 tvg-name="橙记港剧" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" tvg-country="CN" group-title="影视剧场",橙记港剧
+http://www.goodiptv.club/douyu/4549169
+#EXTINF:-1 tvg-name="楚汉骄雄" tvg-id="楚汉骄雄" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",楚汉骄雄
+https://live.metshop.top/huya/29465854
+#EXTINF:-1 tvg-name="创世纪" tvg-id="创世纪" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",创世纪
+https://live.metshop.top/huya/29465852
+#EXTINF:-1 tvg-name="大秦赋" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" tvg-country="CN" group-title="影视剧场",大秦赋
+https://live.metshop.top/huya/23903130
+#EXTINF:-1 tvg-name="大时代" tvg-id="大时代" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",大时代
+https://live.metshop.top/huya/23865161
+#EXTINF:-1 tvg-name="大唐双龙传" tvg-id="大唐双龙传" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",大唐双龙传
+https://live.metshop.top/huya/29465850
+#EXTINF:-1 tvg-name="刀刀影院" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" tvg-country="CN" group-title="影视剧场",刀刀影院
 http://www.goodiptv.club/douyu/747764
-#EXTINF:-1 tvg-name="狄仁杰电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",狄仁杰电影
+#EXTINF:-1 tvg-name="狄仁杰电影" tvg-id="狄仁杰电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",狄仁杰电影
 https://live.metshop.top/huya/30080229
-#EXTINF:-1 tvg-name="电影" tvg-id="CATCHPLAY电影" tvg-logo="https://live.fanmingming.cn/tv/CATCHPLAY电影.png" group-title="影视剧场",电影
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236204/index.m3u8
-#EXTINF:-1 tvg-name="电影八点档" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_八点档.png" group-title="影视剧场",电影八点档
+#EXTINF:-1 tvg-name="电影八点档" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_八点档.png" tvg-country="CN" group-title="影视剧场",电影八点档
 http://live.metshop.top/huya/880261?cdn=alicdn
-#EXTINF:-1 tvg-name="电影谍战" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_谍战.png" group-title="影视剧场",电影谍战
+#EXTINF:-1 tvg-name="电影谍战" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_谍战.png" tvg-country="CN" group-title="影视剧场",电影谍战
 http://live.metshop.top/huya/21059585?cdn=alicdn
-#EXTINF:-1 tvg-name="电影谍战片" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_谍战片.png" group-title="影视剧场",电影谍战片
+#EXTINF:-1 tvg-name="电影谍战片" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_谍战片.png" tvg-country="CN" group-title="影视剧场",电影谍战片
 http://live.metshop.top/huya/21059587?cdn=alicdn
-#EXTINF:-1 tvg-name="电影动作电影" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_动作电影.png" group-title="影视剧场",电影动作电影
+#EXTINF:-1 tvg-name="电影动作电影" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_动作电影.png" tvg-country="CN" group-title="影视剧场",电影动作电影
 http://live.metshop.top/huya/11602077?cdn=alicdn
-#EXTINF:-1 tvg-name="电影犯罪片" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_犯罪片.png" group-title="影视剧场",电影犯罪片
+#EXTINF:-1 tvg-name="电影犯罪片" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_犯罪片.png" tvg-country="CN" group-title="影视剧场",电影犯罪片
 http://live.metshop.top/huya/11352974?cdn=alicdn
-#EXTINF:-1 tvg-name="电影高分动作" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_高分动作.png" group-title="影视剧场",电影高分动作
+#EXTINF:-1 tvg-name="电影高分动作" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_高分动作.png" tvg-country="CN" group-title="影视剧场",电影高分动作
 http://live.metshop.top/huya/11352884?cdn=alicdn
-#EXTINF:-1 tvg-name="电影搞笑喜剧" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_搞笑喜剧.png" group-title="影视剧场",电影搞笑喜剧
+#EXTINF:-1 tvg-name="电影搞笑喜剧" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_搞笑喜剧.png" tvg-country="CN" group-title="影视剧场",电影搞笑喜剧
 http://live.metshop.top/huya/11342423?cdn=alicdn
-#EXTINF:-1 tvg-name="电影功夫片" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_功夫片.png" group-title="影视剧场",电影功夫片
+#EXTINF:-1 tvg-name="电影功夫片" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_功夫片.png" tvg-country="CN" group-title="影视剧场",电影功夫片
 http://live.metshop.top/huya/11352941?cdn=alicdn
-#EXTINF:-1 tvg-name="电影贺岁" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_贺岁.png" group-title="影视剧场",电影贺岁
+#EXTINF:-1 tvg-name="电影贺岁" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_贺岁.png" tvg-country="CN" group-title="影视剧场",电影贺岁
 http://live.metshop.top/huya/11601971?cdn=alicdn
-#EXTINF:-1 tvg-name="电影梁家辉" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_梁家辉.png" group-title="影视剧场",电影梁家辉
+#EXTINF:-1 tvg-name="电影梁家辉" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_梁家辉.png" tvg-country="CN" group-title="影视剧场",电影梁家辉
 http://live.metshop.top/huya/11342429?cdn=alicdn
-#EXTINF:-1 tvg-name="电影刘德华" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_刘德华.png" group-title="影视剧场",电影刘德华
+#EXTINF:-1 tvg-name="电影刘德华" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_刘德华.png" tvg-country="CN" group-title="影视剧场",电影刘德华
 http://live.metshop.top/huya/11342424?cdn=alicdn
-#EXTINF:-1 tvg-name="电影丧尸片" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_丧尸片.png" group-title="影视剧场",电影丧尸片
+#EXTINF:-1 tvg-name="电影丧尸片" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_丧尸片.png" tvg-country="CN" group-title="影视剧场",电影丧尸片
 http://live.metshop.top/huya/21059578?cdn=alicdn
-#EXTINF:-1 tvg-name="电影喜剧专场" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_喜剧专场.png" group-title="影视剧场",电影喜剧专场
+#EXTINF:-1 tvg-name="电影喜剧专场" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_喜剧专场.png" tvg-country="CN" group-title="影视剧场",电影喜剧专场
 http://live.metshop.top/huya/11602044?cdn=alicdn
-#EXTINF:-1 tvg-name="电影嫣然影厅" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_嫣然影厅.png" group-title="影视剧场",电影嫣然影厅
+#EXTINF:-1 tvg-name="电影嫣然影厅" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_嫣然影厅.png" tvg-country="CN" group-title="影视剧场",电影嫣然影厅
 http://live.metshop.top/huya/11601977?cdn=alicdn
-#EXTINF:-1 tvg-name="电影战争片" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_战争片.png" group-title="影视剧场",电影战争片
+#EXTINF:-1 tvg-name="电影战争片" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_战争片.png" tvg-country="CN" group-title="影视剧场",电影战争片
 http://live.metshop.top/huya/21059574?cdn=alicdn
-#EXTINF:-1 tvg-name="电影蜘蛛侠" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_蜘蛛侠.png" group-title="影视剧场",电影蜘蛛侠
+#EXTINF:-1 tvg-name="电影蜘蛛侠" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_蜘蛛侠.png" tvg-country="CN" group-title="影视剧场",电影蜘蛛侠
 http://live.metshop.top/huya/21059599?cdn=alicdn
-#EXTINF:-1 tvg-name="电影周星星" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_周星星.png" group-title="影视剧场",电影周星星
+#EXTINF:-1 tvg-name="电影周星星" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/电影_周星星.png" tvg-country="CN" group-title="影视剧场",电影周星星
 http://live.metshop.top/huya/11336587?cdn=alicdn
-#EXTINF:-1 tvg-name="谍战电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",谍战电影
+#EXTINF:-1 tvg-name="谍战电影" tvg-id="谍战电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",谍战电影
 https://live.metshop.top/huya/21059585
-#EXTINF:-1 tvg-name="动作电影" tvg-id="CHC动作电影" tvg-logo="https://live.fanmingming.cn/tv/CHC动作电影.png" group-title="影视剧场",动作电影
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236183/index.m3u8
-#EXTINF:-1 tvg-name="风云剧场" tvg-id="风云剧场" tvg-logo="https://www.xn--rgv465a.top/tvlogo/风云剧场.png" group-title="影视剧场",风云剧场
-https://live.264788.xyz/channel/fengyunjuchang?streamid=31e7b5b7032d25dd215a4069cdee1a48&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="福州影视" group-title="影视剧场",福州影视
-http://ls.qingting.fm/live/4911.m3u8
-#EXTINF:-1 tvg-name="功夫电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",功夫电影
+#EXTINF:-1 tvg-name="东阳影视生活" tvg-id="东阳影视生活频道" tvg-logo="http://tv.haoqu99.com/d/file/2018/0706/smallcfc4b13c3851cdb698b81e4ada581d681530885220.jpg" tvg-country="CN" group-title="影视剧场",东阳影视生活
+http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
+#EXTINF:-1 tvg-name="法政先锋" tvg-id="法政先锋" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",法政先锋
+https://live.metshop.top/huya/23863804
+#EXTINF:-1 tvg-name="封神榜" tvg-id="封神榜" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",封神榜
+https://live.metshop.top/huya/29465849
+#EXTINF:-1 tvg-name="父母爱情" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" tvg-country="CN" group-title="影视剧场",父母爱情
+https://live.metshop.top/yy/1354926650
+#EXTINF:-1 tvg-name="功夫电影" tvg-id="功夫电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",功夫电影
 https://live.metshop.top/huya/11352941
-#EXTINF:-1 tvg-name="古天乐电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",古天乐电影
+#EXTINF:-1 tvg-name="古天乐电影" tvg-id="古天乐电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",古天乐电影
 https://live.metshop.top/huya/29982675
-#EXTINF:-1 tvg-name="古装剧场" tvg-id="NEWTV古装剧场" tvg-logo="https://live.fanmingming.cn/tv/NEWTV古装剧场.png" group-title="影视剧场",古装剧场
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236240/index.m3u8
-#EXTINF:-1 tvg-name="怪兽电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",怪兽电影
+#EXTINF:-1 tvg-name="古装武侠" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" tvg-country="CN" group-title="影视剧场",古装武侠
+http://www.goodiptv.club/douyu/2793084
+#EXTINF:-1 tvg-name="怪兽电影" tvg-id="怪兽电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",怪兽电影
 https://live.metshop.top/huya/21059577
-#EXTINF:-1 tvg-name="哈尔滨影视" group-title="影视剧场",哈尔滨影视
-http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
-#EXTINF:-1 tvg-name="韩国MBC综艺频道" group-title="影视剧场",韩国MBC综艺频道
-http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
-#EXTINF:-1 tvg-name="贺岁电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",贺岁电影
+#EXTINF:-1 tvg-name="灌篮高手" tvg-id="灌篮高手" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/灌篮高手.png" tvg-country="CN" group-title="影视剧场",灌篮高手
+https://live.metshop.top/yy/1382735626
+#EXTINF:-1 tvg-name="鬼吹灯之精绝古城" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/精绝古城.png" tvg-country="CN" group-title="影视剧场",鬼吹灯之精绝古城
+https://live.metshop.top/huya/11352871
+#EXTINF:-1 tvg-name="鬼吹灯之龙岭迷窟" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/龙岭迷窟.png" tvg-country="CN" group-title="影视剧场",鬼吹灯之龙岭迷窟
+https://live.metshop.top/huya/29465863
+#EXTINF:-1 tvg-name="鬼吹灯之怒晴湘西" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/怒晴湘西.png" tvg-country="CN" group-title="影视剧场",鬼吹灯之怒晴湘西
+https://live.metshop.top/huya/11602075
+#EXTINF:-1 tvg-name="鬼吹灯之云南虫谷" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/云南虫谷.png" tvg-country="CN" group-title="影视剧场",鬼吹灯之云南虫谷
+https://live.metshop.top/huya/11352898
+#EXTINF:-1 tvg-name="国视英语" tvg-country="CN" group-title="影视剧场",国视英语
+https://english-livebkali.cgtn.com/live/encgtn.m3u8
+#EXTINF:-1 tvg-name="海绵宝宝" tvg-id="海绵宝宝" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/海绵宝宝.png" tvg-country="CN" group-title="影视剧场",海绵宝宝
+https://live.metshop.top/douyu/3949681
+#EXTINF:-1 tvg-name="杭州影视" tvg-id="杭州影视" tvg-logo="https://live.fanmingming.cn/tv/杭州影视.png" tvg-country="CN" group-title="影视剧场",杭州影视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230500/index.m3u8
+#EXTINF:-1 tvg-name="贺岁电影" tvg-id="贺岁电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",贺岁电影
 https://live.metshop.top/huya/11601986
-#EXTINF:-1 tvg-name="湖南电视剧" tvg-id="dianshiju.hunan" tvg-logo="https://live.fanmingming.com/tv/%E6%B9%96%E5%8D%97%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="影视剧场",湖南电视剧
-http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1xcV9waG9uZV9saXZlJmVzPTE3OTc4NDcyNjEmdXVpZD04YzY0MTI0Y2EyOWQ0Y2YwOTIzMDUxNjg4Y2JjNDZhNiZzPWNlMTZiNzYxMjY1ZDdhODRjM2EwMWFmNjI3YTg0OTAxJnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSJMPP360.m3u8
-#EXTINF:-1 tvg-name="华语影视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" group-title="影视剧场",华语影视
+#EXTINF:-1 tvg-name="华语影视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" tvg-country="CN" group-title="影视剧场",华语影视
 http://www.goodiptv.club/douyu/3928
-#EXTINF:-1 tvg-name="欢乐剧场" tvg-id="欢乐剧场" tvg-logo="https://live.fanmingming.cn/tv/欢乐剧场.png" group-title="影视剧场",欢乐剧场
+#EXTINF:-1 tvg-name="欢乐剧场" tvg-id="欢乐剧场" tvg-logo="https://live.fanmingming.cn/tv/欢乐剧场.png" tvg-country="CN" group-title="影视剧场",欢乐剧场
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236173/index.m3u8
-#EXTINF:-1 tvg-name="黄渤电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",黄渤电影
+#EXTINF:-1 tvg-name="欢乐颂" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" tvg-country="CN" group-title="影视剧场",欢乐颂
+https://live.metshop.top/yy/1382735624
+#EXTINF:-1 tvg-name="黄渤电影" tvg-id="黄渤电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",黄渤电影
 https://live.metshop.top/huya/11352876
-#EXTINF:-1 tvg-name="家庭剧场" tvg-id="NEWTV家庭剧场" tvg-logo="https://live.fanmingming.cn/tv/NEWTV家庭剧场.png" group-title="影视剧场",家庭剧场
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236206/index.m3u8
-#EXTINF:-1 tvg-name="金牌综艺" tvg-id="NEWTV金牌综艺" tvg-logo="https://live.fanmingming.cn/tv/NEWTV金牌综艺.png" group-title="影视剧场",金牌综艺
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236282/index.m3u8
-#EXTINF:-1 tvg-name="经典剧集" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" group-title="影视剧场",经典剧集
-http://www.goodiptv.club/douyu/6863367
-#EXTINF:-1 tvg-name="精品剧场" group-title="影视剧场",精品剧场
+#EXTINF:-1 tvg-name="黄飞鸿之男儿当自强" tvg-logo="https://epg.112114.xyz/logo/黄飞鸿之男儿当自强.png" tvg-country="CN" group-title="影视剧场",黄飞鸿之男儿当自强
+https://txmov2.a.kwimgs.com/upic/2020/05/16/01/BMjAyMDA1MTYwMTAyMjFfMjEyNDgzMjg2XzI4NjI3OTAwNTc5XzJfMw==_b_Bc1101c249e7355d840c4495b7bfd84a4.mp4
+#EXTINF:-1 tvg-name="黄飞鸿之狮王争霸" tvg-logo="https://epg.112114.xyz/logo/黄飞鸿之狮王争霸.png" tvg-country="CN" group-title="影视剧场",黄飞鸿之狮王争霸
+https://alimov2.a.kwimgs.com/upic/2020/05/15/08/BMjAyMDA1MTUwODQ5NTdfMjEyNDgzMjg2XzI4NTc1ODg4MzEyXzJfMw==_b_Bd4d927d62d45dd2f3e065114d9aebb25.mp4
+#EXTINF:-1 tvg-name="黄飞鸿之铁鸡斗蜈蚣" tvg-logo="https://epg.112114.xyz/logo/黄飞鸿之铁鸡斗蜈蚣.png" tvg-country="CN" group-title="影视剧场",黄飞鸿之铁鸡斗蜈蚣
+http://jsmov2.a.yximgs.com/bs3/video-hls/5250634242822045870_hlsb.m3u8
+#EXTINF:-1 tvg-name="黄飞鸿之壮志凌云" tvg-logo="https://epg.112114.xyz/logo/黄飞鸿之壮志凌云.png" tvg-country="CN" group-title="影视剧场",黄飞鸿之壮志凌云
+http://jsmov2.a.yximgs.com/bs3/video-hls/5189554175568165120_hlsb.m3u8
+#EXTINF:-1 tvg-name="鉴证实录" tvg-id="鉴证实录" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",鉴证实录
+https://live.metshop.top/huya/23903183
+#EXTINF:-1 tvg-name="捷克Film+" tvg-id="FilmPlus.cz@SD" tvg-country="CZ" group-title="影视剧场",捷克Film+
+http://88.212.15.50/live/test_film_plus_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="捷克HBO 2" tvg-id="HBO2.cz@SD" tvg-country="CZ" group-title="影视剧场",捷克HBO 2
+http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="捷克HBO 3" tvg-id="HBO3.cz@SD" tvg-country="CZ" group-title="影视剧场",捷克HBO 3
+http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="金庸武侠" tvg-id="金庸武侠" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",金庸武侠
+https://live.metshop.top/huya/11342435
+#EXTINF:-1 tvg-name="金枝欲孽" tvg-id="金枝欲孽" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",金枝欲孽
+https://live.metshop.top/huya/29465847
+#EXTINF:-1 tvg-name="精品剧场" tvg-country="CN" group-title="影视剧场",精品剧场
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221231330/247557658.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="句容影视频道" group-title="影视剧场",句容影视频道
+#EXTINF:-1 tvg-name="句容影视" tvg-country="CN" group-title="影视剧场",句容影视
 http://jrlive.jrntv.com/live/_definst_/yingshis/playlist.m3u8
-#EXTINF:-1 tvg-name="句容影院" tvg-id="句容影院" tvg-logo="https://livecdn.zbds.org/logo/句容影院.png" group-title="影视剧场",句容影院
+#EXTINF:-1 tvg-name="句容影院" tvg-id="句容影院" tvg-logo="https://livecdn.zbds.org/logo/句容影院.png" tvg-country="CN" group-title="影视剧场",句容影院
 http://jrlive.jrntv.com/live/_definst_/yingshis/chunklist_w1994429382.m3u8?zjiangsd
-#EXTINF:-1 tvg-name="句容影院频道" group-title="影视剧场",句容影院频道
-http://jrlive.jrntv.com/live/_definst_/yingshis/playlist.m3u8?zjiangsd
-#EXTINF:-1 tvg-name="军旅剧场" tvg-id="NEWTV军旅剧场" tvg-logo="https://live.fanmingming.cn/tv/NEWTV军旅剧场.png" group-title="影视剧场",军旅剧场
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236278/index.m3u8
-#EXTINF:-1 tvg-name="李连杰电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",李连杰电影
+#EXTINF:-1 tvg-name="康熙王朝" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/康熙王朝.png" tvg-country="CN" group-title="影视剧场",康熙王朝
+https://live.metshop.top/huya/11352940
+#EXTINF:-1 tvg-name="康熙微服私访记" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" tvg-country="CN" group-title="影视剧场",康熙微服私访记
+https://live.metshop.top/huya/11342418
+#EXTINF:-1 tvg-name="李连杰电影" tvg-id="李连杰电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",李连杰电影
 https://live.metshop.top/huya/11342390
-#EXTINF:-1 tvg-name="辽宁影视剧" group-title="影视剧场",辽宁影视剧
-http://120.76.248.139/live/bfgd/4200000070.m3u8
-#EXTINF:-1 tvg-name="林正英电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",林正英电影
+#EXTINF:-1 tvg-name="亮剑" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/亮剑.png" tvg-country="CN" group-title="影视剧场",亮剑
+https://live.metshop.top/huya/30080238
+#EXTINF:-1 tvg-name="林正英电影" tvg-id="林正英电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",林正英电影
 https://live.metshop.top/huya/11342421
-#EXTINF:-1 tvg-name="刘德华电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",刘德华电影
+#EXTINF:-1 tvg-name="刘德华电影" tvg-id="刘德华电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",刘德华电影
 https://live.metshop.top/huya/11342424
-#EXTINF:-1 tvg-name="美亚电影" group-title="影视剧场",美亚电影
-https://epg.pw/stream/36b38b4c010474566de14e477a1113b335f32a4e5811548b7119b289ab05f5dd.m3u8
-#EXTINF:-1 tvg-name="末日电影合集" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",末日电影合集
+#EXTINF:-1 tvg-name="流水迢迢" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" tvg-country="CN" group-title="影视剧场",流水迢迢
+https://live.metshop.top/huya/23865036
+#EXTINF:-1 tvg-name="柳舟计" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" tvg-country="CN" group-title="影视剧场",柳舟计
+https://live.metshop.top/huya/23860039
+#EXTINF:-1 tvg-name="龙门飞甲" tvg-logo="https://epg.112114.xyz/logo/龙门飞甲.png" tvg-country="CN" group-title="影视剧场",龙门飞甲
+http://jsmov2.a.yximgs.com/bs3/video-hls/5203346449046555193_hlsb.m3u8
+#EXTINF:-1 tvg-name="鹿鼎记" tvg-id="鹿鼎记" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",鹿鼎记
+https://live.metshop.top/huya/23650774
+#EXTINF:-1 tvg-name="猫和老鼠" tvg-id="猫和老鼠" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/猫和老鼠.png" tvg-country="CN" group-title="影视剧场",猫和老鼠
+https://live.metshop.top/huya/11352879
+#EXTINF:-1 tvg-name="玫瑰的故事" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" tvg-country="CN" group-title="影视剧场",玫瑰的故事
+https://live.metshop.top/huya/23865142
+#EXTINF:-1 tvg-name="美国 MyTime movie network" tvg-country="US" group-title="影视剧场",美国 MyTime movie network
+https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="美国Paramount Network" tvg-id="ParamountNetwork.us@East" tvg-country="US" group-title="影视剧场",美国Paramount Network
+http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+#EXTINF:-1 tvg-name="梦中的那片海" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" tvg-country="CN" group-title="影视剧场",梦中的那片海
+https://live.metshop.top/huya/26355765
+#EXTINF:-1 tvg-name="咪咕" tvg-id="咪咕直播" tvg-logo="https://live.fanmingming.cn/tv/咪咕直播.png" tvg-country="CN" group-title="影视剧场",咪咕
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232657/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="芈月传" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" tvg-country="CN" group-title="影视剧场",芈月传
+https://live.metshop.top/huya/11352975
+#EXTINF:-1 tvg-name="妙手仁心" tvg-id="妙手仁心" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",妙手仁心
+https://live.metshop.top/huya/29465853
+#EXTINF:-1 tvg-name="末日电影合集" tvg-id="末日电影合集" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",末日电影合集
 https://live.metshop.top/yy/1354889019
-#EXTINF:-1 tvg-name="欧美影院" group-title="影视剧场",欧美影院
+#EXTINF:-1 tvg-name="欧美影院" tvg-country="CN" group-title="影视剧场",欧美影院
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228384/42613784.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="平泉影视频道" group-title="影视剧场",平泉影视频道
+#EXTINF:-1 tvg-name="平泉影视" tvg-country="CN" group-title="影视剧场",平泉影视
 https://jwcdnqx.hebyun.com.cn/live/pqys/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-name="枪战电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",枪战电影
+#EXTINF:-1 tvg-name="枪战电影" tvg-id="枪战电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",枪战电影
 https://live.metshop.top/huya/21059579
-#EXTINF:-1 tvg-name="强森电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",强森电影
+#EXTINF:-1 tvg-name="强森电影" tvg-id="强森电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",强森电影
 https://live.metshop.top/huya/21059581
-#EXTINF:-1 tvg-name="清河经济综艺" group-title="影视剧场",清河经济综艺
-https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-name="上虞文化影视频道" tvg-id="上虞文化影视频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" group-title="影视剧场",上虞文化影视频道
+#EXTINF:-1 tvg-name="庆余年" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/庆余年.png" tvg-country="CN" group-title="影视剧场",庆余年
+https://live.metshop.top/huya/11352960
+#EXTINF:-1 tvg-name="热门港剧" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" tvg-country="CN" group-title="影视剧场",热门港剧
+http://www.goodiptv.club/douyu/5522351
+#EXTINF:-1 tvg-name="如懿传" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" tvg-country="CN" group-title="影视剧场",如懿传
+https://live.metshop.top/huya/29465868
+#EXTINF:-1 tvg-name="三国演义" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/三国演义.png" tvg-country="CN" group-title="影视剧场",三国演义
+https://live.metshop.top/huya/11602081
+#EXTINF:-1 tvg-name="扫黄先锋" tvg-id="扫黄先锋" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",扫黄先锋
+https://live.metshop.top/huya/29465855
+#EXTINF:-1 tvg-name="上虞文化影视" tvg-id="上虞文化影视频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="影视剧场",上虞文化影视
 http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
-#EXTINF:-1 tvg-name="上虞文化影院" group-title="影视剧场",上虞文化影院
+#EXTINF:-1 tvg-name="上虞文化影院" tvg-country="CN" group-title="影视剧场",上虞文化影院
 http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed
-#EXTINF:-1 tvg-name="少儿动漫" group-title="影视剧场",少儿动漫
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228387/42613922.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="邵氏影院" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" group-title="影视剧场",邵氏影院
+#EXTINF:-1 tvg-name="少年包青天第二部" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/少年包青天2.png" tvg-country="CN" group-title="影视剧场",少年包青天第二部
+https://live.metshop.top/huya/11342425
+#EXTINF:-1 tvg-name="少年包青天第三部" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/少年包青天3.png" tvg-country="CN" group-title="影视剧场",少年包青天第三部
+https://live.metshop.top/yy/1382736814
+#EXTINF:-1 tvg-name="少年包青天第一部" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/少年包青天.png" tvg-country="CN" group-title="影视剧场",少年包青天第一部
+https://live.metshop.top/yy/1356043677
+#EXTINF:-1 tvg-name="邵氏影院" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" tvg-country="CN" group-title="影视剧场",邵氏影院
 http://www.goodiptv.club/douyu/4246519
-#EXTINF:-1 tvg-name="沈腾电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",沈腾电影
+#EXTINF:-1 tvg-name="绍兴文化影院" tvg-country="CN" group-title="影视剧场",绍兴文化影院
+http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8?zzhed
+#EXTINF:-1 tvg-name="射雕英雄传" tvg-id="射雕英雄传" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",射雕英雄传
+https://live.metshop.top/huya/23824164
+#EXTINF:-1 tvg-name="神雕侠侣" tvg-id="神雕侠侣" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/神雕侠侣.png" tvg-country="CN" group-title="影视剧场",神雕侠侣
+https://live.metshop.top/huya/11352964
+#EXTINF:-1 tvg-name="神探狄仁杰第二部" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/神探狄仁杰2.png" tvg-country="CN" group-title="影视剧场",神探狄仁杰第二部
+https://live.metshop.top/douyu/12655359
+#EXTINF:-1 tvg-name="神探狄仁杰第三部" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/神探狄仁杰3.png" tvg-country="CN" group-title="影视剧场",神探狄仁杰第三部
+https://live.metshop.top/douyu/6027991
+#EXTINF:-1 tvg-name="神探狄仁杰第一部" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/神探狄仁杰1.png" tvg-country="CN" group-title="影视剧场",神探狄仁杰第一部
+https://live.metshop.top/yy/1354930934
+#EXTINF:-1 tvg-name="沈腾电影" tvg-id="沈腾电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",沈腾电影
 https://live.metshop.top/huya/11601968
-#EXTINF:-1 tvg-name="四川峨眉电影" group-title="影视剧场",四川峨眉电影
-http://183.223.157.33:85/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="苏州电影娱乐" group-title="影视剧场",苏州电影娱乐
-https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
-#EXTINF:-1 tvg-name="王晶电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",王晶电影
+#EXTINF:-1 tvg-name="士兵突击" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/士兵突击.png" tvg-country="CN" group-title="影视剧场",士兵突击
+https://live.metshop.top/huya/11342430
+#EXTINF:-1 tvg-name="双龙会" tvg-logo="https://epg.112114.xyz/logo/双龙会.png" tvg-country="CN" group-title="影视剧场",双龙会
+https://alimov2.a.kwimgs.com/upic/2021/10/01/19/BMjAyMTEwMDExOTA1MDVfMTI0MzE0NjMyOF81ODE5NzY0NzAyOF8yXzM=_b_B6eb284159f267349ab21b64feb3d48ce.mp4
+#EXTINF:-1 tvg-name="隋唐英雄传" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/隋唐英雄传.png" tvg-country="CN" group-title="影视剧场",隋唐英雄传
+https://live.metshop.top/yy/1352475619
+#EXTINF:-1 tvg-name="谈判专家" tvg-id="谈判专家" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",谈判专家
+https://live.metshop.top/yy/1382735560
+#EXTINF:-1 tvg-name="唐诡之西行" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" tvg-country="CN" group-title="影视剧场",唐诡之西行
+https://live.metshop.top/huya/26355763
+#EXTINF:-1 tvg-name="天龙八部" tvg-id="天龙八部" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/天龙八部.png" tvg-country="CN" group-title="影视剧场",天龙八部
+https://live.metshop.top/huya/20985816
+#EXTINF:-1 tvg-name="铁齿铜牙纪晓岚" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/铁齿铜牙纪晓岚.png" tvg-country="CN" group-title="影视剧场",铁齿铜牙纪晓岚
+https://live.metshop.top/huya/11342396
+#EXTINF:-1 tvg-name="陀枪师姐" tvg-id="陀枪师姐" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",陀枪师姐
+https://live.metshop.top/huya/29465857
+#EXTINF:-1 tvg-name="王晶电影" tvg-id="王晶电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",王晶电影
 https://live.metshop.top/huya/11602058
-#EXTINF:-1 tvg-name="武侠电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",武侠电影
+#EXTINF:-1 tvg-name="围头新娘" tvg-logo="https://epg.112114.xyz/logo/圍頭新娘.png" tvg-country="CN" group-title="影视剧场",围头新娘
+https://boot-video.xuexi.cn/video/1005/p/10289963186488688655441005/d78d85bd06f7455db1bb794f0a0fcc39-2.m3u8
+#EXTINF:-1 tvg-name="伪装者" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/伪装者.png" tvg-country="CN" group-title="影视剧场",伪装者
+https://live.metshop.top/yy/1354936244
+#EXTINF:-1 tvg-name="乌龙闯情关" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/乌龙闯情关.png" tvg-country="CN" group-title="影视剧场",乌龙闯情关
+https://live.metshop.top/huya/26355767
+#EXTINF:-1 tvg-name="无心法师" tvg-id="无心法师" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",无心法师
+https://live.metshop.top/huya/30080233
+#EXTINF:-1 tvg-name="武侠电影" tvg-id="武侠电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",武侠电影
 https://live.metshop.top/huya/11342427
-#EXTINF:-1 tvg-name="新昌休闲影视" group-title="影视剧场",新昌休闲影视
+#EXTINF:-1 tvg-name="西游记" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" tvg-country="CN" group-title="影视剧场",西游记
+https://live.metshop.top/huya/26355861
+#EXTINF:-1 tvg-name="西游记2" tvg-id="西游记2" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",西游记2
+https://live.metshop.top/huya/29465859
+#EXTINF:-1 tvg-name="西游记后传" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/西游记后传.png" tvg-country="CN" group-title="影视剧场",西游记后传
+https://live.metshop.top/yy/1353392400
+#EXTINF:-1 tvg-name="西游记续集" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/西游记续集.png" tvg-country="CN" group-title="影视剧场",西游记续集
+https://live.metshop.top/douyu/3113309
+#EXTINF:-1 tvg-name="洗冤录" tvg-id="洗冤录" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",洗冤录
+https://live.metshop.top/huya/29465851
+#EXTINF:-1 tvg-name="喜羊羊与灰太狼" tvg-id="喜羊羊与灰太狼" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/喜羊羊灰太狼.png" tvg-country="CN" group-title="影视剧场",喜羊羊与灰太狼
+https://live.metshop.top/huya/23865080
+#EXTINF:-1 tvg-name="仙剑奇侠传" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/仙剑奇侠传.png" tvg-country="CN" group-title="影视剧场",仙剑奇侠传
+https://live.metshop.top/yy/1382749903
+#EXTINF:-1 tvg-name="笑傲江湖" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/笑傲江湖.png" tvg-country="CN" group-title="影视剧场",笑傲江湖
+https://live.metshop.top/huya/26355790
+#EXTINF:-1 tvg-name="笑看风云" tvg-id="笑看风云" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",笑看风云
+https://live.metshop.top/huya/29465858
+#EXTINF:-1 tvg-name="新白娘子传奇" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/新白娘子传奇.png" tvg-country="CN" group-title="影视剧场",新白娘子传奇
+https://live.metshop.top/yy/1354490667
+#EXTINF:-1 tvg-name="新昌休闲影视" tvg-country="CN" group-title="影视剧场",新昌休闲影视
 https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
-#EXTINF:-1 tvg-name="玄幻电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",玄幻电影
+#EXTINF:-1 tvg-name="新三国" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/新三国.png" tvg-country="CN" group-title="影视剧场",新三国
+https://live.metshop.top/douyu/5908256
+#EXTINF:-1 tvg-name="新水浒传" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/新水浒.png" tvg-country="CN" group-title="影视剧场",新水浒传
+https://live.metshop.top/huya/11342384
+#EXTINF:-1 tvg-name="刑事侦缉档案" tvg-id="刑事侦缉档案" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",刑事侦缉档案
+https://live.metshop.top/huya/29465856
+#EXTINF:-1 tvg-name="匈牙利Film+" tvg-id="FilmPlus.hu@SD" tvg-country="HU" group-title="影视剧场",匈牙利Film+
+http://88.212.7.14/live/film_plus_hun_atk/index.m3u8
+#EXTINF:-1 tvg-name="玄幻电影" tvg-id="玄幻电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",玄幻电影
 https://live.metshop.top/huya/11342414
-#EXTINF:-1 tvg-name="亚洲影院" group-title="影视剧场",亚洲影院
+#EXTINF:-1 tvg-name="雪豹" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/雪豹.png" tvg-country="CN" group-title="影视剧场",雪豹
+https://live.metshop.top/huya/29580970
+#EXTINF:-1 tvg-name="寻秦记" tvg-id="寻秦记" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",寻秦记
+https://live.metshop.top/huya/30080146
+#EXTINF:-1 tvg-name="亚洲影院" tvg-country="CN" group-title="影视剧场",亚洲影院
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228365/42613673.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="烟台影视频道" tvg-id="烟台影视频道" tvg-logo="http://tv.haoqu99.com/d/file/2017/1122/small2c63a6fe7b351d57c0b1eaa53460c5471511321759.jpg" group-title="影视剧场",烟台影视频道
+#EXTINF:-1 tvg-name="烟台影视" tvg-id="烟台影视频道" tvg-logo="http://tv.haoqu99.com/d/file/2017/1122/small2c63a6fe7b351d57c0b1eaa53460c5471511321759.jpg" tvg-country="CN" group-title="影视剧场",烟台影视
 http://live.yantaitv.cn/live/e9f1d9045d474c31884d13fa4ffbbd16/a4a9b3704d854756907845107cc56129-1.m3u8
-#EXTINF:-1 tvg-name="影视娱乐" group-title="影视剧场",影视娱乐
+#EXTINF:-1 tvg-name="延禧攻略" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/延禧攻略.png" tvg-country="CN" group-title="影视剧场",延禧攻略
+https://live.metshop.top/huya/26355864
+#EXTINF:-1 tvg-name="野蛮亲家" tvg-id="野蛮亲家" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/埋堆堆.png" tvg-country="CN" group-title="影视剧场",野蛮亲家
+https://live.metshop.top/huya/23863796
+#EXTINF:-1 tvg-name="倚天屠龙记" tvg-id="倚天屠龙记" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/倚天屠龙记苏有朋.png" tvg-country="CN" group-title="影视剧场",倚天屠龙记
+https://live.metshop.top/huya/23734246
+#EXTINF:-1 tvg-name="影视娱乐" tvg-country="CN" group-title="影视剧场",影视娱乐
 http://ali-m-l.cztv.com/channels/lantian/channel05/1080p.m3u8
-#EXTINF:-1 tvg-name="战争电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",战争电影
+#EXTINF:-1 tvg-name="永夜星河" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" tvg-country="CN" group-title="影视剧场",永夜星河
+https://live.metshop.top/huya/23734169
+#EXTINF:-1 tvg-name="优优宝贝" tvg-id="优优宝贝" tvg-logo="https://live.fanmingming.cn/tv/优优宝贝.png" tvg-country="CN" group-title="影视剧场",优优宝贝
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229380/78052125.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="与凤行" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" tvg-country="CN" group-title="影视剧场",与凤行
+https://live.metshop.top/huya/26355866
+#EXTINF:-1 tvg-name="宇宙科幻合集" tvg-id="宇宙科幻合集" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",宇宙科幻合集
+https://live.metshop.top/huya/11342428
+#EXTINF:-1 tvg-name="战争电影" tvg-id="战争电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",战争电影
 https://live.metshop.top/huya/21059574
-#EXTINF:-1 tvg-name="甄子丹电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",甄子丹电影
+#EXTINF:-1 tvg-name="浙江 Ⅰ 绍兴影视" tvg-country="CN" group-title="影视剧场",浙江 Ⅰ 绍兴影视
+http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8
+#EXTINF:-1 tvg-name="浙江教科影视" tvg-id="浙江教科影视" tvg-logo="https://live.fanmingming.cn/tv/浙江教科影视.png" tvg-country="CN" group-title="影视剧场",浙江教科影视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233002/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="甄子丹电影" tvg-id="甄子丹电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",甄子丹电影
 https://live.metshop.top/huya/11352935
-#EXTINF:-1 tvg-name="周星驰电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",周星驰电影
+#EXTINF:-1 tvg-name="重温经典" tvg-id="重温经典" tvg-logo="https://live.fanmingming.cn/tv/重温经典.png" tvg-country="CN" group-title="影视剧场",重温经典
+http://8.138.7.223/tv/cwjd.php
+#EXTINF:-1 tvg-name="周星驰电影" tvg-id="周星驰电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",周星驰电影
 https://live.metshop.top/huya/11342412
-#EXTINF:-1 tvg-name="罪犯电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" group-title="影视剧场",罪犯电影
+#EXTINF:-1 tvg-name="罪犯电影" tvg-id="罪犯电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/虎牙直播.png" tvg-country="CN" group-title="影视剧场",罪犯电影
 https://live.metshop.top/huya/11352962
-#EXTINF:-1 tvg-name="CCTV第一剧场" tvg-id="第一剧场" tvg-logo="https://live.fanmingming.cn/tv/第一剧场.png" group-title="影视剧场",CCTV第一剧场
-https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="CCTV怀旧剧场" tvg-id="怀旧剧场" tvg-logo="https://live.fanmingming.cn/tv/怀旧剧场.png" group-title="影视剧场",CCTV怀旧剧场
-https://live.264788.xyz/channel/huaijiujuchang?streamid=7e5d1abdddde08f588234f3f640f75ff&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="iHOT爱院线" tvg-id="爱院线" tvg-logo="https://epg.iill.top/logo/iHOT爱院线.png" group-title="影视剧场",iHOT爱院线
+#EXTINF:-1 tvg-name="醉拳" tvg-logo="https://epg.112114.xyz/logo/醉拳.png" tvg-country="CN" group-title="影视剧场",醉拳
+https://txmov2.a.kwimgs.com/upic/2021/09/30/18/BMjAyMTA5MzAxODM1NTFfMTI0MzE0NjMyOF81ODEwNDc3MzAzOF8yXzM=_b_B1b01bbe5b567f842b3de0b78109d1907.mp4
+#EXTINF:-1 tvg-name="AMC Series Latin America" tvg-id="AMCSeriesLatinAmerica.us@Panregional" tvg-country="US" group-title="影视剧场",AMC Series Latin America
+http://45.171.64.30:6060/play/a005/index.m3u8
+#EXTINF:-1 tvg-name="Anmol Cinema" tvg-id="AnmolCinema.in@SD" tvg-country="IN" group-title="影视剧场",Anmol Cinema
+http://103.175.73.12:8080/live/271/271_0.m3u8
+#EXTINF:-1 tvg-name="Anmol Cinema 2" tvg-id="AnmolCinema2.in@SD" tvg-country="IN" group-title="影视剧场",Anmol Cinema 2
+http://103.175.73.12:8080/live/257/257_0.m3u8
+#EXTINF:-1 tvg-name="Atreseries Internacional" tvg-id="AtreseriesInternacional.es@SD" tvg-country="ES" group-title="影视剧场",Atreseries Internacional
+http://168.228.44.241:9997/play/a071/index.m3u8
+#EXTINF:-1 tvg-name="beIN Drama 1" tvg-id="beINDrama1.qa@SD" tvg-country="QA" group-title="影视剧场",beIN Drama 1
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Movies 1 Premiere" tvg-id="beINMovies1Premiere.qa@SD" tvg-country="QA" group-title="影视剧场",beIN Movies 1 Premiere
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+#EXTINF:-1 tvg-name="beIN Movies 2 Action" tvg-id="beINMovies2Action.qa@SD" tvg-country="QA" group-title="影视剧场",beIN Movies 2 Action
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+#EXTINF:-1 tvg-name="beIN Movies 3 Drama" tvg-id="beINMovies3Drama.qa@SD" tvg-country="QA" group-title="影视剧场",beIN Movies 3 Drama
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
+#EXTINF:-1 tvg-name="beIN Movies 4 Family" tvg-id="beINMovies4Family.qa@SD" tvg-country="QA" group-title="影视剧场",beIN Movies 4 Family
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
+#EXTINF:-1 tvg-name="beIN Series 1" tvg-id="beINSeries1.qa@SD" tvg-country="QA" group-title="影视剧场",beIN Series 1
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
+#EXTINF:-1 tvg-name="beIN Series 2" tvg-id="beINSeries2.qa@SD" tvg-country="QA" group-title="影视剧场",beIN Series 2
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
+#EXTINF:-1 tvg-name="CATCHPLAY电影" tvg-id="CATCHPLAY电影" tvg-logo="https://live.fanmingming.cn/tv/CATCHPLAY电影.png" tvg-country="CN" group-title="影视剧场",CATCHPLAY电影
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236204/index.m3u8
+#EXTINF:-1 tvg-name="CHC动作电影" tvg-id="CHC动作电影" tvg-logo="https://live.fanmingming.cn/tv/CHC动作电影.png" tvg-country="CN" group-title="影视剧场",CHC动作电影
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236183/index.m3u8
+#EXTINF:-1 tvg-name="Cine Sony" tvg-id="CineSony.us@SD" tvg-country="US" group-title="影视剧场",Cine Sony
+http://186.148.196.82:8001/play/a0a4
+#EXTINF:-1 tvg-name="Cine+ Emotion" tvg-id="CinePlusEmotion.fr@SD" tvg-country="FR" group-title="影视剧场",Cine+ Emotion
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
+#EXTINF:-1 tvg-name="Cine+ Frisson" tvg-id="CinePlusFrisson.fr@SD" tvg-country="FR" group-title="影视剧场",Cine+ Frisson
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
+#EXTINF:-1 tvg-name="Cinecanal Pacific" tvg-id="Cinecanal.us@Pacific" tvg-country="US" group-title="影视剧场",Cinecanal Pacific
+http://138.121.15.230:9002/CINECANAL/index.m3u8
+#EXTINF:-1 tvg-name="Cinecanal South" tvg-id="Cinecanal.us@South" tvg-country="US" group-title="影视剧场",Cinecanal South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8
+#EXTINF:-1 tvg-name="CineLatino" tvg-id="CineLatino.mx@SD" tvg-country="MX" group-title="影视剧场",CineLatino
+http://200.115.96.61:9090/play/a0i5/index.m3u8
+#EXTINF:-1 tvg-name="Cinema 1" tvg-id="Cinema1.ae@SD" tvg-country="AE" group-title="影视剧场",Cinema 1
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
+#EXTINF:-1 tvg-name="Cinema 2" tvg-id="Cinema2.ae@SD" tvg-country="AE" group-title="影视剧场",Cinema 2
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
+#EXTINF:-1 tvg-name="Cinema One Global" tvg-id="CinemaOneGlobal.ph@SD" tvg-country="PH" group-title="影视剧场",Cinema One Global
+http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
+#EXTINF:-1 tvg-name="Cinemax" tvg-id="Cinemax.cz@Czechia" tvg-country="CZ" group-title="影视剧场",Cinemax
+http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="Cinemax 2" tvg-id="Cinemax2.cz@Czechia" tvg-country="CZ" group-title="影视剧场",Cinemax 2
+http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="Cinemax Classics" tvg-id="CinemaxClassics.us@East" tvg-country="US" group-title="影视剧场",Cinemax Classics
+http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
+#EXTINF:-1 tvg-name="Cinemax Hits" tvg-id="CinemaxHits.us@East" tvg-country="US" group-title="影视剧场",Cinemax Hits
+http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
+#EXTINF:-1 tvg-name="Cinemax West" tvg-id="Cinemax.us@West" tvg-country="US" group-title="影视剧场",Cinemax West
+http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
+#EXTINF:-1 tvg-name="Claro Cinema" tvg-id="ClaroCinema.mx@SD" tvg-country="MX" group-title="影视剧场",Claro Cinema
+http://45.171.64.30:6060/play/a039/index.m3u8
+#EXTINF:-1 tvg-name="Dom kino" tvg-id="Domkino.ru@SD" tvg-country="RU" group-title="影视剧场",Dom kino
+http://185.121.1.163:8083/DomKino/index.m3u8
+#EXTINF:-1 tvg-name="Film Cafe" tvg-id="FilmCafe.hu@Hungary" tvg-country="HU" group-title="影视剧场",Film Cafe
+http://88.212.7.14/live/film_cafe/index.m3u8
+#EXTINF:-1 tvg-name="Film4" tvg-id="Film4.hu@SD" tvg-country="HU" group-title="影视剧场",Film4
+http://88.212.7.14/live/film4_hun/index.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Action" tvg-id="FILMBOXPlusAction.pl@HD" tvg-country="PL" group-title="影视剧场",FILMBOX+ Action
+http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_action/index.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Comedy" tvg-id="FILMBOXPlusComedy.pl@Poland" tvg-country="PL" group-title="影视剧场",FILMBOX+ Comedy
+http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_family/index.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Comedy Czechia" tvg-id="FILMBOXPlusComedy.pl@Czechia" tvg-country="PL" group-title="影视剧场",FILMBOX+ Comedy Czechia
+http://88.212.15.50/live/test_filmbox_family_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Comedy Magyar" tvg-id="FILMBOXPlusComedy.pl@Magyar" tvg-country="PL" group-title="影视剧场",FILMBOX+ Comedy Magyar
+http://88.212.15.50/live/test_filmbox_family_hun_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Emotion" tvg-id="FILMBOXPlusEmotion.pl@Poland" tvg-country="PL" group-title="影视剧场",FILMBOX+ Emotion
+http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_extra/index.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Emotion Bulgaria" tvg-id="FILMBOXPlusEmotion.pl@Bulgaria" tvg-country="PL" group-title="影视剧场",FILMBOX+ Emotion Bulgaria
+http://213.91.179.28:8000/play/a04r
+#EXTINF:-1 tvg-name="FILMBOX+ Emotion Czechia" tvg-id="FILMBOXPlusEmotion.pl@Czechia" tvg-country="PL" group-title="影视剧场",FILMBOX+ Emotion Czechia
+http://88.212.15.50/live/test_film_boxextra_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Emotion Hungary" tvg-id="FILMBOXPlusEmotion.pl@Hungary" tvg-country="PL" group-title="影视剧场",FILMBOX+ Emotion Hungary
+http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Hits" tvg-id="FILMBOXPlusHits.pl@Poland" tvg-country="PL" group-title="影视剧场",FILMBOX+ Hits
+http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_premium_hd/index.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Hits Czechia" tvg-id="FILMBOXPlusHits.pl@Czechia" tvg-country="PL" group-title="影视剧场",FILMBOX+ Hits Czechia
+http://88.212.15.50/live/test_film_boxpremium_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Hits Hungary" tvg-id="FILMBOXPlusHits.pl@Hungary" tvg-country="PL" group-title="影视剧场",FILMBOX+ Hits Hungary
+http://88.212.7.14/live/fb_premium_hungary/index.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Love &amp; Crime" tvg-id="FILMBOXPlusLoveCrime.pl@Czechia" tvg-country="PL" group-title="影视剧场",FILMBOX+ Love &amp; Crime
+http://88.212.15.50/live/test_filmbox_plus_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Love &amp; Crime Bulgaria" tvg-id="FILMBOXPlusLoveCrime.pl@Bulgaria" tvg-country="PL" group-title="影视剧场",FILMBOX+ Love &amp; Crime Bulgaria
+http://213.91.179.28:8000/play/a066
+#EXTINF:-1 tvg-name="FILMBOX+ Love &amp; Crime Magyar" tvg-id="FILMBOXPlusLoveCrime.pl@Magyar" tvg-country="PL" group-title="影视剧场",FILMBOX+ Love &amp; Crime Magyar
+http://88.212.7.14/live/test_filmbox_plus_hun_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ One" tvg-id="FILMBOXPlusOne.pl@Poland" tvg-country="PL" group-title="影视剧场",FILMBOX+ One
+http://edge02.cdn.omxx.net/live/pl/pl/unit/kino_tv_fhd/index.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ One Bulgaria" tvg-id="FILMBOXPlusOne.pl@Bulgaria" tvg-country="PL" group-title="影视剧场",FILMBOX+ One Bulgaria
+http://213.91.179.28:8000/play/a06i
+#EXTINF:-1 tvg-name="FILMBOX+ One Czechia" tvg-id="FILMBOXPlusOne.pl@Czechia" tvg-country="PL" group-title="影视剧场",FILMBOX+ One Czechia
+http://88.212.15.50/live/test_filmbox/playlist.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ One Magyar" tvg-id="FILMBOXPlusOne.pl@Magyar" tvg-country="PL" group-title="影视剧场",FILMBOX+ One Magyar
+http://88.212.7.14/live/filmbox_hungary/index.m3u8
+#EXTINF:-1 tvg-name="FMH Movies" tvg-id="FMHMovies.us@SD" tvg-country="US" group-title="影视剧场",FMH Movies
+http://45.186.254.75:8000/play/a07j/index.m3u8
+#EXTINF:-1 tvg-name="HBO" tvg-id="HBO.cz@SD" tvg-country="CZ" group-title="影视剧场",HBO
+http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="HBO 2 Latin America" tvg-id="HBO2LatinAmerica.us@HD" tvg-country="US" group-title="影视剧场",HBO 2 Latin America
+http://45.171.64.30:6060/play/a00i/index.m3u8
+#EXTINF:-1 tvg-name="HBO Comedy" tvg-id="HBOComedy.us@East" tvg-country="US" group-title="影视剧场",HBO Comedy
+http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8
+#EXTINF:-1 tvg-name="HBO Family Latin America" tvg-id="HBOFamilyLatinAmerica.us@SD" tvg-country="US" group-title="影视剧场",HBO Family Latin America
+http://45.171.64.30:6060/play/a00k/index.m3u8
+#EXTINF:-1 tvg-name="iHOT 爱科幻" tvg-id="爱科幻" tvg-logo="https://epg.iill.top/logo/iHOT爱科幻.png" tvg-country="CN" group-title="影视剧场",iHOT 爱科幻
+http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230025/smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="iHOT 爱科学" tvg-id="爱科学" tvg-logo="https://epg.iill.top/logo/iHOT爱科学.png" tvg-country="CN" group-title="影视剧场",iHOT 爱科学
+http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235603/smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="iHOT 爱浪漫" tvg-id="爱浪漫" tvg-logo="https://epg.iill.top/logo/iHOT爱浪漫.png" tvg-country="CN" group-title="影视剧场",iHOT 爱浪漫
+http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230005/smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="iHOT 爱喜剧" tvg-id="爱喜剧" tvg-logo="https://epg.iill.top/logo/iHOT爱喜剧.png" tvg-country="CN" group-title="影视剧场",iHOT 爱喜剧
+http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230022/smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="iHOT 爱院线" tvg-id="爱院线" tvg-logo="https://epg.iill.top/logo/iHOT爱院线.png" tvg-country="CN" group-title="影视剧场",iHOT 爱院线
 http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230019/smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="NewTV动作电影" tvg-id="动作电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/NEWTV动作电影.png" group-title="影视剧场",NewTV动作电影
+#EXTINF:-1 tvg-name="Indiyskoye Kino" tvg-id="IndiyskoyeKino.ru@SD" tvg-country="RU" group-title="影视剧场",Indiyskoye Kino
+http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
+#EXTINF:-1 tvg-name="Kanal D Drama" tvg-id="KanalDDrama.tr@SD" tvg-country="TR" group-title="影视剧场",Kanal D Drama
+http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
+#EXTINF:-1 tvg-name="Khushboo Bangla" tvg-id="KhushbooBangla.in@SD" tvg-country="IN" group-title="影视剧场",Khushboo Bangla
+https://fta.ektv.in/live/375/master.m3u8
+#EXTINF:-1 tvg-name="Kino Barrandov" tvg-id="KinoBarrandov.cz@SD" tvg-country="CZ" group-title="影视剧场",Kino Barrandov
+http://88.212.15.50/live/test_kino_barrandov_sd_hevc50/playlist.m3u8
+#EXTINF:-1 tvg-name="Kino TV" tvg-id="KinoTV.ru@SD" tvg-country="RU" group-title="影视剧场",Kino TV
+http://185.121.1.163:8083/KinoTV/index.m3u8
+#EXTINF:-1 tvg-name="Kinoman" tvg-id="Kinoman.ru@SD" tvg-country="RU" group-title="影视剧场",Kinoman
+http://185.121.1.163:8083/Kinoman/index.m3u8
+#EXTINF:-1 tvg-name="Kinomix" tvg-id="Kinomix.ru@SD" tvg-country="RU" group-title="影视剧场",Kinomix
+http://185.121.1.163:8083/Kinomiks/index.m3u8
+#EXTINF:-1 tvg-name="Kinopremyera" tvg-id="Kinopremyera.ru@HD" tvg-country="RU" group-title="影视剧场",Kinopremyera
+http://185.121.1.163:8083/Kinopremyera/index.m3u8
+#EXTINF:-1 tvg-name="Kinosemja" tvg-id="Kinosemja.ru@SD" tvg-country="RU" group-title="影视剧场",Kinosemja
+http://185.121.1.163:8083/Kinosemya/index.m3u8
+#EXTINF:-1 tvg-name="Kinouzhas" tvg-id="Kinouzhas.ru@SD" tvg-country="RU" group-title="影视剧场",Kinouzhas
+http://185.121.1.163:8083/Kinouzhas/index.m3u8
+#EXTINF:-1 tvg-name="La7 Cinema" tvg-id="La7Cinema.it@HD" tvg-country="IT" group-title="影视剧场",La7 Cinema
+http://102.129.186.182:81/la7d/index.m3u8
+#EXTINF:-1 tvg-name="Lifetime Movies" tvg-id="LifetimeMovies.us@East" tvg-country="US" group-title="影视剧场",Lifetime Movies
+http://23.237.104.27:8080/USA_LMN/index.m3u8
+#EXTINF:-1 tvg-name="Maha Movie" tvg-id="MahaMovie.in@SD" tvg-country="IN" group-title="影视剧场",Maha Movie
+https://fta.ektv.in/live/48/48_0.m3u8
+#EXTINF:-1 tvg-name="Manoranjan Movies" tvg-id="ManoranjanMovies.in@SD" tvg-country="IN" group-title="影视剧场",Manoranjan Movies
+https://fta.ektv.in/live/47/47_0.m3u8
+#EXTINF:-1 tvg-name="MBC+ Drama" tvg-id="MBCPlusDrama.sa@SD" tvg-country="SA" group-title="影视剧场",MBC+ Drama
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8
+#EXTINF:-1 tvg-name="Memorias TV Film" tvg-id="MemoriasTVFilm.co@SD" tvg-country="CO" group-title="影视剧场",Memorias TV Film
+http://190.60.41.52:25000/play/a052/index.m3u8
+#EXTINF:-1 tvg-name="Memorias TV Series" tvg-id="MemoriasTVSeries.co@SD" tvg-country="CO" group-title="影视剧场",Memorias TV Series
+http://190.60.41.52:25000/play/a053/index.m3u8
+#EXTINF:-1 tvg-name="MH One Movies" tvg-id="MHOneMovies.in@SD" tvg-country="IN" group-title="影视剧场",MH One Movies
+https://fta.ektv.in/live/639/master.m3u8
+#EXTINF:-1 tvg-name="Mosfilm Gold Collection" tvg-id="MosfilmGoldCollection.ru@SD" tvg-country="RU" group-title="影视剧场",Mosfilm Gold Collection
+http://185.121.1.163:8083/Mosfilm/index.m3u8
+#EXTINF:-1 tvg-name="Muzhskoe kino" tvg-id="Muzhskoekino.ru@SD" tvg-country="RU" group-title="影视剧场",Muzhskoe kino
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
+#EXTINF:-1 tvg-name="Nashe Novoe Kino" tvg-id="NasheNovoeKino.ru@SD" tvg-country="RU" group-title="影视剧场",Nashe Novoe Kino
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+#EXTINF:-1 tvg-name="NewTV 动作电影" tvg-id="动作电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/NEWTV动作电影.png" tvg-country="CN" group-title="影视剧场",NewTV 动作电影
 http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236183/index.m3u8
+#EXTINF:-1 tvg-name="NEWTV爱情喜剧" tvg-id="NEWTV爱情喜剧" tvg-logo="https://live.fanmingming.cn/tv/NEWTV爱情喜剧.png" tvg-country="CN" group-title="影视剧场",NEWTV爱情喜剧
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236179/index.m3u8
+#EXTINF:-1 tvg-name="NEWTV古装剧场" tvg-id="NEWTV古装剧场" tvg-logo="https://live.fanmingming.cn/tv/NEWTV古装剧场.png" tvg-country="CN" group-title="影视剧场",NEWTV古装剧场
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236240/index.m3u8
+#EXTINF:-1 tvg-name="NEWTV家庭剧场" tvg-id="NEWTV家庭剧场" tvg-logo="https://live.fanmingming.cn/tv/NEWTV家庭剧场.png" tvg-country="CN" group-title="影视剧场",NEWTV家庭剧场
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236206/index.m3u8
+#EXTINF:-1 tvg-name="NEWTV惊悚悬疑" tvg-id="NEWTV惊悚悬疑" tvg-logo="https://live.fanmingming.cn/tv/NEWTV惊悚悬疑.png" tvg-country="CN" group-title="影视剧场",NEWTV惊悚悬疑
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236223/index.m3u8
+#EXTINF:-1 tvg-name="NEWTV军旅剧场" tvg-id="NEWTV军旅剧场" tvg-logo="https://live.fanmingming.cn/tv/NEWTV军旅剧场.png" tvg-country="CN" group-title="影视剧场",NEWTV军旅剧场
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236278/index.m3u8
+#EXTINF:-1 tvg-name="Oscar Movies Bhojpuri" tvg-id="OscarMoviesBhojpuri.in@SD" tvg-country="IN" group-title="影视剧场",Oscar Movies Bhojpuri
+https://fta.ektv.in/live/348/master.m3u8
+#EXTINF:-1 tvg-name="OSN Movies Hollywood" tvg-id="OSNMoviesHollywood.ae@SD" tvg-country="AE" group-title="影视剧场",OSN Movies Hollywood
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
+#EXTINF:-1 tvg-name="Pro Cinema" tvg-id="ProCinema.ro@SD" tvg-country="RO" group-title="影视剧场",Pro Cinema
+http://edge02.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8
+#EXTINF:-1 tvg-name="Public Movies" tvg-id="PublicMovies.in@SD" tvg-country="IN" group-title="影视剧场",Public Movies
+https://fta.ektv.in/live/239/master.m3u8
+#EXTINF:-1 tvg-name="Rai Movie" tvg-id="RaiMovie.it@SD" tvg-country="IT" group-title="影视剧场",Rai Movie
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8
+#EXTINF:-1 tvg-name="Rotana Cinema KSA" tvg-id="RotanaCinemaKSA.sa@SD" tvg-country="SA" group-title="影视剧场",Rotana Cinema KSA
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Showtime 2" tvg-id="Showtime2.us@East" tvg-country="US" group-title="影视剧场",Showtime 2
+http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
+#EXTINF:-1 tvg-name="Showtime Family Zone" tvg-id="ShowtimeFamilyZone.us@East" tvg-country="US" group-title="影视剧场",Showtime Family Zone
+http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
+#EXTINF:-1 tvg-name="Showtime Showcase" tvg-id="ShowtimeShowcase.us@East" tvg-country="US" group-title="影视剧场",Showtime Showcase
+http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8
+#EXTINF:-1 tvg-name="Shubh Cinema TV" tvg-id="ShubhCinemaTV.in@SD" tvg-country="IN" group-title="影视剧场",Shubh Cinema TV
+https://fta.ektv.in/live/49/49_0.m3u8
+#EXTINF:-1 tvg-name="Sky Cinema Comedy" tvg-id="SkyCinemaComedy.it@SD" tvg-country="IT" group-title="影视剧场",Sky Cinema Comedy
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
+#EXTINF:-1 tvg-name="Sky Cinema Drama" tvg-id="SkyCinemaDrama.it@SD" tvg-country="IT" group-title="影视剧场",Sky Cinema Drama
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
+#EXTINF:-1 tvg-name="Soneri Cinema" tvg-id="SoneriCinema.in@SD" tvg-country="IN" group-title="影视剧场",Soneri Cinema
+https://samitaorigin.tangotv.in/SONERICINEMA/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-name="Sony Movies" tvg-id="SonyMovies.br@SD" tvg-country="BR" group-title="影视剧场",Sony Movies
+http://170.83.16.50/SONY_MOVIES/index.m3u8
+#EXTINF:-1 tvg-name="Starz" tvg-id="Starz.us@East" tvg-country="US" group-title="影视剧场",Starz
+http://23.237.104.27:8080/USA_STARZ/index.m3u8
+#EXTINF:-1 tvg-name="Starz Comedy" tvg-id="StarzComedy.us@East" tvg-country="US" group-title="影视剧场",Starz Comedy
+http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
+#EXTINF:-1 tvg-name="Starz Edge" tvg-id="StarzEdge.us@East" tvg-country="US" group-title="影视剧场",Starz Edge
+http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8
+#EXTINF:-1 tvg-name="Starz Encore" tvg-id="StarzEncore.us@East" tvg-country="US" group-title="影视剧场",Starz Encore
+http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8
+#EXTINF:-1 tvg-name="Starz Kids &amp; Family" tvg-id="StarzKidsFamily.us@East" tvg-country="US" group-title="影视剧场",Starz Kids &amp; Family
+http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
+#EXTINF:-1 tvg-name="Starz West" tvg-id="Starz.us@West" tvg-country="US" group-title="影视剧场",Starz West
+http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
+#EXTINF:-1 tvg-name="TCM Cinema" tvg-id="TCMCinema.fr@SD" tvg-country="FR" group-title="影视剧场",TCM Cinema
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
+#EXTINF:-1 tvg-name="Telecine Action" tvg-id="TelecineAction.br@SD" tvg-country="BR" group-title="影视剧场",Telecine Action
+http://46.151.196.223:14326
+#EXTINF:-1 tvg-name="TF1 Series Films" tvg-id="TF1SeriesFilms.fr@SD" tvg-country="FR" group-title="影视剧场",TF1 Series Films
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="The Movie Channel" tvg-id="TheMovieChannel.us@East" tvg-country="US" group-title="影视剧场",The Movie Channel
+http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8
+#EXTINF:-1 tvg-name="The Movie Club" tvg-id="TheMovieClub.in@HD" tvg-country="IN" group-title="影视剧场",The Movie Club
+https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
+#EXTINF:-1 tvg-name="TV1000 Russian Kino Global" tvg-id="TV1000RussianKinoGlobal.ru@SD" tvg-country="RU" group-title="影视剧场",TV1000 Russian Kino Global
+http://213.91.179.28:8000/play/a0bx
+#EXTINF:-1 tvg-name="TV4 Film" tvg-id="TV4Film.se@SD" tvg-country="SE" group-title="影视剧场",TV4 Film
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_film/index.m3u8
+#EXTINF:-1 tvg-name="Tvoye Kino Action" tvg-id="TvoyeKinoAction.ua@SD" tvg-country="UA" group-title="影视剧场",Tvoye Kino Action
+http://194.213.121.1:4321/udp/228.0.3.174:1234
+#EXTINF:-1 tvg-name="Tvoye Kino Hit" tvg-id="TvoyeKinoHit.ua@SD" tvg-country="UA" group-title="影视剧场",Tvoye Kino Hit
+http://194.213.121.1:4321/udp/228.0.3.173:1234
+#EXTINF:-1 tvg-name="Tvoye Kino Relax" tvg-id="TvoyeKinoRelax.ua@SD" tvg-country="UA" group-title="影视剧场",Tvoye Kino Relax
+http://194.213.121.1:4321/udp/228.0.3.175:1234
+#EXTINF:-1 tvg-name="Universal Cinema" tvg-id="UniversalCinema.us@SD" tvg-country="US" group-title="影视剧场",Universal Cinema
+http://45.167.1.138:8000/play/a06m
+#EXTINF:-1 tvg-name="V Film Hits" tvg-id="VFilmHits.se@SD" tvg-country="SE" group-title="影视剧场",V Film Hits
+http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
+#EXTINF:-1 tvg-name="V Film Premiere" tvg-id="VFilmPremiere.se@SD" tvg-country="SE" group-title="影视剧场",V Film Premiere
+http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8
+#EXTINF:-1 tvg-name="V Series" tvg-id="VSeries.se@SD" tvg-country="SE" group-title="影视剧场",V Series
+http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8
+#EXTINF:-1 tvg-name="Viasat Epic Drama Czechia" tvg-id="ViasatEpicDrama.uk@Czechia" tvg-country="GB" group-title="影视剧场",Viasat Epic Drama Czechia
+http://88.212.7.14/live/test_epic_drama_atk_tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Viasat Epic Drama Poland" tvg-id="ViasatEpicDrama.uk@Poland" tvg-country="GB" group-title="影视剧场",Viasat Epic Drama Poland
+http://edge02.cdn.omxx.net/live/pl/pl/unit/epic_drama_hd/index.m3u8
+#EXTINF:-1 tvg-name="Viasat Kino" tvg-id="ViasatKino.ro@SD" tvg-country="RO" group-title="影视剧场",Viasat Kino
+http://91.235.165.117:8001/play/a055/index.m3u8

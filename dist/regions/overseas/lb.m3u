@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Al Ittihad" tvg-id="AlIttihadTV.lb" tvg-country="LB" group-title="综合",Al Ittihad
+http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8
+#EXTINF:-1 tvg-name="CharityTV" tvg-id="CharityTV.lb" tvg-country="LB" group-title="综合",CharityTV
+http://185.105.4.236:1935/live/ngrp:livestream_all/live.m3u8

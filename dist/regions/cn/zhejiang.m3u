@@ -1,0 +1,233 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="民生休闲" tvg-country="CN" group-title="中国·浙江",民生休闲
+http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江国际" tvg-country="CN" group-title="中国·浙江",浙江国际
+https://ali-xwl.cztv.com/live/channel101080Plxw.m3u8
+#EXTINF:-1 tvg-name="浙江教科" tvg-id="浙江教科" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江教科.png" tvg-country="CN" group-title="中国·浙江",浙江教科
+http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江留学" tvg-id="浙江留学" tvg-logo="https://livecdn.zbds.org/logo/浙江留学.png" tvg-country="CN" group-title="中国·浙江",浙江留学
+http://ali-vl.cztv.com/channels/lantian/channel009/360p.m3u8
+#EXTINF:-1 tvg-name="浙江民生" tvg-id="浙江民生" tvg-logo="https://live.fanmingming.cn/tv/浙江民生.png" tvg-country="CN" group-title="中国·浙江",浙江民生
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232996/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="浙江民生休闲" tvg-country="CN" group-title="中国·浙江",浙江民生休闲
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232996/396328848.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="浙江钱江" tvg-id="1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/浙江钱江频道.png" tvg-country="CN" group-title="中国·浙江",浙江钱江
+http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江钱江都市" tvg-id="浙江钱江都市" tvg-logo="https://live.fanmingming.cn/tv/浙江钱江都市.png" tvg-country="CN" group-title="中国·浙江",浙江钱江都市
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233005/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="http://live.cooltv.top/logo/zhejiangweishi.png" tvg-country="CN" group-title="中国·浙江",浙江卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228324/42329891.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="浙江休闲" tvg-id="浙江休闲台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江休闲台.png" tvg-country="CN" group-title="中国·浙江",浙江休闲
+http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8
+#EXTINF:-1 tvg-name="浙江公共新闻" tvg-country="CN" group-title="中国·浙江",浙江公共新闻
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233052/396328936.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="浙江新闻" tvg-id="浙江新闻" tvg-logo="https://live.fanmingming.cn/tv/浙江新闻.png" tvg-country="CN" group-title="中国·浙江",浙江新闻
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233052/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="中国蓝新闻" tvg-country="CN" group-title="中国·浙江",中国蓝新闻
+https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江经济" tvg-id="浙江经济" tvg-logo="https://live.fanmingming.cn/tv/浙江经济.png" tvg-country="CN" group-title="中国·浙江",浙江经济
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233008/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="浙江经济生活" tvg-id="浙江经济生活" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江经济生活.png" tvg-country="CN" group-title="中国·浙江",浙江经济生活
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233008/396328971.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="浙江教科影视" tvg-id="浙江教科影视" tvg-logo="https://live.fanmingming.cn/tv/浙江教科影视.png" tvg-country="CN" group-title="中国·浙江",浙江教科影视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233002/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="之江纪录" tvg-id="之江纪录" tvg-logo="https://live.fanmingming.cn/tv/之江纪录.png" tvg-country="CN" group-title="中国·浙江",之江纪录
+https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+#EXTINF:-1 tvg-name="教育科技" tvg-country="CN" group-title="中国·浙江",教育科技
+http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江教育" tvg-id="浙江教育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江教育.png" tvg-country="CN" group-title="中国·浙江",浙江教育
+http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8
+#EXTINF:-1 tvg-name="浙江少儿" tvg-id="浙江少儿" tvg-logo="https://live.fanmingming.cn/tv/浙江少儿.png" tvg-country="CN" group-title="中国·浙江",浙江少儿
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233011/396328929.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="杭州西湖明珠" tvg-id="杭州西湖明珠" tvg-logo="https://live.fanmingming.cn/tv/杭州西湖明珠.png" tvg-country="CN" group-title="中国·浙江·杭州",杭州西湖明珠
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230466/index.m3u8
+#EXTINF:-1 tvg-name="杭州综合" tvg-id="杭州综合" tvg-logo="https://live.fanmingming.cn/tv/杭州综合.png" tvg-country="CN" group-title="中国·浙江·杭州",杭州综合
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230497/index.m3u8
+#EXTINF:-1 tvg-name="临平新闻综合" tvg-id="临平新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·杭州",临平新闻综合
+http://l.cztvcloud.com/channels/lantian/SXyuhang2/720p.m3u8
+#EXTINF:-1 tvg-name="萧山新闻综合" tvg-country="CN" group-title="中国·浙江·杭州",萧山新闻综合
+https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
+#EXTINF:-1 tvg-name="萧山综合" tvg-id="萧山综合频道" tvg-logo="http://tv.haoqu99.com/d/file/2021/0217/small34f66f075e1514eda32841630d9a9ffd1613546335.jpg" tvg-country="CN" group-title="中国·浙江·杭州",萧山综合
+http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
+#EXTINF:-1 tvg-name="余杭未来" tvg-id="余杭未来频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·杭州",余杭未来
+http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
+#EXTINF:-1 tvg-name="余杭未来E" tvg-country="CN" group-title="中国·浙江·杭州",余杭未来E
+http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="余杭新闻综合" tvg-id="余杭新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·杭州",余杭新闻综合
+http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
+#EXTINF:-1 tvg-name="余杭综合" tvg-country="CN" group-title="中国·浙江·杭州",余杭综合
+http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="浙江杭州萧山综合" tvg-country="CN" group-title="中国·浙江·杭州",浙江杭州萧山综合
+http://l.cztvcloud.com/channels/lantian/SXxiaoshan3/720p.m3u8
+#EXTINF:-1 tvg-name="萧山新闻" tvg-country="CN" group-title="中国·浙江·杭州",萧山新闻
+http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="杭州少儿体育" tvg-id="杭州少儿体育" tvg-logo="https://live.fanmingming.cn/tv/杭州少儿体育.png" tvg-country="CN" group-title="中国·浙江·杭州",杭州少儿体育
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230463/index.m3u8
+#EXTINF:-1 tvg-name="杭州影视" tvg-id="杭州影视" tvg-logo="https://live.fanmingming.cn/tv/杭州影视.png" tvg-country="CN" group-title="中国·浙江·杭州",杭州影视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230500/index.m3u8
+#EXTINF:-1 tvg-name="杭州生活" tvg-id="杭州生活" tvg-logo="https://live.fanmingming.cn/tv/杭州生活.png" tvg-country="CN" group-title="中国·浙江·杭州",杭州生活
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230472/index.m3u8
+#EXTINF:-1 tvg-name="萧山生活" tvg-country="CN" group-title="中国·浙江·杭州",萧山生活
+http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="湖州公共" tvg-id="湖州公共" tvg-logo="https://live.fanmingming.cn/tv/湖州公共.png" tvg-country="CN" group-title="中国·浙江·湖州",湖州公共
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235526/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="湖州公共民生" tvg-id="湖州公共民生" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖州公共民生.png" tvg-country="CN" group-title="中国·浙江·湖州",湖州公共民生
+http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e
+#EXTINF:-1 tvg-name="湖州新闻综合" tvg-id="湖州新闻综合" tvg-logo="https://live.fanmingming.cn/tv/湖州新闻综合.png" tvg-country="CN" group-title="中国·浙江·湖州",湖州新闻综合
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235527/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="湖州长兴综合" tvg-country="CN" group-title="中国·浙江·湖州",湖州长兴综合
+http://l.cztvcloud.com/channels/lantian/SXchangxing1/720p.m3u8
+#EXTINF:-1 tvg-name="湖州文化娱乐" tvg-id="湖州文化娱乐" tvg-logo="https://live.fanmingming.cn/tv/湖州文化娱乐.png" tvg-country="CN" group-title="中国·浙江·湖州",湖州文化娱乐
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235529/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="海宁新闻综合" tvg-id="海宁新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/海宁新闻综合.png" tvg-country="CN" group-title="中国·浙江·嘉兴",海宁新闻综合
+https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
+#EXTINF:-1 tvg-name="平湖民生" tvg-country="CN" group-title="中国·浙江·嘉兴",平湖民生
+http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="平湖民生休闲" tvg-id="平湖民生休闲频道" tvg-logo="http://tv.haoqu99.com/d/file/2018/0712/small5e203aa5ffb42c51a79ce7dee5525c6f.jpg" tvg-country="CN" group-title="中国·浙江·嘉兴",平湖民生休闲
+http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8
+#EXTINF:-1 tvg-name="平湖新闻综合" tvg-id="平湖新闻综合频道" tvg-logo="http://tv.haoqu99.com/d/file/2018/0712/small6a60efc7be41fa4d435e81d808fbf290.jpg" tvg-country="CN" group-title="中国·浙江·嘉兴",平湖新闻综合
+http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8
+#EXTINF:-1 tvg-name="平湖新闻" tvg-country="CN" group-title="中国·浙江·嘉兴",平湖新闻
+http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="金华公共" tvg-id="金华公共" tvg-logo="https://live.fanmingming.cn/tv/金华公共.png" tvg-country="CN" group-title="中国·浙江·金华",金华公共
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221234615/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="金华新闻综合" tvg-id="金华新闻综合" tvg-logo="https://live.fanmingming.cn/tv/金华新闻综合.png" tvg-country="CN" group-title="中国·浙江·金华",金华新闻综合
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221234612/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="兰溪新闻综合" tvg-id="兰溪新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·金华",兰溪新闻综合
+http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="武义新闻综合" tvg-id="武义新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·金华",武义新闻综合
+http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="兰溪新闻" tvg-country="CN" group-title="中国·浙江·金华",兰溪新闻
+http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="东阳影视生活" tvg-id="东阳影视生活频道" tvg-logo="http://tv.haoqu99.com/d/file/2018/0706/smallcfc4b13c3851cdb698b81e4ada581d681530885220.jpg" tvg-country="CN" group-title="中国·浙江·金华",东阳影视生活
+http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
+#EXTINF:-1 tvg-name="金华教育科技" tvg-id="金华教育科技" tvg-logo="https://live.fanmingming.cn/tv/金华教育科技.png" tvg-country="CN" group-title="中国·浙江·金华",金华教育科技
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221234568/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="缙云电视台" tvg-country="CN" group-title="中国·浙江·丽水",缙云电视台
+http://l.cztvcloud.com:80/channels/lantian/SXjinyun1/720p.m3u8
+#EXTINF:-1 tvg-name="缙云新闻综合" tvg-id="缙云新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·丽水",缙云新闻综合
+http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
+#EXTINF:-1 tvg-name="缙云综合" tvg-id="缙云新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/缙云综合.png" tvg-country="CN" group-title="中国·浙江·丽水",缙云综合
+http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="丽水公共" tvg-id="丽水公共" tvg-logo="https://live.fanmingming.cn/tv/丽水公共.png" tvg-country="CN" group-title="中国·浙江·丽水",丽水公共
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235525/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="龙泉新闻综合" tvg-id="龙泉新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·丽水",龙泉新闻综合
+http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="青田电视台" tvg-id="青田电视台" tvg-logo="http://tv.haoqu99.com/d/file/2021/0217/smalla9323f41c3a7a5550006a81cb4cca5181613546170.jpg" tvg-country="CN" group-title="中国·浙江·丽水",青田电视台
+http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8
+#EXTINF:-1 tvg-name="庆元新闻综合" tvg-id="庆元新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·丽水",庆元新闻综合
+http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8
+#EXTINF:-1 tvg-name="庆元综合" tvg-country="CN" group-title="中国·浙江·丽水",庆元综合
+http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="松阳综合" tvg-id="松阳综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/松阳综合.png" tvg-country="CN" group-title="中国·浙江·丽水",松阳综合
+http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8
+#EXTINF:-1 tvg-name="遂昌新闻综合" tvg-id="遂昌新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·丽水",遂昌新闻综合
+http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
+#EXTINF:-1 tvg-name="遂昌综合" tvg-id="遂昌综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/遂昌综合.png" tvg-country="CN" group-title="中国·浙江·丽水",遂昌综合
+http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="云和新闻综合" tvg-id="云和新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·丽水",云和新闻综合
+http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
+#EXTINF:-1 tvg-name="丽水新闻" tvg-id="丽水新闻" tvg-logo="https://live.fanmingming.cn/tv/丽水新闻.png" tvg-country="CN" group-title="中国·浙江·丽水",丽水新闻
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235523/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="龙泉新闻" tvg-country="CN" group-title="中国·浙江·丽水",龙泉新闻
+http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="宁波-象山综合" tvg-country="CN" group-title="中国·浙江·宁波",宁波-象山综合
+http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="宁波-余姚综合" tvg-country="CN" group-title="中国·浙江·宁波",宁波-余姚综合
+http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="象山新闻综合" tvg-id="象山电视台新闻综合频道" tvg-logo="http://tv.haoqu99.com/d/file/2021/0217/smalld3574274d145da0a737cc34290abcd8b1613543332.jpg" tvg-country="CN" group-title="中国·浙江·宁波",象山新闻综合
+http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
+#EXTINF:-1 tvg-name="象山综合" tvg-id="象山新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/象山综合.png" tvg-country="CN" group-title="中国·浙江·宁波",象山综合
+http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
+#EXTINF:-1 tvg-name="余姚新闻综合" tvg-id="余姚新闻综合频道" tvg-logo="http://tv.haoqu99.com/d/file/2021/0217/small647270a980efd92a229c0cf961b76a801613546617.jpg" tvg-country="CN" group-title="中国·浙江·宁波",余姚新闻综合
+https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
+#EXTINF:-1 tvg-name="象山新闻" tvg-country="CN" group-title="中国·浙江·宁波",象山新闻
+http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="余姚姚江文化" tvg-id="余姚姚江文化频道" tvg-logo="http://tv.haoqu99.com/d/file/2021/0217/small6b718f0bf9eb6e04c2a20eb5c85271051613546702.jpg" tvg-country="CN" group-title="中国·浙江·宁波",余姚姚江文化
+https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
+#EXTINF:-1 tvg-name="开化公园" tvg-country="CN" group-title="中国·浙江·衢州",开化公园
+http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="开化国家公园" tvg-id="开化国家公园频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·衢州",开化国家公园
+http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8
+#EXTINF:-1 tvg-name="开化新闻综合" tvg-id="开化新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·衢州",开化新闻综合
+http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8
+#EXTINF:-1 tvg-name="龙游新闻综合" tvg-id="龙游新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·衢州",龙游新闻综合
+https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8
+#EXTINF:-1 tvg-name="衢江新闻综合" tvg-id="衢江新闻综合" tvg-logo="https://livecdn.zbds.org/logo/衢江新闻综合.png" tvg-country="CN" group-title="中国·浙江·衢州",衢江新闻综合
+http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8
+#EXTINF:-1 tvg-name="开化新闻" tvg-country="CN" group-title="中国·浙江·衢州",开化新闻
+http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="衢江新闻" tvg-country="CN" group-title="中国·浙江·衢州",衢江新闻
+http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="龙游生活娱乐" tvg-id="龙游生活娱乐频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·衢州",龙游生活娱乐
+https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
+#EXTINF:-1 tvg-name="上虞1新闻综合" tvg-country="CN" group-title="中国·浙江·绍兴",上虞1新闻综合
+https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
+#EXTINF:-1 tvg-name="上虞新闻综合" tvg-id="上虞新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/上虞新闻综合.png" tvg-country="CN" group-title="中国·浙江·绍兴",上虞新闻综合
+http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="上虞综合" tvg-country="CN" group-title="中国·浙江·绍兴",上虞综合
+http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="绍兴公共" tvg-id="绍兴电视台公共频道" tvg-logo="http://tv.haoqu99.com/d/file/2016/0619/20160619113053781.jpg" tvg-country="CN" group-title="中国·浙江·绍兴",绍兴公共
+http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?zzhed
+#EXTINF:-1 tvg-name="绍兴新闻综合" tvg-country="CN" group-title="中国·浙江·绍兴",绍兴新闻综合
+http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8
+#EXTINF:-1 tvg-name="嵊州新闻综合" tvg-id="嵊州新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/嵊州新闻综合.png" tvg-country="CN" group-title="中国·浙江·绍兴",嵊州新闻综合
+http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
+#EXTINF:-1 tvg-name="嵊州综合" tvg-country="CN" group-title="中国·浙江·绍兴",嵊州综合
+https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
+#EXTINF:-1 tvg-name="新昌新闻综合" tvg-id="新昌新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·绍兴",新昌新闻综合
+https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8
+#EXTINF:-1 tvg-name="浙江诸暨新闻综合" tvg-country="CN" group-title="中国·浙江·绍兴",浙江诸暨新闻综合
+http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
+#EXTINF:-1 tvg-name="诸暨新闻综合" tvg-id="诸暨新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/诸暨新闻综合.png" tvg-country="CN" group-title="中国·浙江·绍兴",诸暨新闻综合
+https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
+#EXTINF:-1 tvg-name="嵊州新闻" tvg-country="CN" group-title="中国·浙江·绍兴",嵊州新闻
+http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="上虞经济文化" tvg-country="CN" group-title="中国·浙江·绍兴",上虞经济文化
+https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
+#EXTINF:-1 tvg-name="上虞文化影视" tvg-id="上虞文化影视频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·绍兴",上虞文化影视
+http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
+#EXTINF:-1 tvg-name="上虞文化影院" tvg-country="CN" group-title="中国·浙江·绍兴",上虞文化影院
+http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="绍兴文化影院" tvg-country="CN" group-title="中国·浙江·绍兴",绍兴文化影院
+http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8?zzhed
+#EXTINF:-1 tvg-name="新昌休闲影视" tvg-country="CN" group-title="中国·浙江·绍兴",新昌休闲影视
+https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
+#EXTINF:-1 tvg-name="浙江 Ⅰ 绍兴影视" tvg-country="CN" group-title="中国·浙江·绍兴",浙江 Ⅰ 绍兴影视
+http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8
+#EXTINF:-1 tvg-name="上虞文化" tvg-country="CN" group-title="中国·浙江·绍兴",上虞文化
+http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="绍兴文化" tvg-country="CN" group-title="中国·浙江·绍兴",绍兴文化
+http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8?zzhed?
+#EXTINF:-1 tvg-name="新昌生活" tvg-id="新昌生活频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·绍兴",新昌生活
+http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
+#EXTINF:-1 tvg-name="苍南新闻综合" tvg-id="苍南新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·温州",苍南新闻综合
+https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8
+#EXTINF:-1 tvg-name="洞头综合" tvg-id="洞头综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/洞头综合.png" tvg-country="CN" group-title="中国·浙江·温州",洞头综合
+http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="温州新闻综合" tvg-id="温州新闻综合" tvg-logo="https://live.fanmingming.cn/tv/温州新闻综合.png" tvg-country="CN" group-title="中国·浙江·温州",温州新闻综合
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236328/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="文成新闻综合" tvg-id="文成新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·温州",文成新闻综合
+http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8
+#EXTINF:-1 tvg-name="文成综合" tvg-id="文成新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/文成综合.png" tvg-country="CN" group-title="中国·浙江·温州",文成综合
+http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="永嘉新闻综合" tvg-id="永嘉新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·温州",永嘉新闻综合
+http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="浙江文成二套" tvg-country="CN" group-title="中国·浙江·温州",浙江文成二套
+http://l.cztvcloud.com/channels/lantian/SXwencheng2/720p.m3u8
+#EXTINF:-1 tvg-name="苍南新闻" tvg-country="CN" group-title="中国·浙江·温州",苍南新闻
+http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="普陀电视台" tvg-id="普陀电视台" tvg-logo="http://tv.haoqu99.com/d/file/2018/0605/smallb4e1ec6e16e1fc3ad2d25a7ac8b5034b1528190492.jpg" tvg-country="CN" group-title="中国·浙江·舟山",普陀电视台
+https://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
+#EXTINF:-1 tvg-name="普陀新闻综合" tvg-country="CN" group-title="中国·浙江·舟山",普陀新闻综合
+http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="嵊泗新闻综合" tvg-id="嵊泗新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·舟山",嵊泗新闻综合
+http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8
+#EXTINF:-1 tvg-name="嵊泗综合" tvg-id="嵊泗综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/嵊泗综合.png" tvg-country="CN" group-title="中国·浙江·舟山",嵊泗综合
+http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="舟山公共" tvg-id="舟山公共" tvg-logo="https://live.fanmingming.cn/tv/舟山公共.png" tvg-country="CN" group-title="中国·浙江·舟山",舟山公共
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235445/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="舟山新闻综合" tvg-id="舟山新闻综合" tvg-logo="https://live.fanmingming.cn/tv/舟山新闻综合.png" tvg-country="CN" group-title="中国·浙江·舟山",舟山新闻综合
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235449/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="普陀新闻" tvg-country="CN" group-title="中国·浙江·舟山",普陀新闻
+http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?zzhed?

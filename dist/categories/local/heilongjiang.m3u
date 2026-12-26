@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="七台河新闻综合" tvg-id="七台河新闻综合" tvg-logo="https://tb.zbds.top/logo/七台河新闻综合.png" tvg-country="CN" group-title="地方台·黑龙江",七台河新闻综合
+http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="黑龙江都市" tvg-id="黑龙江都市频道" tvg-logo="http://tv.haoqu99.com/d/file/2016/0623/20160623113805611.jpg" tvg-country="CN" group-title="地方台·黑龙江",黑龙江都市
+https://idclive.hljtv.com:4430/live/dushi_hd.m3u8
+#EXTINF:-1 tvg-name="黑龙江文体" tvg-id="黑龙江文体频道" tvg-logo="http://tv.haoqu99.com/d/file/2016/0623/20160623114133434.jpg" tvg-country="CN" group-title="地方台·黑龙江",黑龙江文体
+https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8?zheild
+#EXTINF:-1 tvg-name="黑龙江影" tvg-country="CN" group-title="地方台·黑龙江",黑龙江影
+https://idclive.hljtv.com:4430/live/hljys_hd.m3u8?zheild
+#EXTINF:-1 tvg-name="黑龙江少儿" tvg-id="黑龙江少儿频道" tvg-logo="http://tv.haoqu99.com/d/file/2016/0623/20160623113127226.jpg" tvg-country="CN" group-title="地方台·黑龙江",黑龙江少儿
+https://idclive.hljtv.com:4430/live/hljse_hd.m3u8
+#EXTINF:-1 tvg-name="黑龙江新闻法治" tvg-id="黑龙江新闻法治频道" tvg-logo="http://tv.haoqu99.com/d/file/2016/0623/20160623113610555.jpg" tvg-country="CN" group-title="地方台·黑龙江",黑龙江新闻法治
+https://idclive.hljtv.com:4430/live/hljxw_hd.m3u8
+#EXTINF:-1 tvg-name="黑龙江公共农业" tvg-id="黑龙江公共农业频道" tvg-logo="http://tv.haoqu99.com/d/file/2016/0623/20160623113356882.jpg" tvg-country="CN" group-title="地方台·黑龙江",黑龙江公共农业
+https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8

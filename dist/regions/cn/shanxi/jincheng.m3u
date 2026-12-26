@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="晋城公共" tvg-country="CN" group-title="综合",晋城公共
+http://live.jinnews.com.cn/ggpd/sd/live.m3u8
+#EXTINF:-1 tvg-name="晋城新闻" tvg-country="CN" group-title="新闻",晋城新闻
+http://live.jinnews.com.cn/xwzh/sd/live.m3u8

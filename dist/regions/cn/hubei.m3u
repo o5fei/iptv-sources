@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="湖北卫视" tvg-id="湖北卫视" tvg-logo="https://live.404003.xyz/LOGO/湖北卫视.png" tvg-country="CN" group-title="中国·湖北",湖北卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228357/42329887.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="荆门公共" tvg-id="荆门公共频道" tvg-logo="http://tv.haoqu99.com/d/file/2016/1019/2dee4a2bde22c0a663f6fda95e18d7c6.jpg" tvg-country="CN" group-title="中国·湖北·荆门",荆门公共
+http://stream.jmtv.com.cn/ngpd/sd/live.m3u8
+#EXTINF:-1 tvg-name="荆门新闻综合" tvg-country="CN" group-title="中国·湖北·荆门",荆门新闻综合
+http://stream.jmtv.com.cn/xwzh/sd/live.m3u8?zhubd
+#EXTINF:-1 tvg-name="荆门新闻" tvg-id="荆门新闻频道" tvg-logo="http://tv.haoqu99.com/d/file/2016/1019/00ce7db73be380982d4177b395225dec.jpg" tvg-country="CN" group-title="中国·湖北·荆门",荆门新闻
+http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
+#EXTINF:-1 tvg-name="荆门教育" tvg-id="荆门教育频道" tvg-logo="http://tv.haoqu99.com/d/file/2016/1019/ef25af68af87269fe0a1200b4501213c.jpg" tvg-country="CN" group-title="中国·湖北·荆门",荆门教育
+http://stream.jmtv.com.cn/ggsh/sd/live.m3u8
+#EXTINF:-1 tvg-name="湖北江夏新闻综合" tvg-country="CN" group-title="中国·湖北·武汉",湖北江夏新闻综合
+http://59.175.226.142:280/gb28181/xwzh.m3u8
+#EXTINF:-1 tvg-name="江夏" tvg-country="CN" group-title="中国·湖北·武汉",江夏
+http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubdhttp://hbqjdb.chinashadt.com:2035/live/3.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="江夏新闻综合" tvg-id="江夏新闻综合" tvg-logo="https://tb.zbds.top/logo/江夏新闻综合.png" tvg-country="CN" group-title="中国·湖北·武汉",江夏新闻综合
+http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd
+#EXTINF:-1 tvg-name="湖北崇阳综合" tvg-country="CN" group-title="中国·湖北·咸宁",湖北崇阳综合
+http://61.184.176.248:10500/live/live.m3u8

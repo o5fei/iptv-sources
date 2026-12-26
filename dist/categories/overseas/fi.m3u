@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Yle Teema &amp; Fem" tvg-id="YleTeemaFem.fi@SD" tvg-country="FI" group-title="海外·芬兰",Yle Teema &amp; Fem
+http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_teema_fem_hd/index.m3u8
+#EXTINF:-1 tvg-name="Yle TV1" tvg-id="YleTV1.fi@SD" tvg-country="FI" group-title="海外·芬兰",Yle TV1
+http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv1_hd/index.m3u8
+#EXTINF:-1 tvg-name="Yle TV2" tvg-id="YleTV2.fi@SD" tvg-country="FI" group-title="海外·芬兰",Yle TV2
+http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv2_hd/index.m3u8

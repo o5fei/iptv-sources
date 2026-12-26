@@ -1,0 +1,77 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="巴西Sony Channel" tvg-id="SonyChannel.br@SD" tvg-country="BR" group-title="综合",巴西Sony Channel
+http://170.83.16.50/SONY_CHANNEL/index.m3u8
+#EXTINF:-1 tvg-name="AgroCanal" tvg-id="AgroCanal.br@SD" tvg-country="BR" group-title="综合",AgroCanal
+http://186.219.52.187/agro_canal/index.m3u8
+#EXTINF:-1 tvg-name="AgroMais" tvg-id="AgroMais.br@SD" tvg-country="BR" group-title="综合",AgroMais
+http://170.83.16.50/AGRO_MAIS/index.m3u8
+#EXTINF:-1 tvg-name="Arte 1" tvg-id="Arte1.br@SD" tvg-country="BR" group-title="综合",Arte 1
+http://170.83.16.50/ARTE_1/index.m3u8
+#EXTINF:-1 tvg-name="Canal do Boi" tvg-id="CanaldoBoi.br@SD" tvg-country="BR" group-title="综合",Canal do Boi
+http://170.83.16.50/CANAL_DO_BOI/index.m3u8
+#EXTINF:-1 tvg-name="Canal Futura" tvg-id="CanalFutura.br@SD" tvg-country="BR" group-title="综合",Canal Futura
+http://186.219.52.187/futura/index.m3u8
+#EXTINF:-1 tvg-name="Canal Rural" tvg-id="CanalRural.br@SD" tvg-country="BR" group-title="综合",Canal Rural
+http://186.219.52.187/canal_rural/index.m3u8
+#EXTINF:-1 tvg-name="Fish TV" tvg-id="FishTV.br@SD" tvg-country="BR" group-title="综合",Fish TV
+http://170.83.16.50/FISH_TV/index.m3u8
+#EXTINF:-1 tvg-name="Globoplay Novelas" tvg-id="GloboplayNovelas.br@SD" tvg-country="BR" group-title="综合",Globoplay Novelas
+http://79.127.238.228:14455/VIVA.ts
+#EXTINF:-1 tvg-name="Novo Tempo" tvg-id="NovoTempo.br@SD" tvg-country="BR" group-title="综合",Novo Tempo
+http://186.219.52.187/novo_tempo/index.m3u8
+#EXTINF:-1 tvg-name="RecordTV Interior SP" tvg-id="RecordTVInteriorSP.br@SD" tvg-country="BR" group-title="综合",RecordTV Interior SP
+http://200.77.176.130:8000/udp/224.0.0.4:49152
+#EXTINF:-1 tvg-name="Rede CNT Rio de Janeiro" tvg-id="RedeCNTRiodeJaneiro.br@SD" tvg-country="BR" group-title="综合",Rede CNT Rio de Janeiro
+http://186.219.52.187/cnt/index.m3u8
+#EXTINF:-1 tvg-name="Rede Familia" tvg-id="RedeFamilia.br@SD" tvg-country="BR" group-title="综合",Rede Familia
+http://186.219.52.187/rede_familia/index.m3u8
+#EXTINF:-1 tvg-name="Rede Seculo 21" tvg-id="RedeSeculo21.br@SD" tvg-country="BR" group-title="综合",Rede Seculo 21
+http://186.219.52.187/seculo21/index.m3u8
+#EXTINF:-1 tvg-name="Rede TV!" tvg-id="RedeTV.br@SD" tvg-country="BR" group-title="综合",Rede TV!
+http://186.219.52.187/rede_tv/index.m3u8
+#EXTINF:-1 tvg-name="Rede Vida" tvg-id="RedeVida.br@SD" tvg-country="BR" group-title="综合",Rede Vida
+http://186.219.52.187/rede_vida/index.m3u8
+#EXTINF:-1 tvg-name="RedeMãoAmiga" tvg-country="BR" group-title="综合",RedeMãoAmiga
+http://streaming03.zas.media:1935/redemaoamiga/redemaoamiga/live.m3u8
+#EXTINF:-1 tvg-name="SESC TV" tvg-id="SESCTV.br@SD" tvg-country="BR" group-title="综合",SESC TV
+http://186.219.52.187/sesc_tv/index.m3u8
+#EXTINF:-1 tvg-name="Terra Viva" tvg-id="TerraViva.br@SD" tvg-country="BR" group-title="综合",Terra Viva
+http://170.83.16.50/TERRA_VIVA/index.m3u8
+#EXTINF:-1 tvg-name="TV Aparecida" tvg-id="TVAparecida.br@SD" tvg-country="BR" group-title="综合",TV Aparecida
+http://170.83.16.50/TV_APARECIDA/index.m3u8
+#EXTINF:-1 tvg-name="TV Camara" tvg-id="TVCamara.br@SD" tvg-country="BR" group-title="综合",TV Camara
+http://186.219.52.187/tv_camara/index.m3u8
+#EXTINF:-1 tvg-name="TV Cancao Nova" tvg-id="TVCancaoNova.br@SD" tvg-country="BR" group-title="综合",TV Cancao Nova
+http://170.83.16.50/CANCAO_NOVA/index.m3u8
+#EXTINF:-1 tvg-name="TV Cultura" tvg-id="TVCultura.br@SD" tvg-country="BR" group-title="综合",TV Cultura
+http://170.83.16.50/CULTURA/index.m3u8
+#EXTINF:-1 tvg-name="TV Evangelizar" tvg-id="TVEvangelizar.br@SD" tvg-country="BR" group-title="综合",TV Evangelizar
+http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
+#EXTINF:-1 tvg-name="TV Gazeta" tvg-id="TVGazeta.br@SD" tvg-country="BR" group-title="综合",TV Gazeta
+http://186.219.52.187/gazeta/index.m3u8
+#EXTINF:-1 tvg-name="TV Globo Brasilia" tvg-id="TVGloboBrasilia.br@SD" tvg-country="BR" group-title="综合",TV Globo Brasilia
+http://79.127.238.228:14173
+#EXTINF:-1 tvg-name="TV Justica" tvg-id="TVJustica.br@SD" tvg-country="BR" group-title="综合",TV Justica
+http://170.83.16.50/TV_JUSTICA/index.m3u8
+#EXTINF:-1 tvg-name="TV Pai Eterno" tvg-id="TVPaiEterno.br@SD" tvg-country="BR" group-title="综合",TV Pai Eterno
+http://186.219.52.187/pai_eterno/index.m3u8
+#EXTINF:-1 tvg-name="TV Senado" tvg-id="TVSenado.br@SD" tvg-country="BR" group-title="综合",TV Senado
+http://170.83.16.50/TV_SENADO/index.m3u8
+#EXTINF:-1 tvg-name="WooHoo" tvg-id="WooHoo.br@SD" tvg-country="BR" group-title="综合",WooHoo
+http://170.83.16.50/WOOHOO/index.m3u8
+#EXTINF:-1 tvg-name="GloboNews" tvg-id="GloboNews.br@SD" tvg-country="BR" group-title="新闻",GloboNews
+http://79.127.238.228:14093
+#EXTINF:-1 tvg-name="Jovem Pan News" tvg-id="JovemPanNews.br@SD" tvg-country="BR" group-title="新闻",Jovem Pan News
+http://186.219.52.187/jp_news/index.m3u8
+#EXTINF:-1 tvg-name="Record News" tvg-id="RecordNews.br@SD" tvg-country="BR" group-title="新闻",Record News
+http://186.219.52.187/record_news/index.m3u8
+#EXTINF:-1 tvg-name="Band Sports" tvg-id="BandSports.br@SD" tvg-country="BR" group-title="体育",Band Sports
+http://170.83.16.50/BAND_SPORTS/index.m3u8
+#EXTINF:-1 tvg-name="Xsports" tvg-id="Xsports.br@SD" tvg-country="BR" group-title="体育",Xsports
+http://186.219.52.187/zoomoo/index.m3u8
+#EXTINF:-1 tvg-name="Sony Movies" tvg-id="SonyMovies.br@SD" tvg-country="BR" group-title="影视剧场",Sony Movies
+http://170.83.16.50/SONY_MOVIES/index.m3u8
+#EXTINF:-1 tvg-name="Telecine Action" tvg-id="TelecineAction.br@SD" tvg-country="BR" group-title="影视剧场",Telecine Action
+http://46.151.196.223:14326
+#EXTINF:-1 tvg-name="巴西History" tvg-id="History.br@SD" tvg-country="BR" group-title="纪录",巴西History
+http://170.83.16.50/HISTORY/index.m3u8

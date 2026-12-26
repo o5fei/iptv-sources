@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="开化公园" tvg-country="CN" group-title="综合",开化公园
+http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="开化国家公园" tvg-id="开化国家公园频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="综合",开化国家公园
+http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8
+#EXTINF:-1 tvg-name="开化新闻综合" tvg-id="开化新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="综合",开化新闻综合
+http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8
+#EXTINF:-1 tvg-name="龙游新闻综合" tvg-id="龙游新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="综合",龙游新闻综合
+https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8
+#EXTINF:-1 tvg-name="衢江新闻综合" tvg-id="衢江新闻综合" tvg-logo="https://livecdn.zbds.org/logo/衢江新闻综合.png" tvg-country="CN" group-title="综合",衢江新闻综合
+http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8
+#EXTINF:-1 tvg-name="开化新闻" tvg-country="CN" group-title="新闻",开化新闻
+http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="衢江新闻" tvg-country="CN" group-title="新闻",衢江新闻
+http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="龙游生活娱乐" tvg-id="龙游生活娱乐频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="综艺娱乐",龙游生活娱乐
+https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8

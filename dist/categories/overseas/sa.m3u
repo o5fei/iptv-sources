@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="LBC" tvg-id="LBC.sa@SD" tvg-country="SA" group-title="海外·沙特阿拉伯",LBC
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lbc_sat/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="MBC Max" tvg-id="MBCMax.sa@SD" tvg-country="SA" group-title="海外·沙特阿拉伯",MBC Max
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
+#EXTINF:-1 tvg-name="Rotana Classic" tvg-id="RotanaClassic.sa@SD" tvg-country="SA" group-title="海外·沙特阿拉伯",Rotana Classic
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Rotana Clip" tvg-id="RotanaClip.sa@SD" tvg-country="SA" group-title="海外·沙特阿拉伯",Rotana Clip
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="MBC+ Drama" tvg-id="MBCPlusDrama.sa@SD" tvg-country="SA" group-title="海外·沙特阿拉伯",MBC+ Drama
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8
+#EXTINF:-1 tvg-name="Rotana Cinema KSA" tvg-id="RotanaCinemaKSA.sa@SD" tvg-country="SA" group-title="海外·沙特阿拉伯",Rotana Cinema KSA
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Rotana Music" tvg-id="RotanaMusic.sa@SD" tvg-country="SA" group-title="海外·沙特阿拉伯",Rotana Music
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8

@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="金华公共" tvg-id="金华公共" tvg-logo="https://live.fanmingming.cn/tv/金华公共.png" tvg-country="CN" group-title="综合",金华公共
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221234615/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="金华新闻综合" tvg-id="金华新闻综合" tvg-logo="https://live.fanmingming.cn/tv/金华新闻综合.png" tvg-country="CN" group-title="综合",金华新闻综合
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221234612/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="兰溪新闻综合" tvg-id="兰溪新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="综合",兰溪新闻综合
+http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="武义新闻综合" tvg-id="武义新闻综合频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="综合",武义新闻综合
+http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="兰溪新闻" tvg-country="CN" group-title="新闻",兰溪新闻
+http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="东阳影视生活" tvg-id="东阳影视生活频道" tvg-logo="http://tv.haoqu99.com/d/file/2018/0706/smallcfc4b13c3851cdb698b81e4ada581d681530885220.jpg" tvg-country="CN" group-title="影视剧场",东阳影视生活
+http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
+#EXTINF:-1 tvg-name="金华教育科技" tvg-id="金华教育科技" tvg-logo="https://live.fanmingming.cn/tv/金华教育科技.png" tvg-country="CN" group-title="科教",金华教育科技
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221234568/1/index.m3u8?fmt=ts2hls

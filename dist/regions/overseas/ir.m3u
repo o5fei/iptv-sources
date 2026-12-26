@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="PayvandTV" tvg-country="IR" group-title="新闻",PayvandTV
+https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8

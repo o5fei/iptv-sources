@@ -1,0 +1,71 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="CCTV-女性时尚" tvg-id="女性时尚" tvg-logo="https://live.fanmingming.cn/tv/女性时尚.png" tvg-country="CN" group-title="中国·央视",CCTV-女性时尚
+http://dassby.qqff.top:99/live/女性时尚/index.m3u8
+#EXTINF:-1 tvg-name="邢台生活" tvg-id="邢台生活" tvg-logo="https://tb.zbds.top/logo/邢台生活.png" tvg-country="CN" group-title="中国·河北·邢台",邢台生活
+https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="武进生活" tvg-country="CN" group-title="中国·江苏·常州",武进生活
+https://live.wjyanghu.com/live/CH2.m3u8?zjiangsd
+#EXTINF:-1 tvg-name="苏州生活资讯" tvg-id="苏州生活资讯" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/jiangsu/Suzhou5.png" tvg-country="CN" group-title="中国·江苏·苏州",苏州生活资讯
+https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
+#EXTINF:-1 tvg-name="江苏新沂生活" tvg-country="CN" group-title="中国·江苏·徐州",江苏新沂生活
+http://live.xysrmt.cn/shpd/sd/live.m3u8
+#EXTINF:-1 tvg-name="句容生活" tvg-id="句容生活" tvg-logo="https://livecdn.zbds.org/logo/句容生活.png" tvg-country="CN" group-title="中国·江苏·镇江",句容生活
+http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+#EXTINF:-1 tvg-name="杭州生活" tvg-id="杭州生活" tvg-logo="https://live.fanmingming.cn/tv/杭州生活.png" tvg-country="CN" group-title="中国·浙江·杭州",杭州生活
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230472/index.m3u8
+#EXTINF:-1 tvg-name="萧山生活" tvg-country="CN" group-title="中国·浙江·杭州",萧山生活
+http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="新昌生活" tvg-id="新昌生活频道" tvg-logo="http://tv.haoqu99.com/e/data/images/notemp.gif" tvg-country="CN" group-title="中国·浙江·绍兴",新昌生活
+http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
+#EXTINF:-1 tvg-name="广德生活" tvg-id="广德生活" tvg-logo="https://www.xn--rgv465a.top/tvlogo/广德生活.png" tvg-country="CN" group-title="中国·安徽·宣城",广德生活
+https://live.gdtv.ah.cn/live/newsTV.m3u8
+#EXTINF:-1 tvg-name="福州生活" tvg-id="福州生活" tvg-logo="https://www.xn--rgv465a.top/tvlogo/福州生活.png" tvg-country="CN" group-title="中国·福建·福州",福州生活
+http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
+#EXTINF:-1 tvg-name="FZTV-3 Lifestyle Channel 生活" tvg-id="FZTV3.cn" tvg-logo="https://i.imgur.com/jt7CWDT.png" tvg-country="CN" group-title="中国·福建·福州",FZTV-3 Lifestyle Channel 生活
+http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+#EXTINF:-1 tvg-name="山东茌平生活" tvg-country="CN" group-title="中国·山东·聊城",山东茌平生活
+https://jsylivealone302.iqilu.com/live/chiping_tv02.m3u8
+#EXTINF:-1 tvg-name="南宁都市生活" tvg-country="CN" group-title="中国·广西·南宁",南宁都市生活
+http://hls.nntv.cn/nnlive/WLSH_24.m3u8
+#EXTINF:-1 tvg-name="PTV Home" tvg-id="PTVHome.pk@SD" tvg-country="PK" group-title="海外·巴基斯坦",PTV Home
+http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62
+#EXTINF:-1 tvg-name="Home" tvg-id="Home4K.ru@SD" tvg-country="RU" group-title="海外·俄罗斯",Home
+http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="捷克Food Network" tvg-id="FoodNetwork.cz@SD" tvg-country="CZ" group-title="海外·捷克",捷克Food Network
+http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8
+#EXTINF:-1 tvg-name="捷克Spektrum Home" tvg-id="SpektrumHome.cz@SD" tvg-country="CZ" group-title="海外·捷克",捷克Spektrum Home
+http://88.212.15.50/live/test_home_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="捷克Travel Channel" tvg-id="TravelChannel.cz@SD" tvg-country="CZ" group-title="海外·捷克",捷克Travel Channel
+http://88.212.15.50/live/test_travel_channel_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="Travel Mix" tvg-id="TravelMix4K.ro@SD" tvg-country="RO" group-title="海外·罗马尼亚",Travel Mix
+http://91.235.165.117:8001/play/a08c/index.m3u8
+#EXTINF:-1 tvg-name="美国Food Network" tvg-id="FoodNetwork.us@East" tvg-country="US" group-title="海外·美国",美国Food Network
+http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
+#EXTINF:-1 tvg-name="美国Travel Channel" tvg-id="TravelChannel.us@East" tvg-country="US" group-title="海外·美国",美国Travel Channel
+http://edge02.cdn.omxx.net/live/en/us/unit/travel_channel/index.m3u8
+#EXTINF:-1 tvg-name="Cooking Channel" tvg-id="CookingChannel.us@SD" tvg-country="US" group-title="海外·美国",Cooking Channel
+http://23.237.104.106:8080/USA_COOKING/index.m3u8
+#EXTINF:-1 tvg-name="Food Network EMEA" tvg-id="FoodNetworkEMEA.us@SD" tvg-country="US" group-title="海外·美国",Food Network EMEA
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
+#EXTINF:-1 tvg-name="U Travel" tvg-id="UTravel.ua@SD" tvg-country="UA" group-title="海外·乌克兰",U Travel
+http://194.213.121.1:4321/udp/228.0.0.42:1234
+#EXTINF:-1 tvg-name="匈牙利Food Network" tvg-id="FoodNetwork.hu@SD" tvg-country="HU" group-title="海外·匈牙利",匈牙利Food Network
+http://88.212.7.14/live/fn_hungary/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Spektrum Home" tvg-id="SpektrumHome.hu@SD" tvg-country="HU" group-title="海外·匈牙利",匈牙利Spektrum Home
+http://88.212.7.14/live/spektrum_home_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Travel Channel" tvg-id="TravelChannel.hu@SD" tvg-country="HU" group-title="海外·匈牙利",匈牙利Travel Channel
+http://88.212.7.14/live/travel_hun/index.m3u8
+#EXTINF:-1 tvg-name="Food Food" tvg-id="FoodFood.in@SD" tvg-country="IN" group-title="海外·印度",Food Food
+https://fta.ektv.in/live/143/143_0.m3u8
+#EXTINF:-1 tvg-name="Travelxp Czechia" tvg-id="Travelxp.in@4KCzechia" tvg-country="IN" group-title="海外·印度",Travelxp Czechia
+http://88.212.7.14/live/travel_xp/index.m3u8
+#EXTINF:-1 tvg-name="Travel Channel EMEA" tvg-id="TravelChannelEMEA.uk@SD" tvg-country="GB" group-title="海外·英国",Travel Channel EMEA
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+#EXTINF:-1 tvg-name="爱旅行" tvg-id="爱旅行" tvg-logo="https://live.fanmingming.cn/tv/爱旅行.png" tvg-country="CN" group-title="无明确地区",爱旅行
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230052/index.m3u8
+#EXTINF:-1 tvg-name="四海钓鱼" tvg-id="四海钓鱼" tvg-logo="https://live.fanmingming.cn/tv/四海钓鱼.png" tvg-country="CN" group-title="无明确地区",四海钓鱼
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228662/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="蕭山生活频道" tvg-country="CN" group-title="无明确地区",蕭山生活频道
+https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
+#EXTINF:-1 tvg-name="NEWTV怡伴健康" tvg-id="NEWTV怡伴健康" tvg-logo="https://live.fanmingming.cn/tv/NEWTV怡伴健康.png" tvg-country="CN" group-title="无明确地区",NEWTV怡伴健康
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236220/index.m3u8

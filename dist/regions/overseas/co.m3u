@@ -1,0 +1,83 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="哥伦比亚Zoom" tvg-id="Zoom.co@SD" tvg-country="CO" group-title="综合",哥伦比亚Zoom
+http://138.121.15.230:9002/ZOOM/index.m3u8
+#EXTINF:-1 tvg-name="Bethel Colombia" tvg-id="BethelColombia.co@SD" tvg-country="CO" group-title="综合",Bethel Colombia
+http://138.121.15.230:9002/BETHEL/index.m3u8
+#EXTINF:-1 tvg-name="Cablenoticias" tvg-id="Cablenoticias.co@SD" tvg-country="CO" group-title="综合",Cablenoticias
+http://181.78.211.244:8005/play/a09u/index.m3u8
+#EXTINF:-1 tvg-name="Canal 1" tvg-id="Canal1.co@SD" tvg-country="CO" group-title="综合",Canal 1
+http://138.121.15.230:9002/CANAL-UNO/index.m3u8
+#EXTINF:-1 tvg-name="Canal 12 Valledupar" tvg-id="Canal12Valledupar.co@SD" tvg-country="CO" group-title="综合",Canal 12 Valledupar
+http://181.78.8.199:8000/play/a0e4/index.m3u8
+#EXTINF:-1 tvg-name="Canal 8 Sincelejo" tvg-id="Canal8Sincelejo.co@SD" tvg-country="CO" group-title="综合",Canal 8 Sincelejo
+http://181.78.21.38:8000/play/a0df/index.m3u8
+#EXTINF:-1 tvg-name="Canal Capital" tvg-id="CanalCapital.co@SD" tvg-country="CO" group-title="综合",Canal Capital
+http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8
+#EXTINF:-1 tvg-name="Canal Congreso" tvg-id="CanalCongreso.co@SD" tvg-country="CO" group-title="综合",Canal Congreso
+http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8
+#EXTINF:-1 tvg-name="Canal Dos Yopal" tvg-id="CanalDos.co@SD" tvg-country="CO" group-title="综合",Canal Dos Yopal
+http://131.221.41.94/hls/canal2.m3u8
+#EXTINF:-1 tvg-name="Canal Institucional" tvg-id="CanalInstitucional.co@SD" tvg-country="CO" group-title="综合",Canal Institucional
+http://138.121.15.230:9002/CANAL-INSTITUCIONAL/index.m3u8
+#EXTINF:-1 tvg-name="Canal RCN" tvg-id="CanalRCN.co@SD" tvg-country="CO" group-title="综合",Canal RCN
+http://138.121.15.230:9002/RCN/index.m3u8
+#EXTINF:-1 tvg-name="Canal TRO" tvg-id="CanalTRO.co@SD" tvg-country="CO" group-title="综合",Canal TRO
+http://181.78.211.244:8005/play/a08c/index.m3u8
+#EXTINF:-1 tvg-name="Caracol 2" tvg-id="CaracolHD2.co@SD" tvg-country="CO" group-title="综合",Caracol 2
+http://190.109.2.92:8000/play/a05u/index.m3u8
+#EXTINF:-1 tvg-name="Caracol Internacional" tvg-id="CaracolInternacional.co@SD" tvg-country="CO" group-title="综合",Caracol Internacional
+http://45.238.141.222:8000/play/a0oo/index.m3u8
+#EXTINF:-1 tvg-name="Caracol TV" tvg-id="CaracolTV.co@SD" tvg-country="CO" group-title="综合",Caracol TV
+http://138.121.15.230:9002/CARACOL/index.m3u8
+#EXTINF:-1 tvg-name="El Mundo del Campo" tvg-id="ElMundodelCampo.co@SD" tvg-country="CO" group-title="综合",El Mundo del Campo
+http://181.78.21.38:8000/play/a040/index.m3u8
+#EXTINF:-1 tvg-name="Hogar TV" tvg-id="HogarTV.co@SD" tvg-country="CO" group-title="综合",Hogar TV
+http://181.78.211.244:8005/play/a06w/index.m3u8
+#EXTINF:-1 tvg-name="Memorias del Corazon" tvg-id="MemoriasdelCorazon.co@SD" tvg-country="CO" group-title="综合",Memorias del Corazon
+http://190.60.41.52:25000/play/a051/index.m3u8
+#EXTINF:-1 tvg-name="Memorias TV Classic" tvg-id="MemoriasTVClassic.co@SD" tvg-country="CO" group-title="综合",Memorias TV Classic
+http://190.60.41.52:25000/play/a050/index.m3u8
+#EXTINF:-1 tvg-name="Memorias TV Toons" tvg-id="MemoriasTVToons.co@SD" tvg-country="CO" group-title="综合",Memorias TV Toons
+http://190.60.41.52:25000/play/a054/index.m3u8
+#EXTINF:-1 tvg-name="Memorias TV Tropical" tvg-id="MemoriasTVTropical.co@SD" tvg-country="CO" group-title="综合",Memorias TV Tropical
+http://190.60.41.52:25000/play/a055/index.m3u8
+#EXTINF:-1 tvg-name="NSTV" tvg-id="NSTV.co@SD" tvg-country="CO" group-title="综合",NSTV
+http://138.186.23.7:22281/nstv/nstv/playlist.m3u8
+#EXTINF:-1 tvg-name="NTN24" tvg-id="NTN24.co@SD" tvg-country="CO" group-title="综合",NTN24
+http://186.33.57.100:8000/play/a227/index.m3u8
+#EXTINF:-1 tvg-name="Nuestra Tele Internacional" tvg-id="NuestraTeleInternacional.co@SD" tvg-country="CO" group-title="综合",Nuestra Tele Internacional
+http://170.238.200.199/nuestra-tele/index.m3u8
+#EXTINF:-1 tvg-name="Raizal TV" tvg-id="RaizalTV.co@SD" tvg-country="CO" group-title="综合",Raizal TV
+http://190.60.41.52:25000/play/a03f/index.m3u8
+#EXTINF:-1 tvg-name="RCN Mas" tvg-id="RCNMas.co@SD" tvg-country="CO" group-title="综合",RCN Mas
+http://45.226.205.96:48000/play/a0af/index.m3u8
+#EXTINF:-1 tvg-name="RCN Novelas" tvg-id="RCNNovelas.co@SD" tvg-country="CO" group-title="综合",RCN Novelas
+http://170.238.200.199/rcn-novelas/index.m3u8
+#EXTINF:-1 tvg-name="Rumba TV" tvg-id="RumbaTV.co@SD" tvg-country="CO" group-title="综合",Rumba TV
+http://190.124.20.69/RumbaTV/index.m3u8
+#EXTINF:-1 tvg-name="Senal Colombia" tvg-id="SenalColombia.co@SD" tvg-country="CO" group-title="综合",Senal Colombia
+http://138.121.15.230:9002/SENAL-COLOMBIA/index.m3u8
+#EXTINF:-1 tvg-name="Teleantioquia" tvg-id="Teleantioquia.co@SD" tvg-country="CO" group-title="综合",Teleantioquia
+http://138.121.15.230:9002/TELEANTIOQUIA/index.m3u8
+#EXTINF:-1 tvg-name="Telecafe" tvg-id="Telecafe.co@SD" tvg-country="CO" group-title="综合",Telecafe
+http://138.121.15.230:9002/TELECAFE/index.m3u8
+#EXTINF:-1 tvg-name="Telecaribe" tvg-id="Telecaribe.co@SD" tvg-country="CO" group-title="综合",Telecaribe
+http://138.121.15.230:9002/TELECARIBE/index.m3u8
+#EXTINF:-1 tvg-name="Teleislas" tvg-id="Teleislas.co@SD" tvg-country="CO" group-title="综合",Teleislas
+http://181.78.211.244:8005/play/a08d/index.m3u8
+#EXTINF:-1 tvg-name="TeleNostalgia" tvg-id="TeleNostalgia.co@SD" tvg-country="CO" group-title="综合",TeleNostalgia
+http://190.124.20.69/TeleNostalgia/index.m3u8
+#EXTINF:-1 tvg-name="Telepacifico" tvg-id="Telepacifico.co@SD" tvg-country="CO" group-title="综合",Telepacifico
+http://138.121.15.230:9002/TELEPACIFICO/index.m3u8
+#EXTINF:-1 tvg-name="Trece" tvg-id="Trece.co@SD" tvg-country="CO" group-title="综合",Trece
+http://190.60.46.228:8888/play/a030/index.m3u8
+#EXTINF:-1 tvg-name="TVAgro" tvg-id="TVAgro.co@SD" tvg-country="CO" group-title="综合",TVAgro
+http://181.78.211.244:8005/play/a06z/index.m3u8
+#EXTINF:-1 tvg-name="Win+ Futbol" tvg-id="WinPlusFutbol.co@SD" tvg-country="CO" group-title="综合",Win+ Futbol
+http://190.61.42.218:9000/play/a01s/index.m3u8
+#EXTINF:-1 tvg-name="Memorias TV Film" tvg-id="MemoriasTVFilm.co@SD" tvg-country="CO" group-title="影视剧场",Memorias TV Film
+http://190.60.41.52:25000/play/a052/index.m3u8
+#EXTINF:-1 tvg-name="Memorias TV Series" tvg-id="MemoriasTVSeries.co@SD" tvg-country="CO" group-title="影视剧场",Memorias TV Series
+http://190.60.41.52:25000/play/a053/index.m3u8
+#EXTINF:-1 tvg-name="Claro Musica TV" tvg-id="ClaroMusicaTV.co@SD" tvg-country="CO" group-title="音乐",Claro Musica TV
+http://45.171.64.30:6060/play/a010/index.m3u8

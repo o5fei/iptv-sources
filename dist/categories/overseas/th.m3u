@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="泰国PBS" tvg-country="TH" group-title="海外·泰国",泰国PBS
+http://thaipbs-live.cdn.byteark.com/live-en/playlist_720p/index.m3u8
+#EXTINF:-1 tvg-name="R Channel" tvg-id="RChannel.th@SD" tvg-country="TH" group-title="海外·泰国",R Channel
+http://180.180.243.239/streams/3/hls
+#EXTINF:-1 tvg-name="SBT TV" tvg-id="SBTTV.th@SD" tvg-country="TH" group-title="海外·泰国",SBT TV
+http://122.155.12.107:1935/live/sbt_tv_aac_300/playlist.m3u8
+#EXTINF:-1 tvg-name="泰国 ASTV News 1" tvg-country="TH" group-title="海外·泰国",泰国 ASTV News 1
+http://news1.live14.com/stream/news1_hi.m3u8

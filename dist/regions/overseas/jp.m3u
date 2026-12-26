@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="NHK World-Japan" tvg-id="NHKWorldJapan.jp@SD" tvg-country="JP" group-title="新闻",NHK World-Japan
+https://fta.ektv.in/live/417/master.m3u8

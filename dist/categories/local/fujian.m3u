@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="福州台新闻综合频道" tvg-country="CN" group-title="地方台·福建",福州台新闻综合频道
+http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
+#EXTINF:-1 tvg-name="FZTV-4 Children 少儿" tvg-id="FZTVkids.cn" tvg-logo="https://i.imgur.com/J4WtNTX.png" tvg-country="CN" group-title="地方台·福建",FZTV-4 Children 少儿
+http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
+#EXTINF:-1 tvg-name="福州生活" tvg-id="福州生活" tvg-logo="https://www.xn--rgv465a.top/tvlogo/福州生活.png" tvg-country="CN" group-title="地方台·福建",福州生活
+http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
+#EXTINF:-1 tvg-name="FZTV-3 Lifestyle Channel 生活" tvg-id="FZTV3.cn" tvg-logo="https://i.imgur.com/jt7CWDT.png" tvg-country="CN" group-title="地方台·福建",FZTV-3 Lifestyle Channel 生活
+http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+#EXTINF:-1 tvg-name="田电视台" tvg-country="CN" group-title="地方台·福建",田电视台
+http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="福建云霄综合" tvg-country="CN" group-title="地方台·福建",福建云霄综合
+http://live.zzyxxw.com:85/live/xwzh.m3u8
+#EXTINF:-1 tvg-name="云霄综合" tvg-country="CN" group-title="地方台·福建",云霄综合
+http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian

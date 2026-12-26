@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="土耳其 Power TV" tvg-country="TR" group-title="综合",土耳其 Power TV
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Med Muzik" tvg-id="MedMuzik.tr@SD" tvg-country="TR" group-title="综合",Med Muzik
+http://54.36.110.140/live3/live3.m3u8
+#EXTINF:-1 tvg-name="Satranç TV" tvg-id="BricveSatrancTV.tr@SD" tvg-country="TR" group-title="综合",Satranç TV
+http://139.162.182.79/live/test/index.m3u8
+#EXTINF:-1 tvg-name="TRT Turk" tvg-id="TRTTurk.tr@SD" tvg-country="TR" group-title="综合",TRT Turk
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="TRT World" tvg-id="TRTWorld.tr@SD" tvg-country="TR" group-title="综合",TRT World
+https://fta.ektv.in/live/416/master.m3u8
+#EXTINF:-1 tvg-name="CNN Turk" tvg-id="CNNTurk.tr@SD" tvg-country="TR" group-title="新闻",CNN Turk
+http://85.117.61.84/cnnturk/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 1 Turk" tvg-id="beINSports1Turk.tr@SD" tvg-country="TR" group-title="体育",beIN Sports 1 Turk
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 2 Turk" tvg-id="beINSports2Turk.tr@SD" tvg-country="TR" group-title="体育",beIN Sports 2 Turk
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 3 Turk" tvg-id="beINSports3Turk.tr@SD" tvg-country="TR" group-title="体育",beIN Sports 3 Turk
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 4 Turk" tvg-id="beINSports4Turk.tr@SD" tvg-country="TR" group-title="体育",beIN Sports 4 Turk
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
+#EXTINF:-1 tvg-name="Kanal D Drama" tvg-id="KanalDDrama.tr@SD" tvg-country="TR" group-title="影视剧场",Kanal D Drama
+http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
+#EXTINF:-1 tvg-name="土耳其Cartoon Network" tvg-id="CartoonNetwork.tr@SD" tvg-country="TR" group-title="少儿",土耳其Cartoon Network
+http://176.65.153.40:6002/play/a013/index.m3u8

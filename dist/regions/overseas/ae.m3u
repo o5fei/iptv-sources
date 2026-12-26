@@ -1,0 +1,39 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Al Safwa" tvg-id="AlSafwa.ae@SD" tvg-country="AE" group-title="综合",Al Safwa
+http://edge02.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
+#EXTINF:-1 tvg-name="Al Yawm" tvg-id="AlYawm.ae@SD" tvg-country="AE" group-title="综合",Al Yawm
+http://edge02.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8
+#EXTINF:-1 tvg-name="Fann" tvg-id="Fann.ae@SD" tvg-country="AE" group-title="综合",Fann
+http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
+#EXTINF:-1 tvg-name="Fatafeat" tvg-id="Fatafeat.ae@SD" tvg-country="AE" group-title="综合",Fatafeat
+http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
+#EXTINF:-1 tvg-name="MBC 2" tvg-id="MBC2.ae@SD" tvg-country="AE" group-title="综合",MBC 2
+http://185.9.2.18/chid_375/index.m3u8
+#EXTINF:-1 tvg-name="MBC 3" tvg-id="MBC3.ae@SD" tvg-country="AE" group-title="综合",MBC 3
+http://185.9.2.18/chid_376/index.m3u8
+#EXTINF:-1 tvg-name="MBC Action" tvg-id="MBCAction.ae@SD" tvg-country="AE" group-title="综合",MBC Action
+http://185.9.2.18/chid_378/index.m3u8
+#EXTINF:-1 tvg-name="MBC+ Etisalat" tvg-id="MBCPlusEtisalat.ae@SD" tvg-country="AE" group-title="综合",MBC+ Etisalat
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_elife/index.m3u8
+#EXTINF:-1 tvg-name="MBC+ Power" tvg-id="MBCPlusPower.ae@SD" tvg-country="AE" group-title="综合",MBC+ Power
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
+#EXTINF:-1 tvg-name="OSN Family" tvg-id="OSNFamily.ae@SD" tvg-country="AE" group-title="综合",OSN Family
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
+#EXTINF:-1 tvg-name="Star World Middle East" tvg-id="StarWorldMiddleEast.ae@SD" tvg-country="AE" group-title="综合",Star World Middle East
+http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8
+#EXTINF:-1 tvg-name="Cinema 1" tvg-id="Cinema1.ae@SD" tvg-country="AE" group-title="影视剧场",Cinema 1
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
+#EXTINF:-1 tvg-name="Cinema 2" tvg-id="Cinema2.ae@SD" tvg-country="AE" group-title="影视剧场",Cinema 2
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
+#EXTINF:-1 tvg-name="OSN Movies Hollywood" tvg-id="OSNMoviesHollywood.ae@SD" tvg-country="AE" group-title="影视剧场",OSN Movies Hollywood
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
+#EXTINF:-1 tvg-name="MBC+ Variety" tvg-id="MBCPlusVariety.ae@SD" tvg-country="AE" group-title="综艺娱乐",MBC+ Variety
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network Arabic" tvg-id="CartoonNetworkArabic.ae@SD" tvg-country="AE" group-title="少儿",Cartoon Network Arabic
+http://149.100.11.252:8000/play/a056/index.m3u8
+#EXTINF:-1 tvg-name="Nick Jr. Arabia" tvg-id="NickJrArabia.ae@SD" tvg-country="AE" group-title="少儿",Nick Jr. Arabia
+http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
+#EXTINF:-1 tvg-name="Nickelodeon Arabia" tvg-id="NickelodeonArabia.ae@SD" tvg-country="AE" group-title="少儿",Nickelodeon Arabia
+http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
+#EXTINF:-1 tvg-name="Nicktoons Arabia" tvg-id="NicktoonsArabia.ae@SD" tvg-country="AE" group-title="少儿",Nicktoons Arabia
+http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8

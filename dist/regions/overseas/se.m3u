@@ -1,0 +1,53 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="瑞典TV4" tvg-id="TV4.se@SD" tvg-country="SE" group-title="综合",瑞典TV4
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4/index.m3u8
+#EXTINF:-1 tvg-name="Kanal 5" tvg-id="Kanal5.se@SD" tvg-country="SE" group-title="综合",Kanal 5
+http://edge02.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
+#EXTINF:-1 tvg-name="Kanal 9" tvg-id="Kanal9.se@SD" tvg-country="SE" group-title="综合",Kanal 9
+http://edge02.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8
+#EXTINF:-1 tvg-name="SF-kanalen" tvg-id="SFkanalen.se@SD" tvg-country="SE" group-title="综合",SF-kanalen
+http://edge02.cdn.omxx.net/live/se/se/unit/sf_kanalen/index.m3u8
+#EXTINF:-1 tvg-name="Sjuan" tvg-id="Sjuan.se@SD" tvg-country="SE" group-title="综合",Sjuan
+http://edge02.cdn.omxx.net/live/se/se/unit/sjuan/index.m3u8
+#EXTINF:-1 tvg-name="SVT1" tvg-id="SVT1.se@SD" tvg-country="SE" group-title="综合",SVT1
+http://edge02.cdn.omxx.net/live/se/se/unit/svt_1/index.m3u8
+#EXTINF:-1 tvg-name="SVT2" tvg-id="SVT2.se@SD" tvg-country="SE" group-title="综合",SVT2
+http://edge02.cdn.omxx.net/live/se/se/unit/svt_2/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Guld" tvg-id="TV4Guld.se@SD" tvg-country="SE" group-title="综合",TV4 Guld
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_guld/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Hits" tvg-id="TV4Hits.se@SD" tvg-country="SE" group-title="综合",TV4 Hits
+http://edge02.cdn.omxx.net/live/no/no/unit/c_more_hits_hd/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Hockey" tvg-id="TV4Hockey.se@SD" tvg-country="SE" group-title="综合",TV4 Hockey
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Motor" tvg-id="TV4Motor.se@SD" tvg-country="SE" group-title="综合",TV4 Motor
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_motor/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Sport Live 1" tvg-id="TV4SportLive1.se@SD" tvg-country="SE" group-title="体育",TV4 Sport Live 1
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_1/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Sport Live 2" tvg-id="TV4SportLive2.se@SD" tvg-country="SE" group-title="体育",TV4 Sport Live 2
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Sport Live 3" tvg-id="TV4SportLive3.se@SD" tvg-country="SE" group-title="体育",TV4 Sport Live 3
+http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Sport Live 4" tvg-id="TV4SportLive4.se@SD" tvg-country="SE" group-title="体育",TV4 Sport Live 4
+http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Sportkanalen" tvg-id="TV4Sportkanalen.se@SD" tvg-country="SE" group-title="体育",TV4 Sportkanalen
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Tennis" tvg-id="TV4Tennis.se@SD" tvg-country="SE" group-title="体育",TV4 Tennis
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8
+#EXTINF:-1 tvg-name="V Sport Golf" tvg-id="VSportGolf.se@SD" tvg-country="SE" group-title="体育",V Sport Golf
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
+#EXTINF:-1 tvg-name="V Sport Motor" tvg-id="VSportMotor.se@SD" tvg-country="SE" group-title="体育",V Sport Motor
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
+#EXTINF:-1 tvg-name="V Sport Vinter" tvg-id="VSportVinter.se@SD" tvg-country="SE" group-title="体育",V Sport Vinter
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Film" tvg-id="TV4Film.se@SD" tvg-country="SE" group-title="影视剧场",TV4 Film
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_film/index.m3u8
+#EXTINF:-1 tvg-name="V Film Hits" tvg-id="VFilmHits.se@SD" tvg-country="SE" group-title="影视剧场",V Film Hits
+http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
+#EXTINF:-1 tvg-name="V Film Premiere" tvg-id="VFilmPremiere.se@SD" tvg-country="SE" group-title="影视剧场",V Film Premiere
+http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8
+#EXTINF:-1 tvg-name="V Series" tvg-id="VSeries.se@SD" tvg-country="SE" group-title="影视剧场",V Series
+http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8
+#EXTINF:-1 tvg-name="瑞典National Geographic" tvg-id="NationalGeographic.se@SD" tvg-country="SE" group-title="纪录",瑞典National Geographic
+http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8
+#EXTINF:-1 tvg-name="瑞典Nickelodeon" tvg-id="Nickelodeon.se@SD" tvg-country="SE" group-title="少儿",瑞典Nickelodeon
+http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nickelodeon/index.m3u8

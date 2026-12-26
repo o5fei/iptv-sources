@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="吉林东辽综合" tvg-country="CN" group-title="综合",吉林东辽综合
+http://stream5.jlntv.cn/dl/sd/live.m3u8
+#EXTINF:-1 tvg-name="辽源新闻综合" tvg-country="CN" group-title="综合",辽源新闻综合
+https://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8
+#EXTINF:-1 tvg-name="东丰" tvg-id="东丰" tvg-logo="https://tb.zbds.top/logo/东丰.png" tvg-country="CN" group-title="纪录",东丰
+http://stream5.jlntv.cn/df/sd/live.m3u8?zjild

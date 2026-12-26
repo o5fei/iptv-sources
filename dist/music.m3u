@@ -1,139 +1,69 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="80后音悦台" tvg-logo="https://cmsres.dianzhenkeji.com//files/images/2017/12/14/1513241973460940.png" group-title="音乐",80后音悦台
-http://stream3.hndt.com/now/SFZeH2cb/playlist.m3u8
-#EXTINF:-1 tvg-name="安徽音乐广播" tvg-logo="https://gitee.com/radioer/transparentlogo/raw/master/musicradio/ahyygb.png" group-title="音乐",安徽音乐广播
-https://satellitepull.cnr.cn/live/wxahyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="北京音乐广播" tvg-logo="http://live.cooltv.top/logo/bj974.png" group-title="音乐",北京音乐广播
-https://brtv-radiolive.rbc.cn/alive/fm974.m3u8
-#EXTINF:-1 tvg-name="北京音乐广播FM974" group-title="音乐",北京音乐广播FM974
-http://live.xmcdn.com/live/95/64.m3u8
-#EXTINF:-1 tvg-name="潮流音悦台" tvg-logo="https://cmsres.dianzhenkeji.com//files/images/2017/12/14/1513241956312964.png" group-title="音乐",潮流音悦台
-http://stream3.hndt.com/now/Or5au0KN/playlist.m3u8
-#EXTINF:-1 tvg-name="潮州交通音乐广播FM914" group-title="音乐",潮州交通音乐广播FM914
-http://ls.qingting.fm/live/4594.m3u8
-#EXTINF:-1 tvg-name="郴州音乐交通广播FM1028" group-title="音乐",郴州音乐交通广播FM1028
-http://ls.qingting.fm/live/86747.m3u8
-#EXTINF:-1 tvg-name="沉阳音乐广播路上好朋友FM986" group-title="音乐",沉阳音乐广播路上好朋友FM986
-http://ls.qingting.fm/live/1101.m3u8
-#EXTINF:-1 tvg-name="重庆音乐广播" tvg-logo="https://live.fanmingming.com/radio/重庆音乐广播.png" group-title="音乐",重庆音乐广播
-https://satellitepull.cnr.cn/live/wxcqyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="重庆音乐广播FM881" group-title="音乐",重庆音乐广播FM881
-http://ls.qingting.fm/live/647.m3u8
-#EXTINF:-1 tvg-name="动感音悦台" tvg-logo="http://cnvod.cnr.cn/audio2017/ondemand/img/1100/20190321/1553159793824.jpg" group-title="音乐",动感音悦台
-http://stream3.hndt.com/now/ufjjbZxV/playlist.m3u8
-#EXTINF:-1 tvg-name="风云音乐" tvg-id="风云音乐" tvg-logo="https://www.xn--rgv465a.top/tvlogo/风云音乐.png" group-title="音乐",风云音乐
-https://live.264788.xyz/channel/fengyunyinyue?streamid=be37d16b874e7ba11dd383d7ecd75752&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 tvg-name="格莱美音乐台" tvg-logo="http://cnvod.cnr.cn/audio2017/ondemand/img/1100/20190321/1553160555011.jpg" group-title="音乐",格莱美音乐台
-http://stream3.hndt.com/now/yorSd1X2/playlist.m3u8
-#EXTINF:-1 tvg-name="广东音乐之声" tvg-logo="https://live.fanmingming.com/radio/广东音乐之声.png" group-title="音乐",广东音乐之声
-https://satellitepull.cnr.cn/live/wxgdyyzs/playlist.m3u8
-#EXTINF:-1 tvg-name="广东音乐之声FM993" tvg-id="广东音乐之声 FM99.3" tvg-logo="https://img.gdtv.cn/image/202109/0.070466864478565984968adb1bd6e36150OSS1630576772.png" group-title="音乐",广东音乐之声FM993
-http://live.xmcdn.com/live/74/64.m3u8
-#EXTINF:-1 tvg-name="广西音乐广播" tvg-logo="https://pic.qingting.fm/2015/0225/20150225111148873.png" group-title="音乐",广西音乐广播
-https://satellitepull.cnr.cn/live/wx32gxwygb/playlist.m3u8
-#EXTINF:-1 tvg-name="广西音乐台FM950" group-title="音乐",广西音乐台FM950
-http://ls.qingting.fm/live/4875.m3u8
-#EXTINF:-1 tvg-name="广州汽车音乐电台FM1027" group-title="音乐",广州汽车音乐电台FM1027
-http://ls.qingting.fm/live/52710.m3u8
-#EXTINF:-1 tvg-name="贵州电台音乐广播FM916" group-title="音乐",贵州电台音乐广播FM916
-http://ls.qingting.fm/live/23937.m3u8
-#EXTINF:-1 tvg-name="贵州音乐广播" tvg-logo="https://gitee.com/radioer/transparentlogo/raw/master/musicradio/gzyy.png" group-title="音乐",贵州音乐广播
-https://satellitepull.cnr.cn/live/wx32gzyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="海口音乐广播" group-title="音乐",海口音乐广播
-http://ls.qingting.fm/live/23859.m3u8
-#EXTINF:-1 tvg-name="海南音乐广播" tvg-logo="https://live.fanmingming.com/radio/海南音乐广播.png" group-title="音乐",海南音乐广播
-https://satellitepull.cnr.cn/live/wxhainyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="海南音乐广播FM945" group-title="音乐",海南音乐广播FM945
-http://ls.qingting.fm/live/4878.m3u8
-#EXTINF:-1 tvg-name="河北汽车音乐台" tvg-logo="http://live.cooltv.top/logo/hbqcyyt.png" group-title="音乐",河北汽车音乐台
-https://radio.pull.hebtv.com/live/hebqcyy.m3u8
-#EXTINF:-1 tvg-name="河北音乐广播" tvg-logo="https://live.fanmingming.com/radio/河北音乐广播.png" group-title="音乐",河北音乐广播
-https://satellitepull.cnr.cn/live/wxhebyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="河北音乐广播FM1024" group-title="音乐",河北音乐广播FM1024
-http://ls.qingting.fm/live/1649.m3u8
-#EXTINF:-1 tvg-name="河南音乐广播" tvg-logo="https://live.fanmingming.com/radio/河南音乐广播.png" group-title="音乐",河南音乐广播
-https://stream.hndt.com/live/yinyue/playlist.m3u8
-#EXTINF:-1 tvg-name="鹤壁交通音乐广播FM935" group-title="音乐",鹤壁交通音乐广播FM935
-http://ls.qingting.fm/live/3032681.m3u8
-#EXTINF:-1 tvg-name="黑龙江音乐广播" tvg-logo="https://live.fanmingming.com/radio/黑龙江音乐广播.png" group-title="音乐",黑龙江音乐广播
-https://satellitepull.cnr.cn/live/wx32hljyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="湖北经典音乐广播" tvg-logo="https://gitee.com/radioer/transparentlogo/raw/master/musicradio/hubjdyy.png" group-title="音乐",湖北经典音乐广播
-https://satellitepull.cnr.cn/live/wx32hubyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="惠州音乐广播FM907" group-title="音乐",惠州音乐广播FM907
-http://ls.qingting.fm/live/2212959.m3u8
-#EXTINF:-1 tvg-name="江苏经典流行音乐广播" tvg-logo="https://live.fanmingming.com/radio/江苏经典流行音乐广播.png" group-title="音乐",江苏经典流行音乐广播
-https://satellitepull.cnr.cn/live/wx32jsjdlxyy/playlist.m3u8
-#EXTINF:-1 tvg-name="江苏音乐广播" tvg-logo="https://live.fanmingming.com/radio/江苏音乐广播.png" group-title="音乐",江苏音乐广播
-https://satellitepull.cnr.cn/live/wx32jsyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="江苏音乐广播FM897" group-title="音乐",江苏音乐广播FM897
-http://lzlive.vojs.cn/jAmO6Ng/92/live.m3u8
-#EXTINF:-1 tvg-name="江西音乐广播" tvg-logo="https://gitee.com/radioer/transparentlogo/raw/master/musicradio/jxyy.png" group-title="音乐",江西音乐广播
-https://satellitepull.cnr.cn/live/wx32jiangxyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="辽宁经典音乐广播" tvg-logo="https://gitee.com/radioer/transparentlogo/raw/master/musicradio/lnjdyy.png" group-title="音乐",辽宁经典音乐广播
-https://satellitepull.cnr.cn/live/wxlnwygb/playlist.m3u8
-#EXTINF:-1 tvg-name="龙广音乐广播FM958" group-title="音乐",龙广音乐广播FM958
-http://ls.qingting.fm/live/4969.m3u8
-#EXTINF:-1 tvg-name="芒果音乐台" tvg-logo="http://live.cooltv.top/logo/hunan893.png" group-title="音乐",芒果音乐台
-http://a.live.hnradio.com/yypd/radio120k_yypd.m3u8?auth_key=1588751172-0-0-d97b858279c1c86650172b9913ea4af2
-#EXTINF:-1 tvg-name="民谣音乐台" tvg-logo="https://cmsres.dianzhenkeji.com//files/images/2017/12/14/1513241902428118.png" group-title="音乐",民谣音乐台
-http://stream3.hndt.com/now/DTK5qc83/playlist.m3u8
-#EXTINF:-1 tvg-name="南京音乐广播" tvg-logo="http://live.cooltv.top/logo/njyygb.png" group-title="音乐",南京音乐广播
-http://hls.njgb.com/live_hls/4/playlist.m3u8
-#EXTINF:-1 tvg-name="南寧交通音乐广播FM1074" group-title="音乐",南寧交通音乐广播FM1074
-http://ls.qingting.fm/live/80793.m3u8?aac
-#EXTINF:-1 tvg-name="内蒙古音乐之声" tvg-logo="https://gitee.com/radioer/transparentlogo/raw/master/musicradio/nmgyy.png" group-title="音乐",内蒙古音乐之声
-https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="宁夏音乐广播" tvg-logo="https://gitee.com/radioer/transparentlogo/raw/master/musicradio/宁夏音乐广播.png" group-title="音乐",宁夏音乐广播
-https://satellitepull.cnr.cn/live/wxnxyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="青海交通音乐广播" tvg-logo="https://gitee.com/radioer/transparentlogo/raw/master/musicradio/qhyy.png" group-title="音乐",青海交通音乐广播
-https://satellitepull.cnr.cn/live/wx32qhjtyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="青海交通音乐广播FM972" group-title="音乐",青海交通音乐广播FM972
-http://ls.qingting.fm/live/5009.m3u8
-#EXTINF:-1 tvg-name="山东经典音乐" group-title="音乐",山东经典音乐
-https://audiolive302.iqilu.com/sdradioShenghuo/sdradio04/playlist.m3u8
-#EXTINF:-1 tvg-name="山东经典音乐广播" tvg-logo="https://live.fanmingming.com/radio/山东经典音乐广播.png" group-title="音乐",山东经典音乐广播
-https://satellitepull.cnr.cn/live/wxsdshxxgb/playlist.m3u8
-#EXTINF:-1 tvg-name="山东音乐广播" tvg-logo="https://live.fanmingming.com/radio/山东音乐广播.png" group-title="音乐",山东音乐广播
-https://satellitepull.cnr.cn/live/wxsdyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="山东音乐广播FM991" group-title="音乐",山东音乐广播FM991
-http://ls.qingting.fm/live/1665.m3u8
-#EXTINF:-1 tvg-name="陕西音乐广播" tvg-logo="https://live.fanmingming.com/radio/陕西音乐广播.png" group-title="音乐",陕西音乐广播
-https://satellitepull.cnr.cn/live/wxsxxyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="陕西音乐广播快乐988" tvg-logo="http://live.cooltv.top/logo/sx988.png" group-title="音乐",陕西音乐广播快乐988
-http://satellitepull.cnr.cn/live/wxsxxyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="陕西音乐广播FM988" group-title="音乐",陕西音乐广播FM988
-http://ls.qingting.fm/live/4873.m3u8
-#EXTINF:-1 tvg-name="深圳飞扬音乐971" group-title="音乐",深圳飞扬音乐971
-http://ls.qingting.fm/live/1271.m3u8
-#EXTINF:-1 tvg-name="台中古典音乐台" tvg-logo="http://live.cooltv.top/logo/台中古典音乐台.png" group-title="音乐",台中古典音乐台
-https://onair.family977.com.tw:8977/live.mp3
-#EXTINF:-1 tvg-name="太原音乐广播FM1026" group-title="音乐",太原音乐广播FM1026
-http://ls.qingting.fm/live/1185.m3u8
-#EXTINF:-1 tvg-name="潍坊音乐优生活FM908" group-title="音乐",潍坊音乐优生活FM908
-http://ls.qingting.fm/live/4865.m3u8
-#EXTINF:-1 tvg-name="西安音乐广播FM931" group-title="音乐",西安音乐广播FM931
-http://ls.qingting.fm/live/1612.m3u8
-#EXTINF:-1 tvg-name="襄阳音乐广播" group-title="音乐",襄阳音乐广播
-http://ls.qingting.fm/live/5057.m3u8
-#EXTINF:-1 tvg-name="心灵音乐馆" tvg-logo="https://cmsres.dianzhenkeji.com/anonymous/2021/12/9/f7cb3fc8f0bd8f94cb96fb35e12fbca3.png" group-title="音乐",心灵音乐馆
-http://play-radio-stream3.hndt.com/now/AFqvb0VX/playlist.m3u8
-#EXTINF:-1 tvg-name="星河音乐台" group-title="音乐",星河音乐台
-http://stream.hndt.com/live/1061/playlist.m3u8
-#EXTINF:-1 tvg-name="烟台音乐广播" tvg-logo="https://gitee.com/radioer/photo/raw/main/烟台音乐广播.png" group-title="音乐",烟台音乐广播
-http://live.yantaitv.cn/live/899686f2687848cdbe62b1c27f3b3fc1/111dcc2035384c579cb79a260591a4ea.m3u8
-#EXTINF:-1 tvg-name="云南音乐广播" tvg-logo="http://live.cooltv.top/logo/ynyygb.png" group-title="音乐",云南音乐广播
-https://satellitepull.cnr.cn/live/wxynyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="云南音乐广播FM97" group-title="音乐",云南音乐广播FM97
-http://ls.qingting.fm/live/1929.m3u8
-#EXTINF:-1 tvg-name="中广音乐网" tvg-logo="https://live.fanmingming.com/radio/中广音乐网.png" group-title="音乐",中广音乐网
-http://stream.rcs.revma.com/ks4vsmg3qtzuv
-#EXTINF:-1 tvg-name="珠海电台交通音乐875" group-title="音乐",珠海电台交通音乐875
-http://ls.qingting.fm/live/1275.m3u8
-#EXTINF:-1 tvg-name="AMC音乐" tvg-id="AMC音乐" tvg-logo="https://tb.zbds.top/logo/AMC音乐.png" group-title="音乐",AMC音乐
+#EXTINF:-1 tvg-name="俄罗斯First Music" tvg-country="RU" group-title="音乐",俄罗斯First Music
+http://rtmp.one.by:1200
+#EXTINF:-1 tvg-name="美国MTV" tvg-id="MTV.us@East" tvg-country="US" group-title="音乐",美国MTV
+http://23.237.104.106:8080/USA_MTV/index.m3u8
+#EXTINF:-1 tvg-name="意大利 Euro Indie Music Chart TV" tvg-country="IT" group-title="音乐",意大利 Euro Indie Music Chart TV
+http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
+#EXTINF:-1 tvg-name="英国MTV" tvg-id="MTV.uk@SD" tvg-country="GB" group-title="音乐",英国MTV
+http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
+#EXTINF:-1 tvg-name="AMC音乐" tvg-id="AMC音乐" tvg-logo="https://tb.zbds.top/logo/AMC音乐.png" tvg-country="US" group-title="音乐",AMC音乐
 https://AMChls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-name="AsiaFM亚洲音乐台" tvg-logo="http://live.cooltv.top/logo/asiamusic.png" group-title="音乐",AsiaFM亚洲音乐台
-http://asiafm.hk:8000/asiafm
-#EXTINF:-1 tvg-name="AsiaFM音乐台" tvg-logo="http://live.cooltv.top/logo/asiahd.png" group-title="音乐",AsiaFM音乐台
-http://asiafm.hk:8000/asiahd
-#EXTINF:-1 tvg-name="BravoFM台北都会音乐台" tvg-logo="http://live.cooltv.top/logo/bravofm.png" group-title="音乐",BravoFM台北都会音乐台
-https://onair.bravo913.com.tw:9130/live.mp3
+#EXTINF:-1 tvg-name="B4U Music" tvg-id="B4UMusic.in@India" tvg-country="IN" group-title="音乐",B4U Music
+http://163.61.226.31:9981/stream/channelid/494430938?profile=pass
+#EXTINF:-1 tvg-name="Claro Musica TV" tvg-id="ClaroMusicaTV.co@SD" tvg-country="CO" group-title="音乐",Claro Musica TV
+http://45.171.64.30:6060/play/a010/index.m3u8
+#EXTINF:-1 tvg-name="Dhoom Music" tvg-id="DhoomMusic.in@SD" tvg-country="IN" group-title="音乐",Dhoom Music
+https://fta.ektv.in/live/378/master.m3u8
+#EXTINF:-1 tvg-name="Disco Polo Music" tvg-id="DiscoPoloMusic.pl" tvg-logo="https://i.imgur.com/ZZbuTv7.png" tvg-country="PL" group-title="音乐",Disco Polo Music
+http://185.227.34.179:8080/disco-polo-music/index.m3u8
+#EXTINF:-1 tvg-name="Epic Music" tvg-id="EpicMusic.in@SD" tvg-country="IN" group-title="音乐",Epic Music
+https://fta.ektv.in/live/469/master.m3u8
+#EXTINF:-1 tvg-name="FirstMusicChannelBielorrusia" tvg-country="BY" group-title="音乐",FirstMusicChannelBielorrusia
+http://hz1.teleport.cc/HLS/SD.m3u8
+#EXTINF:-1 tvg-name="FON Music" tvg-id="FONMusic.ru@SD" tvg-country="RU" group-title="音乐",FON Music
+http://185.121.1.163:8083/THTMusic/index.m3u8
+#EXTINF:-1 tvg-name="H!t Music Channel" tvg-id="HtMusicChannel.ro@SD" tvg-country="RO" group-title="音乐",H!t Music Channel
+http://91.235.165.117:8001/play/a01e/index.m3u8
+#EXTINF:-1 tvg-name="JeemTV" tvg-id="JeemTV.qa@SD" tvg-country="QA" group-title="音乐",JeemTV
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
+#EXTINF:-1 tvg-name="Kuriakos Music" tvg-id="KuriakosMusic.pt@SD" tvg-country="PT" group-title="音乐",Kuriakos Music
+http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="M6 Music" tvg-id="M6Music.fr@SD" tvg-country="FR" group-title="音乐",M6 Music
+http://edge02.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8
+#EXTINF:-1 tvg-name="Mi Musica Popular" tvg-id="MiMusicaPopular.us@SD" tvg-country="US" group-title="音乐",Mi Musica Popular
+http://45.226.205.96:48000/play/a0f8/index.m3u8
+#EXTINF:-1 tvg-name="Mi Musica Salsa" tvg-id="MiMusicaSalsa.us@SD" tvg-country="US" group-title="音乐",Mi Musica Salsa
+http://38.134.250.110:8000/play/a02m/index.m3u8
+#EXTINF:-1 tvg-name="MTV Latin America" tvg-id="MTVLatinAmerica.us@Panregional" tvg-country="US" group-title="音乐",MTV Latin America
+http://38.250.174.39:8199/play/a01m/index.m3u8
+#EXTINF:-1 tvg-name="MTV Live" tvg-id="MTVLive.us@SD" tvg-country="US" group-title="音乐",MTV Live
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+#EXTINF:-1 tvg-name="Music Box Classic" tvg-id="MusicBoxClassic.cz@SD" tvg-country="CZ" group-title="音乐",Music Box Classic
+http://88.212.15.50/live/mb_classic/index.m3u8
+#EXTINF:-1 tvg-name="Music Box Dance" tvg-id="MusicBoxDance.cz@SD" tvg-country="CZ" group-title="音乐",Music Box Dance
+http://88.212.15.50/live/mb_dance/index.m3u8
+#EXTINF:-1 tvg-name="Music Box Hits" tvg-id="MusicBoxHits.cz@SD" tvg-country="CZ" group-title="音乐",Music Box Hits
+http://88.212.15.50/live/mb_hits/index.m3u8
+#EXTINF:-1 tvg-name="Music Box Sexy" tvg-id="MusicBoxSexy.cz@SD" tvg-country="CZ" group-title="音乐",Music Box Sexy
+http://88.212.15.50/live/mb_sexy/index.m3u8
+#EXTINF:-1 tvg-name="Music Channel" tvg-id="MusicChannel.ro@SD" tvg-country="RO" group-title="音乐",Music Channel
+http://91.235.165.117:8001/play/a01u/index.m3u8
+#EXTINF:-1 tvg-name="Music India" tvg-id="MusicIndia.in@SD" tvg-country="IN" group-title="音乐",Music India
+https://fta.ektv.in/live/158/master.m3u8
+#EXTINF:-1 tvg-name="Music TV PL" tvg-id="MusicTVPL.pl@SD" tvg-country="PL" group-title="音乐",Music TV PL
+http://edge02.cdn.omxx.net/live/pl/pl/unit/nuta_tv/index.m3u8
+#EXTINF:-1 tvg-name="MusicPlus TV" tvg-id="MusicPlusTV.hu@SD" tvg-country="HU" group-title="音乐",MusicPlus TV
+http://88.212.7.14/live/music_plus/index.m3u8
+#EXTINF:-1 tvg-name="PTC Music" tvg-id="PTCMusic.in@SD" tvg-country="IN" group-title="音乐",PTC Music
+https://cdn.pishow.tv/ott/live/1501/master.m3u8
+#EXTINF:-1 tvg-name="Public Music" tvg-id="PublicMusic.in@SD" tvg-country="IN" group-title="音乐",Public Music
+https://fta.ektv.in/live/240/master.m3u8
+#EXTINF:-1 tvg-name="Punjabi Music" tvg-id="PunjabiMusicHD.in@SD" tvg-country="IN" group-title="音乐",Punjabi Music
+https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-name="Rotana Music" tvg-id="RotanaMusic.sa@SD" tvg-country="SA" group-title="音乐",Rotana Music
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="SMTV" tvg-id="SMTV.id@SD" tvg-country="ID" group-title="音乐",SMTV
+http://122.248.43.242:1935/SMTV/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-name="VH1" tvg-id="VH1.us@East" tvg-country="US" group-title="音乐",VH1
+http://23.237.104.106:8080/USA_VH1/index.m3u8

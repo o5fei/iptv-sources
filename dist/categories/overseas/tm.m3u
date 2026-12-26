@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Asgabat" tvg-country="TM" group-title="海外·土库曼斯坦",Asgabat
+http://217.174.225.146/legacyhls/ch006_720/index.m3u8
+#EXTINF:-1 tvg-name="土库曼斯坦 Turkmenistan Sport" tvg-country="TM" group-title="海外·土库曼斯坦",土库曼斯坦 Turkmenistan Sport
+http://217.174.225.146/hls/ch004_720/index.m3u8?q=?seg-user-zona-iptv.ru-v1-a1.m3u8

@@ -1,0 +1,27 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="24 Horas" tvg-id="24Horas.cl@SD" tvg-country="CL" group-title="综合",24 Horas
+http://186.33.57.100:8000/play/a2sy/index.m3u8
+#EXTINF:-1 tvg-name="智利Mega" tvg-id="Mega.cl@SD" tvg-country="CL" group-title="综合",智利Mega
+http://186.33.57.100:8000/play/a1h4/index.m3u8
+#EXTINF:-1 tvg-name="智利TVN" tvg-id="TVN.cl@SD" tvg-country="CL" group-title="综合",智利TVN
+http://138.121.15.230:9002/TVN/index.m3u8
+#EXTINF:-1 tvg-name="Canal 13" tvg-id="Canal13.cl@SD" tvg-country="CL" group-title="综合",Canal 13
+http://186.33.57.100:8000/play/a1yh/index.m3u8
+#EXTINF:-1 tvg-name="ChileVision" tvg-id="ChileVision.cl@SD" tvg-country="CL" group-title="综合",ChileVision
+http://186.33.57.100:8000/play/a13e/index.m3u8
+#EXTINF:-1 tvg-name="FunBox" tvg-id="FunBox.cl@SD" tvg-country="CL" group-title="综合",FunBox
+http://186.148.196.100:8000/play/a00d
+#EXTINF:-1 tvg-name="La Red" tvg-id="LaRed.cl@SD" tvg-country="CL" group-title="综合",La Red
+http://186.33.57.100:8000/play/a2sz/index.m3u8
+#EXTINF:-1 tvg-name="Mega 2" tvg-id="Mega2.cl@SD" tvg-country="CL" group-title="综合",Mega 2
+http://186.33.57.100:8000/play/a2q5/index.m3u8
+#EXTINF:-1 tvg-name="Nuevo Tiempo TV" tvg-id="NuevoTiempoTV.cl@SD" tvg-country="CL" group-title="综合",Nuevo Tiempo TV
+http://190.181.61.93:8000/play/a00o/index.m3u8
+#EXTINF:-1 tvg-name="V Classic TV" tvg-id="VClassicTV.cl@SD" tvg-country="CL" group-title="综合",V Classic TV
+http://186.148.196.100:8000/play/a02z
+#EXTINF:-1 tvg-name="Via X" tvg-id="ViaX.cl@SD" tvg-country="CL" group-title="综合",Via X
+http://45.170.130.224:8000/play/a025/index.m3u8
+#EXTINF:-1 tvg-name="Zona Latina" tvg-id="ZonaLatina.cl@SD" tvg-country="CL" group-title="综合",Zona Latina
+http://45.170.130.224:8000/play/a00x/index.m3u8
+#EXTINF:-1 tvg-name="TNT Sports Premium Argentina" tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-country="CL" group-title="体育",TNT Sports Premium Argentina
+http://181.78.79.131:8000/play/a0q9

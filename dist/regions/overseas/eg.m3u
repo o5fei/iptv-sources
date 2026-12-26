@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="CBC" tvg-id="CBC.eg@SD" tvg-country="EG" group-title="综合",CBC
+http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
+#EXTINF:-1 tvg-name="Mazzika" tvg-id="Mazzika.eg@SD" tvg-country="EG" group-title="综合",Mazzika
+http://149.100.11.235:8080/Mazzika/index.m3u8

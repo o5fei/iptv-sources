@@ -1,0 +1,57 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="秘鲁 Ovación TV [" tvg-country="PE" group-title="综合",秘鲁 Ovación TV [
+https://5c3fb01839654.streamlock.net:1963/iptvovacion1/liveovacion1tv/playlist.m3u8
+#EXTINF:-1 tvg-name="秘鲁ATV" tvg-id="ATV.pe@SD" tvg-country="PE" group-title="综合",秘鲁ATV
+http://190.93.224.42/ATV/index.m3u8
+#EXTINF:-1 tvg-name="America Television" tvg-id="AmericaTelevision.pe@SD" tvg-country="PE" group-title="综合",America Television
+http://190.93.224.42/AMERICA-TV/index.m3u8
+#EXTINF:-1 tvg-name="ATV Sur" tvg-id="ATVSur.pe@SD" tvg-country="PE" group-title="综合",ATV Sur
+http://190.93.224.42/ATV-SUR/index.m3u8
+#EXTINF:-1 tvg-name="ATV+" tvg-id="ATVPlus.pe@SD" tvg-country="PE" group-title="综合",ATV+
+http://190.93.224.42/ATV-PLUS/index.m3u8
+#EXTINF:-1 tvg-name="ATV+ Noticias" tvg-id="ATVPlus.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f4/Atv_noticias_logo.png" tvg-country="PE" group-title="综合",ATV+ Noticias
+http://45.171.108.253:8888/ATV/index.m3u8
+#EXTINF:-1 tvg-name="Canal IPe" tvg-id="CanalIPe.pe@SD" tvg-country="PE" group-title="综合",Canal IPe
+http://187.102.210.46/IPE/index.m3u8
+#EXTINF:-1 tvg-name="Canal N" tvg-id="CanalN.pe@SD" tvg-country="PE" group-title="综合",Canal N
+http://38.250.174.39:8199/play/a03o/index.m3u8
+#EXTINF:-1 tvg-name="Chikitoonz" tvg-id="Chikitoonz.pe@SD" tvg-country="PE" group-title="综合",Chikitoonz
+http://45.70.201.81:8000/play/a00p/index.m3u8
+#EXTINF:-1 tvg-name="Exitosa TV" tvg-id="ExitosaTV.pe@SD" tvg-country="PE" group-title="综合",Exitosa TV
+http://187.102.210.46/EXITOSA/index.m3u8
+#EXTINF:-1 tvg-name="Global TV" tvg-id="GlobalTV.pe@SD" tvg-country="PE" group-title="综合",Global TV
+http://190.93.224.42/GLOBAL/index.m3u8
+#EXTINF:-1 tvg-name="Juntos TV" tvg-id="JuntosTV.pe@SD" tvg-country="PE" group-title="综合",Juntos TV
+http://45.70.201.81:8000/play/a019/index.m3u8
+#EXTINF:-1 tvg-name="L1" tvg-id="L1.pe@SD" tvg-country="PE" group-title="综合",L1
+http://186.33.57.100:8000/play/a2hh/index.m3u8
+#EXTINF:-1 tvg-name="L1 Max" tvg-id="L1Max.pe@SD" tvg-country="PE" group-title="综合",L1 Max
+http://186.33.57.100:8000/play/a2lc/index.m3u8
+#EXTINF:-1 tvg-name="La Tele" tvg-id="LaTele.pe@SD" tvg-country="PE" group-title="综合",La Tele
+http://190.93.224.42/LA-TELE/index.m3u8
+#EXTINF:-1 tvg-name="Latina" tvg-id="Latina.pe@SD" tvg-country="PE" group-title="综合",Latina
+http://190.93.224.42/LATINA/index.m3u8
+#EXTINF:-1 tvg-name="Movistar Deportes" tvg-id="MovistarDeportes.pe@SD" tvg-country="PE" group-title="综合",Movistar Deportes
+http://186.33.57.100:8000/play/a2m7/index.m3u8
+#EXTINF:-1 tvg-name="Movistar Plus" tvg-id="MovistarPlus.pe@SD" tvg-country="PE" group-title="综合",Movistar Plus
+http://190.108.91.206:9050/play/a0bb/index.m3u8
+#EXTINF:-1 tvg-name="Nativa" tvg-id="Nativa.pe@SD" tvg-country="PE" group-title="综合",Nativa
+http://190.93.224.42/NATIVA-TV/index.m3u8
+#EXTINF:-1 tvg-name="Panamericana TV" tvg-id="PanamericanaTV.pe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/26/Panamericana_tv_2009.png" tvg-country="PE" group-title="综合",Panamericana TV
+http://190.93.224.42/PANAMERICANA/index.m3u8
+#EXTINF:-1 tvg-name="PBO" tvg-id="PBO.pe@SD" tvg-country="PE" group-title="综合",PBO
+http://190.93.224.42/PBO/index.m3u8
+#EXTINF:-1 tvg-name="RPP TV" tvg-id="RPPTV.pe@SD" tvg-country="PE" group-title="综合",RPP TV
+http://190.93.224.42/RPP/index.m3u8
+#EXTINF:-1 tvg-name="Rumbo Minero TV" tvg-id="RumboMineroTV.pe@SD" tvg-country="PE" group-title="综合",Rumbo Minero TV
+http://45.70.201.81:8000/play/a018/index.m3u8
+#EXTINF:-1 tvg-name="Television Tarapoto" tvg-id="TelevisionTarapoto.pe@SD" tvg-country="PE" group-title="综合",Television Tarapoto
+http://45.5.57.58:8000/play/a038/index.m3u8
+#EXTINF:-1 tvg-name="TV Peru" tvg-id="TVPeru.pe@SD" tvg-country="PE" group-title="综合",TV Peru
+http://190.93.224.42/VIVA-TV/index.m3u8
+#EXTINF:-1 tvg-name="TV Peru Noticias" tvg-id="TVPeruNoticias.pe@SD" tvg-country="PE" group-title="综合",TV Peru Noticias
+http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8
+#EXTINF:-1 tvg-name="USMPTV" tvg-id="USMPTV.pe@SD" tvg-country="PE" group-title="综合",USMPTV
+http://187.102.210.46/USMP/index.m3u8
+#EXTINF:-1 tvg-name="Willax TV" tvg-id="WillaxTV.pe@SD" tvg-country="PE" group-title="综合",Willax TV
+http://190.93.224.42/WILLAX/index.m3u8

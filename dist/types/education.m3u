@@ -1,0 +1,45 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="CCTV10" tvg-country="CN" group-title="中国·央视",CCTV10
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228327/42329895.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="中国国际教育1" tvg-country="CN" group-title="中国·全国",中国国际教育1
+http://play.cec-tv.com.cn/channel/cec-tv1.m3u8
+#EXTINF:-1 tvg-name="中国国际教育2" tvg-country="CN" group-title="中国·全国",中国国际教育2
+http://play.cec-tv.com.cn/channel/cec-tv2.m3u8
+#EXTINF:-1 tvg-name="中国国际教育3" tvg-country="CN" group-title="中国·全国",中国国际教育3
+http://play.cec-tv.com.cn/channel/cec-tv3.m3u8
+#EXTINF:-1 tvg-name="中国教育" tvg-country="CN" group-title="中国·全国",中国教育
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228285/42329224.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="中国教育2" tvg-country="CN" group-title="中国·全国",中国教育2
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233746/482524877.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="邯郸科技教育" tvg-country="CN" group-title="中国·河北·邯郸",邯郸科技教育
+https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8?zhebd
+#EXTINF:-1 tvg-name="内蒙古蒙语文化" tvg-country="CN" group-title="中国·内蒙古",内蒙古蒙语文化
+http://play1-qk.nmtv.cn/live/1769652109096027.m3u8
+#EXTINF:-1 tvg-name="上海教育" tvg-country="CN" group-title="中国·上海",上海教育
+http://tencent-live.setv.sh.cn/live/programme_setvweb.m3u8?txSecret=fd19aacaed289e44e3f6d8baa5485a41&txTime=82DF98A7
+#EXTINF:-1 tvg-name="苏州文化生活" tvg-id="苏州文化生活" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/jiangsu/Suzhou3.png" tvg-country="CN" group-title="中国·江苏·苏州",苏州文化生活
+https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
+#EXTINF:-1 tvg-name="教育科技" tvg-country="CN" group-title="中国·浙江",教育科技
+http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江教育" tvg-id="浙江教育" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江教育.png" tvg-country="CN" group-title="中国·浙江",浙江教育
+http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8
+#EXTINF:-1 tvg-name="金华教育科技" tvg-id="金华教育科技" tvg-logo="https://live.fanmingming.cn/tv/金华教育科技.png" tvg-country="CN" group-title="中国·浙江·金华",金华教育科技
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221234568/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="余姚姚江文化" tvg-id="余姚姚江文化频道" tvg-logo="http://tv.haoqu99.com/d/file/2021/0217/small6b718f0bf9eb6e04c2a20eb5c85271051613546702.jpg" tvg-country="CN" group-title="中国·浙江·宁波",余姚姚江文化
+https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
+#EXTINF:-1 tvg-name="上虞文化" tvg-country="CN" group-title="中国·浙江·绍兴",上虞文化
+http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="绍兴文化" tvg-country="CN" group-title="中国·浙江·绍兴",绍兴文化
+http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8?zzhed?
+#EXTINF:-1 tvg-name="山东教育卫视" tvg-country="CN" group-title="中国·山东",山东教育卫视
+http://livewai.sdetv.com.cn/live/da4ebbb91ee8468db5a9d230a535391f_transios/playlist.m3u8
+#EXTINF:-1 tvg-name="安阳科教" tvg-country="CN" group-title="中国·河南·安阳",安阳科教
+http://zhpull.dxhmt.cn:80/anyang/24edb37167474b17948c6fbaf09890b8/playlist.m3u8
+#EXTINF:-1 tvg-name="荆门教育" tvg-id="荆门教育频道" tvg-logo="http://tv.haoqu99.com/d/file/2016/1019/ef25af68af87269fe0a1200b4501213c.jpg" tvg-country="CN" group-title="中国·湖北·荆门",荆门教育
+http://stream.jmtv.com.cn/ggsh/sd/live.m3u8
+#EXTINF:-1 tvg-name="四川科教" tvg-id="四川科教" tvg-logo="https://gitee.com/suxuang/epglogo/raw/master/sichuan/Sichuan7.png" tvg-country="CN" group-title="中国·四川",四川科教
+http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
+#EXTINF:-1 tvg-name="Science &amp; Vie TV" tvg-id="ScienceVieTV.fr@SD" tvg-country="FR" group-title="海外·法国",Science &amp; Vie TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="爱科学" tvg-id="爱科学" tvg-logo="https://live.fanmingming.cn/tv/爱科学.png" tvg-country="CN" group-title="无明确地区",爱科学
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235603/1/index.m3u8?fmt=ts2hls

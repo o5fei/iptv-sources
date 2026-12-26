@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="兵团八师石河子新闻综合" tvg-id="兵团八师石河子新闻综合" tvg-logo="https://livecdn.zbds.org/logo/兵团八师石河子新闻综合.png" tvg-country="CN" group-title="综合",兵团八师石河子新闻综合
+http://124.88.144.73:1935/live/xwzh/playlist.m3u8?zxinjd
+#EXTINF:-1 tvg-name="石河子新闻综合" tvg-country="CN" group-title="综合",石河子新闻综合
+http://124.88.144.73:1935/live/xwzh/playlist.m3u8

@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="广安公共" tvg-id="广安公共频道" tvg-logo="http://tv.haoqu99.com/d/file/2018/0119/smallecdf931f3ab319cad5df7d6381c315001516354852.jpg" tvg-country="CN" group-title="综合",广安公共
+http://live1.gatv.com.cn:85/live/GGPD.m3u8
+#EXTINF:-1 tvg-name="广安新闻综合" tvg-id="广安新闻综合频道" tvg-logo="http://tv.haoqu99.com/d/file/2018/0119/smallbcc0164044a54a4ccf90c32eaf904fd31516354774.jpg" tvg-country="CN" group-title="综合",广安新闻综合
+http://live1.gatv.com.cn:85/live/XWZH.m3u8

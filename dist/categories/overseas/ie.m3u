@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Cula4" tvg-id="Cula4.ie@SD" tvg-country="IE" group-title="海外·爱尔兰",Cula4
+http://41.180.140.146:4200/bysid/2106
+#EXTINF:-1 tvg-name="RTEjr" tvg-id="RTEjr.ie@SD" tvg-country="IE" group-title="海外·爱尔兰",RTEjr
+http://41.180.140.146:4200/bysid/2117
+#EXTINF:-1 tvg-name="Premier Sports 1" tvg-id="PremierSports1.ie@SD" tvg-country="IE" group-title="海外·爱尔兰",Premier Sports 1
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
+#EXTINF:-1 tvg-name="Premier Sports 2" tvg-id="PremierSports2.ie@SD" tvg-country="IE" group-title="海外·爱尔兰",Premier Sports 2
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8

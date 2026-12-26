@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="万荣综合" tvg-id="万荣综合" tvg-logo="https://livecdn.zbds.org/logo/万荣综合.png" tvg-country="CN" group-title="综合",万荣综合
+http://60.222.246.220:19433/hls1.m3u8
+#EXTINF:-1 tvg-name="闻喜综合" tvg-country="CN" group-title="综合",闻喜综合
+https://www.wxhcgbds.com:8081/channelTv/WXTV_1.flv

@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="兵团可克达拉综合" tvg-country="CN" group-title="综合",兵团可克达拉综合
+http://test5.btzx.com.cn:80/live/kkdl.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="兵团四师可克达拉综合" tvg-country="CN" group-title="综合",兵团四师可克达拉综合
+http://test5.btzx.com.cn/live/kkdl.stream/playlist.m3u8?zxinjd

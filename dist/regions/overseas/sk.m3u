@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="斯洛伐克TV 8" tvg-country="SK" group-title="综合",斯洛伐克TV 8
+http://109.74.145.11:1935/tv8/mp4:tv8.stream_360p/chunklist_w974670813.m3u8
+#EXTINF:-1 tvg-name="Prima love SK" tvg-id="PrimaloveSK.sk@SD" tvg-country="SK" group-title="综合",Prima love SK
+http://88.212.15.50/live/prima_love_avc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="TeleviziaOSEM" tvg-country="SK" group-title="综合",TeleviziaOSEM
+http://109.74.145.11:1935/tv8/mp4:tv8.stream_360p/playlist.m3u8
+#EXTINF:-1 tvg-name="TVRužinov" tvg-country="SK" group-title="综合",TVRužinov
+http://lb.streaming.sk/tvruzinov/stream/playlist.m3u8

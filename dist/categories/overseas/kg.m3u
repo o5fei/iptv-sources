@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Manas TV" tvg-id="ManasTV.kg@SD" tvg-country="KG" group-title="海外·吉尔吉斯斯坦",Manas TV
+http://212.42.111.152:8080/hls/manas.m3u8

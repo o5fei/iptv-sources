@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="武进新闻" tvg-country="CN" group-title="新闻",武进新闻
+https://live.wjyanghu.com/live/CH1.m3u8?zjiangsd
+#EXTINF:-1 tvg-name="武进生活" tvg-country="CN" group-title="生活",武进生活
+https://live.wjyanghu.com/live/CH2.m3u8?zjiangsd

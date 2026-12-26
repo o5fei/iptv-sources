@@ -1,0 +1,23 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="好消息电视台" tvg-country="TW" group-title="台湾",好消息电视台
+http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-1.m3u8
+#EXTINF:-1 tvg-name="民视闽南" tvg-country="TW" group-title="台湾",民视闽南
+http://37.27.111.214:8080/live/6/hls.m3u8
+#EXTINF:-1 tvg-name="人间卫视" tvg-id="人间卫视" tvg-logo="https://live.zbds.top/logo/人间卫视.png" tvg-country="TW" group-title="台湾",人间卫视
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
+#EXTINF:-1 tvg-name="生命电视" tvg-country="TW" group-title="台湾",生命电视
+http://61.216.67.119:1935/lifetv/lifetv.stream/manifest.m3u8
+#EXTINF:-1 tvg-name="世纪综合" tvg-country="TW" group-title="台湾",世纪综合
+http://61.58.60.230:9319/live/49.m3u8
+#EXTINF:-1 tvg-name="唯心电视" tvg-id="WXTV.tw@SD" tvg-country="TW" group-title="台湾",唯心电视
+https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+#EXTINF:-1 tvg-name="中视" tvg-country="TW" group-title="台湾",中视
+http://37.27.111.214:8080/live/7/hls.m3u8
+#EXTINF:-1 tvg-name="GOOD TV CH1 综合台" tvg-id="GoodTV.tw@SD" tvg-country="TW" group-title="台湾",GOOD TV CH1 综合台
+https://live.streamingfast.net/osmflivech1.m3u8
+#EXTINF:-1 tvg-name="GOOD TV CH2 真理台" tvg-id="Good2.tw@SD" tvg-country="TW" group-title="台湾",GOOD TV CH2 真理台
+https://live.streamingfast.net/osmflivech2.m3u8
+#EXTINF:-1 tvg-name="GOOD好消息1" tvg-country="TW" group-title="台湾",GOOD好消息1
+http://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch1-1.m3u8
+#EXTINF:-1 tvg-name="GOOD好消息2" tvg-country="TW" group-title="台湾",GOOD好消息2
+http://live.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-1.m3u8

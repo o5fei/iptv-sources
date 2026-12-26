@@ -1,0 +1,141 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="匈牙利ATV" tvg-id="ATV.hu@SD" tvg-country="HU" group-title="综合",匈牙利ATV
+http://88.212.7.14/live/test_atv_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-name="匈牙利HGTV" tvg-id="HGTV.hu@SD" tvg-country="HU" group-title="综合",匈牙利HGTV
+http://88.212.7.14/live/hgtv_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Minimax" tvg-id="Minimax.hu@SD" tvg-country="HU" group-title="综合",匈牙利Minimax
+http://88.212.7.14/live/minimax_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Spektrum" tvg-id="Spektrum.hu@SD" tvg-country="HU" group-title="综合",匈牙利Spektrum
+http://88.212.7.14/live/spektrum_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利TLC" tvg-id="TLC.hu@SD" tvg-country="HU" group-title="综合",匈牙利TLC
+http://88.212.7.14/live/tlc_hungary/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利TV Paprika" tvg-id="TVPaprika.hu@SD" tvg-country="HU" group-title="综合",匈牙利TV Paprika
+http://88.212.7.14/live/parpika_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利TV4" tvg-id="TV4.hu@SD" tvg-country="HU" group-title="综合",匈牙利TV4
+http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-name="Arena4" tvg-id="Arena4.hu@SD" tvg-country="HU" group-title="综合",Arena4
+http://88.212.7.14/live/arena4/index.m3u8
+#EXTINF:-1 tvg-name="ATV Spirit" tvg-id="ATVSpirit.hu@SD" tvg-country="HU" group-title="综合",ATV Spirit
+http://88.212.7.14/live/test_atv_spirit/playlist.m3u8
+#EXTINF:-1 tvg-name="Dikh TV" tvg-id="DikhTV.hu@SD" tvg-country="HU" group-title="综合",Dikh TV
+http://88.212.7.14/live/dikh/index.m3u8
+#EXTINF:-1 tvg-name="Duna" tvg-id="Duna.hu@SD" tvg-country="HU" group-title="综合",Duna
+http://88.212.7.14/live/duna_hun/index.m3u8
+#EXTINF:-1 tvg-name="Duna World" tvg-id="DunaWorld.hu@SD" tvg-country="HU" group-title="综合",Duna World
+http://88.212.7.14/live/duna_world_hun/index.m3u8
+#EXTINF:-1 tvg-name="FEM3" tvg-id="FEM3.hu" tvg-logo="https://i.imgur.com/AF4Sz8Z.png" tvg-country="HU" group-title="综合",FEM3
+http://88.212.7.14/live/test_fem3_atktv/playlist.m3u8
+#EXTINF:-1 tvg-name="Izaura TV" tvg-id="IzauraTV.hu@SD" tvg-country="HU" group-title="综合",Izaura TV
+http://88.212.7.14/live/izaura/index.m3u8
+#EXTINF:-1 tvg-name="JimJam" tvg-id="JimJam.hu@SD" tvg-country="HU" group-title="综合",JimJam
+http://88.212.7.14/live/jim_jam_hun/index.m3u8
+#EXTINF:-1 tvg-name="JimJam Czechia" tvg-id="JimJam.hu@Czechia" tvg-country="HU" group-title="综合",JimJam Czechia
+http://88.212.15.50/live/test_jim_jam/playlist.m3u8
+#EXTINF:-1 tvg-name="Jocky TV" tvg-id="JockyTV.hu@SD" tvg-country="HU" group-title="综合",Jocky TV
+http://88.212.7.14/live/jocky/index.m3u8
+#EXTINF:-1 tvg-name="Kolyokklub" tvg-id="Kolyokklub.hu@SD" tvg-country="HU" group-title="综合",Kolyokklub
+http://88.212.7.14/live/kolyokklub_atk/index.m3u8
+#EXTINF:-1 tvg-name="Life TV" tvg-id="LifeTV.hu@SD" tvg-country="HU" group-title="综合",Life TV
+http://88.212.7.14/live/lifetv/index.m3u8
+#EXTINF:-1 tvg-name="M1" tvg-id="M1.hu@HD" tvg-country="HU" group-title="综合",M1
+http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-name="M2" tvg-id="M2.hu@SD" tvg-country="HU" group-title="综合",M2
+http://88.212.7.14/live/m2_hun/index.m3u8
+#EXTINF:-1 tvg-name="M5" tvg-id="M5.hu@SD" tvg-country="HU" group-title="综合",M5
+http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-name="Magyar Mozi TV" tvg-id="MagyarMoziTV.hu@SD" tvg-country="HU" group-title="综合",Magyar Mozi TV
+http://88.212.7.14/live/mozi/index.m3u8
+#EXTINF:-1 tvg-name="Mozi+" tvg-id="MoziPlus.hu@SD" tvg-country="HU" group-title="综合",Mozi+
+http://88.212.7.14/live/mozi_plusz/index.m3u8
+#EXTINF:-1 tvg-name="Moziklub" tvg-id="Moziklub.hu@SD" tvg-country="HU" group-title="综合",Moziklub
+http://88.212.7.14/live/moziklub_atk/index.m3u8
+#EXTINF:-1 tvg-name="Moziverzum" tvg-id="Moziverzum.hu@SD" tvg-country="HU" group-title="综合",Moziverzum
+http://88.212.7.14/live/moziverzum/index.m3u8
+#EXTINF:-1 tvg-name="Muzsika TV" tvg-id="MuzsikaTV.hu@SD" tvg-country="HU" group-title="综合",Muzsika TV
+http://88.212.7.14/live/test_muzsika_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-name="Ozone TV" tvg-id="OzoneTV.hu@SD" tvg-country="HU" group-title="综合",Ozone TV
+http://88.212.7.14/live/ozone/index.m3u8
+#EXTINF:-1 tvg-name="Prime" tvg-id="Prime.hu@SD" tvg-country="HU" group-title="综合",Prime
+http://88.212.7.14/live/prime/index.m3u8
+#EXTINF:-1 tvg-name="RTL" tvg-id="RTL.hu@SD" tvg-country="HU" group-title="综合",RTL
+http://88.212.7.14/live/test_rtl_klub_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-name="RTL Három" tvg-id="RTL3.hu" tvg-logo="https://www.tvmustra.hu/logok/csatikon/rtl_harom.gif" tvg-country="HU" group-title="综合",RTL Három
+http://88.212.7.14/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-name="RTL Kettő" tvg-logo="https://media.port.hu/images/001/707/100x100/203.jpg" tvg-country="HU" group-title="综合",RTL Kettő
+http://88.212.7.14/live/test_rtl2_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-name="RTL Otthon" tvg-id="RTLOtthon.hu@SD" tvg-country="HU" group-title="综合",RTL Otthon
+http://88.212.7.14/live/rtl_otthon_atk/index.m3u8
+#EXTINF:-1 tvg-name="Slager TV" tvg-id="SlagerTV.hu@SD" tvg-country="HU" group-title="综合",Slager TV
+http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-name="Sorozat+" tvg-logo="https://www.tvmustra.hu/logok/csatikon/sorozatplussz.gif" tvg-country="HU" group-title="综合",Sorozat+
+http://88.212.7.14/live/test_sorozat_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-name="Sorozatklub" tvg-id="Sorozatklub.hu@SD" tvg-country="HU" group-title="综合",Sorozatklub
+http://88.212.7.14/live/sorozatklub_atk/index.m3u8
+#EXTINF:-1 tvg-name="Spiler 1" tvg-id="Spiler1.hu@SD" tvg-country="HU" group-title="综合",Spiler 1
+http://88.212.7.14/live/spiler1/index.m3u8
+#EXTINF:-1 tvg-name="Spiler 2" tvg-id="Spiler2.hu@SD" tvg-country="HU" group-title="综合",Spiler 2
+http://88.212.7.14/live/spiler2/index.m3u8
+#EXTINF:-1 tvg-name="Story4" tvg-id="Story4.hu@SD" tvg-country="HU" group-title="综合",Story4
+http://88.212.7.14/live/test_story_4_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-name="Story4 Czechia" tvg-id="Story4.hu@Czechia" tvg-country="HU" group-title="综合",Story4 Czechia
+http://88.212.7.14/live/story_4_cze_atk/index.m3u8
+#EXTINF:-1 tvg-name="Super TV2" tvg-id="SuperTV2.hu@SD" tvg-country="HU" group-title="综合",Super TV2
+http://88.212.7.14/live/test_super_tv2_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-name="The Fishing &amp; Hunting Channel" tvg-id="TheFishingHuntingChannel.hu@SD" tvg-country="HU" group-title="综合",The Fishing &amp; Hunting Channel
+http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
+#EXTINF:-1 tvg-name="TV2" tvg-id="TV2.hu@SD" tvg-country="HU" group-title="综合",TV2
+http://88.212.7.14/live/test_tv_2_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-name="TV2 Sef" tvg-id="TV2Sef.hu@SD" tvg-country="HU" group-title="综合",TV2 Sef
+http://88.212.7.14/live/test_lichi_tv_atk_tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Viasat 3" tvg-id="Viasat3.hu@SD" tvg-country="HU" group-title="综合",Viasat 3
+http://88.212.7.14/live/viasat3/index.m3u8
+#EXTINF:-1 tvg-name="Viasat 6" tvg-id="Viasat6.hu" tvg-logo="https://i.imgur.com/kypSbFX.png" tvg-country="HU" group-title="综合",Viasat 6
+http://88.212.7.14/live/viasat6/index.m3u8
+#EXTINF:-1 tvg-name="Viasat2" tvg-id="Viasat2.hu@SD" tvg-country="HU" group-title="综合",Viasat2
+http://88.212.7.14/live/viasat2/index.m3u8
+#EXTINF:-1 tvg-name="Zenebutik" tvg-id="Zenebutik.hu@SD" tvg-country="HU" group-title="综合",Zenebutik
+http://88.212.7.14/live/zenebutik/index.m3u8
+#EXTINF:-1 tvg-name="M4 Sport" tvg-id="M4Sport.hu@SD" tvg-country="HU" group-title="体育",M4 Sport
+http://88.212.7.14/live/uatlmvixrr/index.m3u8
+#EXTINF:-1 tvg-name="Sport 1" tvg-id="Sport1.hu@SD" tvg-country="HU" group-title="体育",Sport 1
+http://88.212.7.14/live/sport1_hun/index.m3u8
+#EXTINF:-1 tvg-name="Sport 2" tvg-id="Sport2.hu@SD" tvg-country="HU" group-title="体育",Sport 2
+http://88.212.7.14/live/sport2_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Film+" tvg-id="FilmPlus.hu@SD" tvg-country="HU" group-title="影视剧场",匈牙利Film+
+http://88.212.7.14/live/film_plus_hun_atk/index.m3u8
+#EXTINF:-1 tvg-name="Film Cafe" tvg-id="FilmCafe.hu@Hungary" tvg-country="HU" group-title="影视剧场",Film Cafe
+http://88.212.7.14/live/film_cafe/index.m3u8
+#EXTINF:-1 tvg-name="Film4" tvg-id="Film4.hu@SD" tvg-country="HU" group-title="影视剧场",Film4
+http://88.212.7.14/live/film4_hun/index.m3u8
+#EXTINF:-1 tvg-name="TV2 Comedy" tvg-id="TV2Comedy.hu@SD" tvg-country="HU" group-title="综艺娱乐",TV2 Comedy
+http://88.212.7.14/live/tv2_comedy/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Animal Planet" tvg-id="AnimalPlanet.hu@SD" tvg-country="HU" group-title="纪录",匈牙利Animal Planet
+http://88.212.7.14/live/animal_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Discovery Channel" tvg-id="DiscoveryChannel.hu@SD" tvg-country="HU" group-title="纪录",匈牙利Discovery Channel
+http://88.212.7.14/live/discovery_hungary/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利History" tvg-id="History.hu@SD" tvg-country="HU" group-title="纪录",匈牙利History
+http://88.212.7.14/live/history_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Investigation Discovery" tvg-id="InvestigationDiscovery.hu@SD" tvg-country="HU" group-title="纪录",匈牙利Investigation Discovery
+http://88.212.7.14/live/id_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利National Geographic" tvg-id="NationalGeographic.hu@SD" tvg-country="HU" group-title="纪录",匈牙利National Geographic
+http://88.212.7.14/live/ngc_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利National Geographic Wild" tvg-id="NationalGeographicWild.hu@SD" tvg-country="HU" group-title="纪录",匈牙利National Geographic Wild
+http://88.212.7.14/live/ngw_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Disney Channel" tvg-id="DisneyChannel.hu@SD" tvg-country="HU" group-title="少儿",匈牙利Disney Channel
+http://88.212.7.14/live/disney_channel_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Nick Jr." tvg-id="NickJr.hu@SD" tvg-country="HU" group-title="少儿",匈牙利Nick Jr.
+http://88.212.7.14/live/nick_junior_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Nickelodeon" tvg-id="Nickelodeon.hu@SD" tvg-country="HU" group-title="少儿",匈牙利Nickelodeon
+http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-name="匈牙利Nicktoons" tvg-id="Nicktoons.hu@SD" tvg-country="HU" group-title="少儿",匈牙利Nicktoons
+http://88.212.7.14/live/nicktoons_hungary/index.m3u8
+#EXTINF:-1 tvg-name="TV2 Kids" tvg-id="TV2Kids.hu@SD" tvg-country="HU" group-title="少儿",TV2 Kids
+http://88.212.7.14/live/tv2_kids/index.m3u8
+#EXTINF:-1 tvg-name="MusicPlus TV" tvg-id="MusicPlusTV.hu@SD" tvg-country="HU" group-title="音乐",MusicPlus TV
+http://88.212.7.14/live/music_plus/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Food Network" tvg-id="FoodNetwork.hu@SD" tvg-country="HU" group-title="生活",匈牙利Food Network
+http://88.212.7.14/live/fn_hungary/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Spektrum Home" tvg-id="SpektrumHome.hu@SD" tvg-country="HU" group-title="生活",匈牙利Spektrum Home
+http://88.212.7.14/live/spektrum_home_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Travel Channel" tvg-id="TravelChannel.hu@SD" tvg-country="HU" group-title="生活",匈牙利Travel Channel
+http://88.212.7.14/live/travel_hun/index.m3u8

@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="CCTV12" tvg-country="CN" group-title="中国·央视",CCTV12
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228312/42329831.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="黑龙江新闻法治" tvg-id="黑龙江新闻法治频道" tvg-logo="http://tv.haoqu99.com/d/file/2016/0623/20160623113610555.jpg" tvg-country="CN" group-title="中国·黑龙江·齐齐哈尔",黑龙江新闻法治
+https://idclive.hljtv.com:4430/live/hljxw_hd.m3u8

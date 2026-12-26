@@ -6,7 +6,7 @@ on:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 180
     permissions:
       contents: write
     steps:
@@ -21,19 +21,21 @@ jobs:
       - name: parse
         run: node scripts/parse.mjs
       - name: check
-        run: node scripts/check.mjs --concurrency=600 --hostlimit=10 --timeout=6000 --out=check.json
+        run: node scripts/check.mjs --concurrency=300 --hostlimit=8 --timeout=8000 --out=check.json
       - name: retry
-        run: node scripts/retry.mjs --check=check.json --out=check-retry.json --concurrency=150 --timeout=12000
+        run: node scripts/retry.mjs --check=check.json --out=check-retry.json --unprobed=1 --concurrency=150 --hostlimit=8 --timeout=12000
       - name: merge
         run: node scripts/merge.mjs
       - name: verify2
-        run: node scripts/verify2.mjs --check=check-merged.json --out=verify2.json
+        run: node scripts/verify2.mjs --check=check-merged.json --out=verify2.json --concurrency=150 --timeout=8000
+      - name: verify overseas / hmtw
+        run: node scripts/verify_overseas.mjs --check=check-merged.json --v2=verify2.json --out=verify-overseas.json --concurrency=60 --timeout=9000
       - name: build
-        run: node scripts/build.mjs --check=check-merged.json --v2=verify2.json
+        run: node scripts/build.mjs --check=check-merged.json --v2=verify2.json --overseas=verify-overseas.json
       - name: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dist
+          git add dist README.md
           git diff --cached --quiet || git commit -m "chore: update $(date -u +%FT%TZ)"
           git push

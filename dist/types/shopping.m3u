@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="东方购物" tvg-country="CN" group-title="中国·上海",东方购物
+https://ocj2.kksmg.com/ocj2/ocj2.m3u8
+#EXTINF:-1 tvg-name="东方购物·爆款热播" tvg-country="CN" group-title="中国·上海",东方购物·爆款热播
+https://ocj2.kksmg.com/ocj1/ocj1.m3u8

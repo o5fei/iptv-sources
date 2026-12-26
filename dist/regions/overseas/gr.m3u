@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="希腊Ionian Channel" tvg-country="GR" group-title="综合",希腊Ionian Channel
+http://stream.ioniantv.gr:8081/ionian/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Mad TV" tvg-id="MadTV.gr@SD" tvg-country="GR" group-title="综合",Mad TV
+http://edge02.cdn.omxx.net/live/gr/gr/unit/mad_hd/index.m3u8
+#EXTINF:-1 tvg-name="Extra ProNews" tvg-id="ExtraProNews.gr@SD" tvg-country="GR" group-title="新闻",Extra ProNews
+http://62.1.176.18:8888/extra/index.m3u8

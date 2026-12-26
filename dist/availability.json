@@ -1,0 +1,4159 @@
+{
+ "generated_at": "2026-12-26T02:59:06.752Z",
+ "check_time": "2026-12-26T02:18:25.785Z",
+ "verify_time": "2026-12-26T02:09:52.914Z",
+ "overseas_strict_time": "2026-12-26T02:12:28.668Z",
+ "notes": "verified=首轮 + 严格分片校验通过；usable 对港澳台/海外额外要求连续两次严格校验通过；rate=usable/candidates。",
+ "buckets": {
+  "mainland": {
+   "candidates": 18118,
+   "check_ok": 1469,
+   "verified": 1019,
+   "usable": 1019,
+   "rate": 0.0562
+  },
+  "hk": {
+   "candidates": 390,
+   "check_ok": 15,
+   "verified": 9,
+   "usable": 9,
+   "rate": 0.0231
+  },
+  "mo": {
+   "candidates": 66,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "tw": {
+   "candidates": 592,
+   "check_ok": 81,
+   "verified": 45,
+   "usable": 44,
+   "rate": 0.0743
+  },
+  "hmt_other": {
+   "candidates": 53,
+   "check_ok": 2,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0189
+  },
+  "overseas": {
+   "candidates": 13006,
+   "check_ok": 1980,
+   "verified": 1846,
+   "usable": 1790,
+   "rate": 0.1376
+  },
+  "all": {
+   "candidates": 32225,
+   "check_ok": 3547,
+   "verified": 2920,
+   "usable": 2863,
+   "rate": 0.0888
+  }
+ },
+ "by_country": {
+  "中国香港": {
+   "candidates": 390,
+   "check_ok": 15,
+   "verified": 9,
+   "usable": 9,
+   "rate": 0.0231
+  },
+  "美国": {
+   "candidates": 1440,
+   "check_ok": 308,
+   "verified": 295,
+   "usable": 292,
+   "rate": 0.2028
+  },
+  "国际": {
+   "candidates": 1104,
+   "check_ok": 83,
+   "verified": 9,
+   "usable": 9,
+   "rate": 0.0082
+  },
+  "中国台湾": {
+   "candidates": 592,
+   "check_ok": 81,
+   "verified": 45,
+   "usable": 44,
+   "rate": 0.0743
+  },
+  "新加坡": {
+   "candidates": 54,
+   "check_ok": 6,
+   "verified": 5,
+   "usable": 5,
+   "rate": 0.0926
+  },
+  "中国澳门": {
+   "candidates": 66,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "越南": {
+   "candidates": 156,
+   "check_ok": 2,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "法国": {
+   "candidates": 352,
+   "check_ok": 58,
+   "verified": 57,
+   "usable": 56,
+   "rate": 0.1591
+  },
+  "巴西": {
+   "candidates": 342,
+   "check_ok": 55,
+   "verified": 55,
+   "usable": 47,
+   "rate": 0.1374
+  },
+  "希腊": {
+   "candidates": 122,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.0246
+  },
+  "日本": {
+   "candidates": 105,
+   "check_ok": 9,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.0286
+  },
+  "俄罗斯": {
+   "candidates": 568,
+   "check_ok": 76,
+   "verified": 76,
+   "usable": 73,
+   "rate": 0.1285
+  },
+  "印度": {
+   "candidates": 1899,
+   "check_ok": 413,
+   "verified": 408,
+   "usable": 397,
+   "rate": 0.2091
+  },
+  "阿尔巴尼亚": {
+   "candidates": 18,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "阿根廷": {
+   "candidates": 256,
+   "check_ok": 27,
+   "verified": 27,
+   "usable": 26,
+   "rate": 0.1016
+  },
+  "亚美尼亚": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "澳大利亚": {
+   "candidates": 75,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0133
+  },
+  "奥地利": {
+   "candidates": 51,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0196
+  },
+  "加拿大": {
+   "candidates": 169,
+   "check_ok": 9,
+   "verified": 9,
+   "usable": 9,
+   "rate": 0.0533
+  },
+  "阿塞拜疆": {
+   "candidates": 12,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0833
+  },
+  "白俄罗斯": {
+   "candidates": 17,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0588
+  },
+  "比利时": {
+   "candidates": 65,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0154
+  },
+  "波黑": {
+   "candidates": 15,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "保加利亚": {
+   "candidates": 7,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "智利": {
+   "candidates": 268,
+   "check_ok": 15,
+   "verified": 15,
+   "usable": 14,
+   "rate": 0.0522
+  },
+  "哥斯达黎加": {
+   "candidates": 9,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.3333
+  },
+  "克罗地亚": {
+   "candidates": 19,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "塞浦路斯": {
+   "candidates": 10,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "捷克": {
+   "candidates": 110,
+   "check_ok": 58,
+   "verified": 58,
+   "usable": 58,
+   "rate": 0.5273
+  },
+  "丹麦": {
+   "candidates": 25,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "多米尼加": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "埃及": {
+   "candidates": 36,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.0556
+  },
+  "爱沙尼亚": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "芬兰": {
+   "candidates": 60,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.05
+  },
+  "格鲁吉亚": {
+   "candidates": 11,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "德国": {
+   "candidates": 343,
+   "check_ok": 32,
+   "verified": 30,
+   "usable": 29,
+   "rate": 0.0845
+  },
+  "匈牙利": {
+   "candidates": 229,
+   "check_ok": 72,
+   "verified": 72,
+   "usable": 72,
+   "rate": 0.3144
+  },
+  "荷兰": {
+   "candidates": 212,
+   "check_ok": 17,
+   "verified": 16,
+   "usable": 16,
+   "rate": 0.0755
+  },
+  "冰岛": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "印度尼西亚": {
+   "candidates": 211,
+   "check_ok": 10,
+   "verified": 10,
+   "usable": 10,
+   "rate": 0.0474
+  },
+  "伊朗": {
+   "candidates": 36,
+   "check_ok": 3,
+   "verified": 2,
+   "usable": 1,
+   "rate": 0.0278
+  },
+  "伊拉克": {
+   "candidates": 19,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.1579
+  },
+  "爱尔兰": {
+   "candidates": 38,
+   "check_ok": 4,
+   "verified": 4,
+   "usable": 4,
+   "rate": 0.1053
+  },
+  "以色列": {
+   "candidates": 90,
+   "check_ok": 9,
+   "verified": 9,
+   "usable": 9,
+   "rate": 0.1
+  },
+  "意大利": {
+   "candidates": 748,
+   "check_ok": 74,
+   "verified": 63,
+   "usable": 62,
+   "rate": 0.0829
+  },
+  "哈萨克斯坦": {
+   "candidates": 26,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.1154
+  },
+  "肯尼亚": {
+   "candidates": 5,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "韩国": {
+   "candidates": 161,
+   "check_ok": 25,
+   "verified": 23,
+   "usable": 23,
+   "rate": 0.1429
+  },
+  "拉脱维亚": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "黎巴嫩": {
+   "candidates": 15,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.1333
+  },
+  "立陶宛": {
+   "candidates": 10,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "墨西哥": {
+   "candidates": 237,
+   "check_ok": 40,
+   "verified": 40,
+   "usable": 39,
+   "rate": 0.1646
+  },
+  "摩尔多瓦": {
+   "candidates": 13,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.1538
+  },
+  "蒙古": {
+   "candidates": 42,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "黑山": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "尼日利亚": {
+   "candidates": 15,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "朝鲜": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "北马其顿": {
+   "candidates": 32,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "挪威": {
+   "candidates": 29,
+   "check_ok": 7,
+   "verified": 7,
+   "usable": 7,
+   "rate": 0.2414
+  },
+  "巴拉圭": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "秘鲁": {
+   "candidates": 287,
+   "check_ok": 48,
+   "verified": 48,
+   "usable": 44,
+   "rate": 0.1533
+  },
+  "波兰": {
+   "candidates": 247,
+   "check_ok": 54,
+   "verified": 53,
+   "usable": 52,
+   "rate": 0.2105
+  },
+  "葡萄牙": {
+   "candidates": 71,
+   "check_ok": 5,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0141
+  },
+  "卡塔尔": {
+   "candidates": 117,
+   "check_ok": 52,
+   "verified": 52,
+   "usable": 51,
+   "rate": 0.4359
+  },
+  "罗马尼亚": {
+   "candidates": 252,
+   "check_ok": 48,
+   "verified": 48,
+   "usable": 48,
+   "rate": 0.1905
+  },
+  "沙特阿拉伯": {
+   "candidates": 99,
+   "check_ok": 7,
+   "verified": 7,
+   "usable": 7,
+   "rate": 0.0707
+  },
+  "塞尔维亚": {
+   "candidates": 14,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "斯洛伐克": {
+   "candidates": 15,
+   "check_ok": 4,
+   "verified": 4,
+   "usable": 4,
+   "rate": 0.2667
+  },
+  "斯洛文尼亚": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "英国": {
+   "candidates": 340,
+   "check_ok": 77,
+   "verified": 75,
+   "usable": 69,
+   "rate": 0.2029
+  },
+  "西班牙": {
+   "candidates": 402,
+   "check_ok": 35,
+   "verified": 33,
+   "usable": 28,
+   "rate": 0.0697
+  },
+  "瑞典": {
+   "candidates": 50,
+   "check_ok": 27,
+   "verified": 27,
+   "usable": 26,
+   "rate": 0.52
+  },
+  "瑞士": {
+   "candidates": 40,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "特立尼达和多巴哥": {
+   "candidates": 5,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "土耳其": {
+   "candidates": 215,
+   "check_ok": 20,
+   "verified": 15,
+   "usable": 14,
+   "rate": 0.0651
+  },
+  "土库曼斯坦": {
+   "candidates": 10,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.2
+  },
+  "乌克兰": {
+   "candidates": 192,
+   "check_ok": 17,
+   "verified": 16,
+   "usable": 16,
+   "rate": 0.0833
+  },
+  "阿联酋": {
+   "candidates": 107,
+   "check_ok": 21,
+   "verified": 21,
+   "usable": 21,
+   "rate": 0.1963
+  },
+  "委内瑞拉": {
+   "candidates": 9,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.1111
+  },
+  "非洲": {
+   "candidates": 4,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.25
+  },
+  "加纳": {
+   "candidates": 3,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.3333
+  },
+  "欧洲": {
+   "candidates": 4,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.25
+  },
+  "菲律宾": {
+   "candidates": 16,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.1875
+  },
+  "泰国": {
+   "candidates": 88,
+   "check_ok": 4,
+   "verified": 4,
+   "usable": 4,
+   "rate": 0.0455
+  },
+  "新西兰": {
+   "candidates": 15,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "喀麦隆": {
+   "candidates": 2,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "乌拉圭": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "巴基斯坦": {
+   "candidates": 123,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.0163
+  },
+  "摩洛哥": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "阿曼": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "哥伦比亚": {
+   "candidates": 247,
+   "check_ok": 107,
+   "verified": 107,
+   "usable": 102,
+   "rate": 0.413
+  },
+  "洪都拉斯": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "吉尔吉斯斯坦": {
+   "candidates": 2,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.5
+  },
+  "孟加拉国": {
+   "candidates": 36,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.0556
+  },
+  "莫桑比克": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "斯里兰卡": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "突尼斯": {
+   "candidates": 2,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "马来西亚": {
+   "candidates": 19,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "埃塞俄比亚": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "巴林": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "玻利维亚": {
+   "candidates": 2,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.5
+  },
+  "赤道几内亚": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "卢旺达": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "萨尔瓦多": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "巴拿马": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "南非": {
+   "candidates": 22,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0455
+  }
+ },
+ "by_source": {
+  "EvilCult__iptv-m3u-maker": {
+   "candidates": 241,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "imDazui__Tvlist-awesome-m3u-m3u8": {
+   "candidates": 12803,
+   "check_ok": 448,
+   "verified": 377,
+   "usable": 376,
+   "rate": 0.0294
+  },
+  "iptv-org__iptv": {
+   "candidates": 9810,
+   "check_ok": 1747,
+   "verified": 1715,
+   "usable": 1661,
+   "rate": 0.1693
+  },
+  "Free-TV__IPTV": {
+   "candidates": 1700,
+   "check_ok": 119,
+   "verified": 27,
+   "usable": 25,
+   "rate": 0.0147
+  },
+  "hujingguang__ChinaIPTV": {
+   "candidates": 523,
+   "check_ok": 63,
+   "verified": 58,
+   "usable": 58,
+   "rate": 0.1109
+  },
+  "Kimentanm__aptv": {
+   "candidates": 2710,
+   "check_ok": 307,
+   "verified": 307,
+   "usable": 307,
+   "rate": 0.1133
+  },
+  "ngo5__IPTV": {
+   "candidates": 135,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "Meroser__IPTV": {
+   "candidates": 67,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "nanxunzlq__iptv": {
+   "candidates": 330,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "suxuang__myIPTV": {
+   "candidates": 1662,
+   "check_ok": 148,
+   "verified": 112,
+   "usable": 112,
+   "rate": 0.0674
+  },
+  "vbskycn__iptv": {
+   "candidates": 233,
+   "check_ok": 173,
+   "verified": 172,
+   "usable": 172,
+   "rate": 0.7382
+  },
+  "Yonsm__IPTV": {
+   "candidates": 1666,
+   "check_ok": 542,
+   "verified": 152,
+   "usable": 152,
+   "rate": 0.0912
+  },
+  "fanmingming__live": {
+   "candidates": 342,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "ssili126__tv": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  }
+ },
+ "by_region": {
+  "中国·央视": {
+   "candidates": 2662,
+   "check_ok": 144,
+   "verified": 50,
+   "usable": 50,
+   "rate": 0.0188
+  },
+  "中国·上海": {
+   "candidates": 515,
+   "check_ok": 22,
+   "verified": 15,
+   "usable": 15,
+   "rate": 0.0291
+  },
+  "中国·云南": {
+   "candidates": 153,
+   "check_ok": 19,
+   "verified": 12,
+   "usable": 12,
+   "rate": 0.0784
+  },
+  "中国·香港": {
+   "candidates": 388,
+   "check_ok": 15,
+   "verified": 9,
+   "usable": 9,
+   "rate": 0.0232
+  },
+  "中国·北京": {
+   "candidates": 355,
+   "check_ok": 32,
+   "verified": 19,
+   "usable": 19,
+   "rate": 0.0535
+  },
+  "中国·吉林": {
+   "candidates": 148,
+   "check_ok": 17,
+   "verified": 14,
+   "usable": 14,
+   "rate": 0.0946
+  },
+  "中国·四川": {
+   "candidates": 201,
+   "check_ok": 12,
+   "verified": 8,
+   "usable": 8,
+   "rate": 0.0398
+  },
+  "中国·天津": {
+   "candidates": 162,
+   "check_ok": 9,
+   "verified": 6,
+   "usable": 6,
+   "rate": 0.037
+  },
+  "中国·宁夏": {
+   "candidates": 98,
+   "check_ok": 9,
+   "verified": 5,
+   "usable": 5,
+   "rate": 0.051
+  },
+  "中国·安徽": {
+   "candidates": 165,
+   "check_ok": 16,
+   "verified": 11,
+   "usable": 11,
+   "rate": 0.0667
+  },
+  "中国·山东": {
+   "candidates": 331,
+   "check_ok": 19,
+   "verified": 9,
+   "usable": 9,
+   "rate": 0.0272
+  },
+  "中国·山西": {
+   "candidates": 119,
+   "check_ok": 9,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.0252
+  },
+  "中国·广东": {
+   "candidates": 367,
+   "check_ok": 48,
+   "verified": 17,
+   "usable": 17,
+   "rate": 0.0463
+  },
+  "中国·广西": {
+   "candidates": 109,
+   "check_ok": 15,
+   "verified": 8,
+   "usable": 8,
+   "rate": 0.0734
+  },
+  "中国·新疆": {
+   "candidates": 175,
+   "check_ok": 19,
+   "verified": 11,
+   "usable": 11,
+   "rate": 0.0629
+  },
+  "中国·江苏": {
+   "candidates": 334,
+   "check_ok": 20,
+   "verified": 7,
+   "usable": 7,
+   "rate": 0.021
+  },
+  "中国·江西": {
+   "candidates": 191,
+   "check_ok": 17,
+   "verified": 7,
+   "usable": 7,
+   "rate": 0.0366
+  },
+  "中国·河北": {
+   "candidates": 179,
+   "check_ok": 14,
+   "verified": 12,
+   "usable": 12,
+   "rate": 0.067
+  },
+  "中国·河南": {
+   "candidates": 285,
+   "check_ok": 16,
+   "verified": 11,
+   "usable": 11,
+   "rate": 0.0386
+  },
+  "中国·浙江": {
+   "candidates": 450,
+   "check_ok": 41,
+   "verified": 34,
+   "usable": 34,
+   "rate": 0.0756
+  },
+  "中国·海南·三亚": {
+   "candidates": 5,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·海南": {
+   "candidates": 97,
+   "check_ok": 6,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.0309
+  },
+  "中国·湖北": {
+   "candidates": 174,
+   "check_ok": 13,
+   "verified": 6,
+   "usable": 6,
+   "rate": 0.0345
+  },
+  "中国·湖南": {
+   "candidates": 417,
+   "check_ok": 19,
+   "verified": 10,
+   "usable": 10,
+   "rate": 0.024
+  },
+  "中国·甘肃": {
+   "candidates": 126,
+   "check_ok": 14,
+   "verified": 8,
+   "usable": 8,
+   "rate": 0.0635
+  },
+  "中国·西藏": {
+   "candidates": 96,
+   "check_ok": 10,
+   "verified": 6,
+   "usable": 6,
+   "rate": 0.0625
+  },
+  "中国·贵州": {
+   "candidates": 123,
+   "check_ok": 14,
+   "verified": 8,
+   "usable": 8,
+   "rate": 0.065
+  },
+  "中国·辽宁": {
+   "candidates": 197,
+   "check_ok": 29,
+   "verified": 15,
+   "usable": 15,
+   "rate": 0.0761
+  },
+  "中国·重庆": {
+   "candidates": 277,
+   "check_ok": 28,
+   "verified": 18,
+   "usable": 18,
+   "rate": 0.065
+  },
+  "中国·陕西": {
+   "candidates": 155,
+   "check_ok": 11,
+   "verified": 9,
+   "usable": 9,
+   "rate": 0.0581
+  },
+  "中国·青海": {
+   "candidates": 104,
+   "check_ok": 12,
+   "verified": 7,
+   "usable": 7,
+   "rate": 0.0673
+  },
+  "中国·内蒙古": {
+   "candidates": 115,
+   "check_ok": 15,
+   "verified": 9,
+   "usable": 9,
+   "rate": 0.0783
+  },
+  "中国·黑龙江·齐齐哈尔": {
+   "candidates": 195,
+   "check_ok": 22,
+   "verified": 19,
+   "usable": 19,
+   "rate": 0.0974
+  },
+  "中国·辽宁·大连": {
+   "candidates": 11,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·江苏·徐州": {
+   "candidates": 102,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.0294
+  },
+  "中国·江苏·淮安": {
+   "candidates": 21,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广东·深圳": {
+   "candidates": 183,
+   "check_ok": 11,
+   "verified": 4,
+   "usable": 4,
+   "rate": 0.0219
+  },
+  "中国·湖南·长沙": {
+   "candidates": 43,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖北·武汉": {
+   "candidates": 28,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.1071
+  },
+  "中国·江苏·苏州": {
+   "candidates": 45,
+   "check_ok": 7,
+   "verified": 7,
+   "usable": 7,
+   "rate": 0.1556
+  },
+  "无明确地区": {
+   "candidates": 3590,
+   "check_ok": 351,
+   "verified": 259,
+   "usable": 259,
+   "rate": 0.0721
+  },
+  "海外·美国": {
+   "candidates": 1440,
+   "check_ok": 308,
+   "verified": 295,
+   "usable": 292,
+   "rate": 0.2028
+  },
+  "海外·国际": {
+   "candidates": 1104,
+   "check_ok": 83,
+   "verified": 9,
+   "usable": 9,
+   "rate": 0.0082
+  },
+  "中国·福建": {
+   "candidates": 143,
+   "check_ok": 16,
+   "verified": 8,
+   "usable": 8,
+   "rate": 0.0559
+  },
+  "中国·全国": {
+   "candidates": 166,
+   "check_ok": 22,
+   "verified": 9,
+   "usable": 9,
+   "rate": 0.0542
+  },
+  "中国·台湾": {
+   "candidates": 571,
+   "check_ok": 81,
+   "verified": 45,
+   "usable": 44,
+   "rate": 0.0771
+  },
+  "中国·湖南·株洲": {
+   "candidates": 20,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·西藏·那曲": {
+   "candidates": 23,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·吉林·延边": {
+   "candidates": 70,
+   "check_ok": 9,
+   "verified": 8,
+   "usable": 8,
+   "rate": 0.1143
+  },
+  "海外·新加坡": {
+   "candidates": 54,
+   "check_ok": 6,
+   "verified": 5,
+   "usable": 5,
+   "rate": 0.0926
+  },
+  "中国·辽宁·沈阳": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·澳门": {
+   "candidates": 66,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·越南": {
+   "candidates": 156,
+   "check_ok": 2,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·法国": {
+   "candidates": 352,
+   "check_ok": 58,
+   "verified": 57,
+   "usable": 56,
+   "rate": 0.1591
+  },
+  "海外·巴西": {
+   "candidates": 342,
+   "check_ok": 55,
+   "verified": 55,
+   "usable": 47,
+   "rate": 0.1374
+  },
+  "海外·希腊": {
+   "candidates": 122,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.0246
+  },
+  "海外·日本": {
+   "candidates": 105,
+   "check_ok": 9,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.0286
+  },
+  "海外·俄罗斯": {
+   "candidates": 568,
+   "check_ok": 76,
+   "verified": 76,
+   "usable": 73,
+   "rate": 0.1285
+  },
+  "海外·印度": {
+   "candidates": 1899,
+   "check_ok": 413,
+   "verified": 408,
+   "usable": 397,
+   "rate": 0.2091
+  },
+  "海外·阿尔巴尼亚": {
+   "candidates": 18,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·阿根廷": {
+   "candidates": 256,
+   "check_ok": 27,
+   "verified": 27,
+   "usable": 26,
+   "rate": 0.1016
+  },
+  "海外·亚美尼亚": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·澳大利亚": {
+   "candidates": 75,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0133
+  },
+  "海外·奥地利": {
+   "candidates": 51,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0196
+  },
+  "海外·加拿大": {
+   "candidates": 169,
+   "check_ok": 9,
+   "verified": 9,
+   "usable": 9,
+   "rate": 0.0533
+  },
+  "海外·阿塞拜疆": {
+   "candidates": 12,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0833
+  },
+  "海外·白俄罗斯": {
+   "candidates": 17,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0588
+  },
+  "海外·比利时": {
+   "candidates": 65,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0154
+  },
+  "海外·波黑": {
+   "candidates": 15,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·保加利亚": {
+   "candidates": 7,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·智利": {
+   "candidates": 268,
+   "check_ok": 15,
+   "verified": 15,
+   "usable": 14,
+   "rate": 0.0522
+  },
+  "中国·福建·福州": {
+   "candidates": 30,
+   "check_ok": 6,
+   "verified": 6,
+   "usable": 6,
+   "rate": 0.2
+  },
+  "海外·哥斯达黎加": {
+   "candidates": 9,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.3333
+  },
+  "海外·克罗地亚": {
+   "candidates": 19,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·塞浦路斯": {
+   "candidates": 10,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·捷克": {
+   "candidates": 110,
+   "check_ok": 58,
+   "verified": 58,
+   "usable": 58,
+   "rate": 0.5273
+  },
+  "海外·丹麦": {
+   "candidates": 25,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·多米尼加": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·埃及": {
+   "candidates": 36,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.0556
+  },
+  "海外·爱沙尼亚": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·芬兰": {
+   "candidates": 60,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.05
+  },
+  "海外·格鲁吉亚": {
+   "candidates": 11,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·德国": {
+   "candidates": 343,
+   "check_ok": 32,
+   "verified": 30,
+   "usable": 29,
+   "rate": 0.0845
+  },
+  "海外·匈牙利": {
+   "candidates": 229,
+   "check_ok": 72,
+   "verified": 72,
+   "usable": 72,
+   "rate": 0.3144
+  },
+  "海外·荷兰": {
+   "candidates": 212,
+   "check_ok": 17,
+   "verified": 16,
+   "usable": 16,
+   "rate": 0.0755
+  },
+  "海外·冰岛": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·印度尼西亚": {
+   "candidates": 211,
+   "check_ok": 10,
+   "verified": 10,
+   "usable": 10,
+   "rate": 0.0474
+  },
+  "海外·伊朗": {
+   "candidates": 36,
+   "check_ok": 3,
+   "verified": 2,
+   "usable": 1,
+   "rate": 0.0278
+  },
+  "海外·伊拉克": {
+   "candidates": 19,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.1579
+  },
+  "海外·爱尔兰": {
+   "candidates": 38,
+   "check_ok": 4,
+   "verified": 4,
+   "usable": 4,
+   "rate": 0.1053
+  },
+  "海外·以色列": {
+   "candidates": 90,
+   "check_ok": 9,
+   "verified": 9,
+   "usable": 9,
+   "rate": 0.1
+  },
+  "海外·意大利": {
+   "candidates": 748,
+   "check_ok": 74,
+   "verified": 63,
+   "usable": 62,
+   "rate": 0.0829
+  },
+  "海外·哈萨克斯坦": {
+   "candidates": 26,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.1154
+  },
+  "海外·肯尼亚": {
+   "candidates": 5,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·韩国": {
+   "candidates": 161,
+   "check_ok": 25,
+   "verified": 23,
+   "usable": 23,
+   "rate": 0.1429
+  },
+  "海外·拉脱维亚": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·黎巴嫩": {
+   "candidates": 15,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.1333
+  },
+  "海外·立陶宛": {
+   "candidates": 10,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·墨西哥": {
+   "candidates": 237,
+   "check_ok": 40,
+   "verified": 40,
+   "usable": 39,
+   "rate": 0.1646
+  },
+  "海外·摩尔多瓦": {
+   "candidates": 13,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.1538
+  },
+  "海外·蒙古": {
+   "candidates": 42,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·黑山": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·尼日利亚": {
+   "candidates": 15,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·朝鲜": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·北马其顿": {
+   "candidates": 32,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·挪威": {
+   "candidates": 29,
+   "check_ok": 7,
+   "verified": 7,
+   "usable": 7,
+   "rate": 0.2414
+  },
+  "海外·巴拉圭": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·秘鲁": {
+   "candidates": 287,
+   "check_ok": 48,
+   "verified": 48,
+   "usable": 44,
+   "rate": 0.1533
+  },
+  "海外·波兰": {
+   "candidates": 247,
+   "check_ok": 54,
+   "verified": 53,
+   "usable": 52,
+   "rate": 0.2105
+  },
+  "海外·葡萄牙": {
+   "candidates": 71,
+   "check_ok": 5,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0141
+  },
+  "海外·卡塔尔": {
+   "candidates": 117,
+   "check_ok": 52,
+   "verified": 52,
+   "usable": 51,
+   "rate": 0.4359
+  },
+  "海外·罗马尼亚": {
+   "candidates": 252,
+   "check_ok": 48,
+   "verified": 48,
+   "usable": 48,
+   "rate": 0.1905
+  },
+  "海外·沙特阿拉伯": {
+   "candidates": 99,
+   "check_ok": 7,
+   "verified": 7,
+   "usable": 7,
+   "rate": 0.0707
+  },
+  "海外·塞尔维亚": {
+   "candidates": 14,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·斯洛伐克": {
+   "candidates": 15,
+   "check_ok": 4,
+   "verified": 4,
+   "usable": 4,
+   "rate": 0.2667
+  },
+  "海外·斯洛文尼亚": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·英国": {
+   "candidates": 340,
+   "check_ok": 77,
+   "verified": 75,
+   "usable": 69,
+   "rate": 0.2029
+  },
+  "海外·西班牙": {
+   "candidates": 402,
+   "check_ok": 35,
+   "verified": 33,
+   "usable": 28,
+   "rate": 0.0697
+  },
+  "海外·瑞典": {
+   "candidates": 50,
+   "check_ok": 27,
+   "verified": 27,
+   "usable": 26,
+   "rate": 0.52
+  },
+  "海外·瑞士": {
+   "candidates": 40,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·特立尼达和多巴哥": {
+   "candidates": 5,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·土耳其": {
+   "candidates": 215,
+   "check_ok": 20,
+   "verified": 15,
+   "usable": 14,
+   "rate": 0.0651
+  },
+  "海外·土库曼斯坦": {
+   "candidates": 10,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.2
+  },
+  "海外·乌克兰": {
+   "candidates": 192,
+   "check_ok": 17,
+   "verified": 16,
+   "usable": 16,
+   "rate": 0.0833
+  },
+  "海外·阿联酋": {
+   "candidates": 107,
+   "check_ok": 21,
+   "verified": 21,
+   "usable": 21,
+   "rate": 0.1963
+  },
+  "海外·委内瑞拉": {
+   "candidates": 9,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.1111
+  },
+  "海外·非洲": {
+   "candidates": 4,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.25
+  },
+  "海外·加纳": {
+   "candidates": 3,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.3333
+  },
+  "中国·海南·三沙": {
+   "candidates": 30,
+   "check_ok": 3,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·福建·厦门": {
+   "candidates": 75,
+   "check_ok": 4,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·安徽·池州": {
+   "candidates": 27,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·安徽·合肥": {
+   "candidates": 15,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·安徽·安庆": {
+   "candidates": 23,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0435
+  },
+  "中国·安徽·蚌埠": {
+   "candidates": 13,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0769
+  },
+  "中国·安徽·亳州": {
+   "candidates": 20,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.1
+  },
+  "中国·安徽·阜阳": {
+   "candidates": 17,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·安徽·滁州": {
+   "candidates": 20,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·安徽·淮北": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·安徽·淮南": {
+   "candidates": 16,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·安徽·黄山": {
+   "candidates": 39,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0256
+  },
+  "中国·安徽·六安": {
+   "candidates": 24,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.0833
+  },
+  "中国·安徽·宿州": {
+   "candidates": 17,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.1176
+  },
+  "中国·安徽·铜陵": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·安徽·芜湖": {
+   "candidates": 24,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·安徽·宣城": {
+   "candidates": 11,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0909
+  },
+  "中国·安徽·马鞍山": {
+   "candidates": 9,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广西·柳州": {
+   "candidates": 6,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广西·贺州": {
+   "candidates": 7,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广西·河池": {
+   "candidates": 13,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广西·玉林": {
+   "candidates": 5,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广西·南宁": {
+   "candidates": 31,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0323
+  },
+  "中国·广西·北海": {
+   "candidates": 7,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广西·百色": {
+   "candidates": 15,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0667
+  },
+  "中国·广西·来宾": {
+   "candidates": 3,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.3333
+  },
+  "中国·广西·梧州": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广西·防城港": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广西·崇左": {
+   "candidates": 10,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广西·桂林": {
+   "candidates": 6,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广西·贵港": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广西·钦州": {
+   "candidates": 5,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·黑龙江·哈尔滨": {
+   "candidates": 38,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·黑龙江·佳木斯": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·黑龙江·鹤岗": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·黑龙江": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·海南·东方": {
+   "candidates": 26,
+   "check_ok": 1,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·河南·郑州": {
+   "candidates": 35,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.0857
+  },
+  "中国·江西·九江": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·江西·吉安": {
+   "candidates": 13,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·山东·青岛": {
+   "candidates": 48,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·辽宁·盘锦": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·辽宁·阜新": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·江苏·扬州": {
+   "candidates": 24,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·江苏·常州": {
+   "candidates": 27,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.0741
+  },
+  "中国·江苏·南京": {
+   "candidates": 82,
+   "check_ok": 8,
+   "verified": 8,
+   "usable": 8,
+   "rate": 0.0976
+  },
+  "中国·河北·唐山": {
+   "candidates": 14,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·河北·石家庄": {
+   "candidates": 40,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·江西·南昌": {
+   "candidates": 12,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·浙江·绍兴": {
+   "candidates": 42,
+   "check_ok": 26,
+   "verified": 26,
+   "usable": 26,
+   "rate": 0.619
+  },
+  "中国·浙江·宁波": {
+   "candidates": 55,
+   "check_ok": 11,
+   "verified": 11,
+   "usable": 11,
+   "rate": 0.2
+  },
+  "中国·广东·惠州": {
+   "candidates": 13,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0769
+  },
+  "中国·四川·成都": {
+   "candidates": 26,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·四川·雅安": {
+   "candidates": 46,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.0652
+  },
+  "中国·内蒙古·锡林郭勒": {
+   "candidates": 3,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.6667
+  },
+  "中国·内蒙古·阿拉善": {
+   "candidates": 2,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 1
+  },
+  "中国·内蒙古·呼伦贝尔": {
+   "candidates": 10,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.2
+  },
+  "中国·云南·迪庆": {
+   "candidates": 15,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·云南·昆明": {
+   "candidates": 37,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖南·益阳": {
+   "candidates": 9,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·江苏·镇江": {
+   "candidates": 37,
+   "check_ok": 10,
+   "verified": 10,
+   "usable": 10,
+   "rate": 0.2703
+  },
+  "中国·山西·太原": {
+   "candidates": 9,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·山西·晋中": {
+   "candidates": 20,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.05
+  },
+  "中国·湖北·宜昌": {
+   "candidates": 16,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·四川·南充": {
+   "candidates": 16,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0625
+  },
+  "中国·河北·邯郸": {
+   "candidates": 41,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.0732
+  },
+  "中国·西藏·阿里": {
+   "candidates": 6,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.3333
+  },
+  "中国·吉林·长春": {
+   "candidates": 18,
+   "check_ok": 4,
+   "verified": 4,
+   "usable": 4,
+   "rate": 0.2222
+  },
+  "中国·河南·开封": {
+   "candidates": 19,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·四川·绵阳": {
+   "candidates": 21,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0476
+  },
+  "中国·海南·海口": {
+   "candidates": 7,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·山东·烟台": {
+   "candidates": 41,
+   "check_ok": 7,
+   "verified": 7,
+   "usable": 7,
+   "rate": 0.1707
+  },
+  "中国·浙江·杭州": {
+   "candidates": 102,
+   "check_ok": 16,
+   "verified": 16,
+   "usable": 16,
+   "rate": 0.1569
+  },
+  "中国·广东·广州": {
+   "candidates": 38,
+   "check_ok": 9,
+   "verified": 8,
+   "usable": 8,
+   "rate": 0.2105
+  },
+  "中国·广东·佛山": {
+   "candidates": 9,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·河南·鹤壁": {
+   "candidates": 9,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广东·珠海": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广东·汕头": {
+   "candidates": 9,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广东·梅州": {
+   "candidates": 11,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广东·中山": {
+   "candidates": 2,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·山东·济南": {
+   "candidates": 57,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·山东·泰安": {
+   "candidates": 40,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·山东·聊城": {
+   "candidates": 21,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.0952
+  },
+  "中国·山东·临沂": {
+   "candidates": 27,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.1111
+  },
+  "中国·山东·德州": {
+   "candidates": 58,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·山东·济宁": {
+   "candidates": 36,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·山东·菏泽": {
+   "candidates": 34,
+   "check_ok": 5,
+   "verified": 5,
+   "usable": 5,
+   "rate": 0.1471
+  },
+  "中国·山东·滨州": {
+   "candidates": 24,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·山东·东营": {
+   "candidates": 21,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·山东·淄博": {
+   "candidates": 20,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.1
+  },
+  "中国·山东·枣庄": {
+   "candidates": 27,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·山东·潍坊": {
+   "candidates": 55,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·山东·威海": {
+   "candidates": 19,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·山东·日照": {
+   "candidates": 27,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·陕西·西安": {
+   "candidates": 38,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·陕西·汉中": {
+   "candidates": 20,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖北·黄石": {
+   "candidates": 14,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·陕西·咸阳": {
+   "candidates": 5,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·陕西·延安": {
+   "candidates": 16,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·陕西·渭南": {
+   "candidates": 6,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·陕西·榆林": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·陕西·商洛": {
+   "candidates": 5,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·陕西·铜川": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·陕西·宝鸡": {
+   "candidates": 17,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·陕西·安康": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·浙江·嘉兴": {
+   "candidates": 32,
+   "check_ok": 7,
+   "verified": 7,
+   "usable": 7,
+   "rate": 0.2188
+  },
+  "中国·浙江·丽水": {
+   "candidates": 25,
+   "check_ok": 19,
+   "verified": 19,
+   "usable": 19,
+   "rate": 0.76
+  },
+  "中国·浙江·湖州": {
+   "candidates": 30,
+   "check_ok": 5,
+   "verified": 5,
+   "usable": 5,
+   "rate": 0.1667
+  },
+  "中国·浙江·衢州": {
+   "candidates": 27,
+   "check_ok": 15,
+   "verified": 15,
+   "usable": 15,
+   "rate": 0.5556
+  },
+  "中国·浙江·金华": {
+   "candidates": 35,
+   "check_ok": 9,
+   "verified": 9,
+   "usable": 9,
+   "rate": 0.2571
+  },
+  "中国·浙江·舟山": {
+   "candidates": 18,
+   "check_ok": 8,
+   "verified": 8,
+   "usable": 8,
+   "rate": 0.4444
+  },
+  "中国·浙江·温州": {
+   "candidates": 35,
+   "check_ok": 13,
+   "verified": 13,
+   "usable": 13,
+   "rate": 0.3714
+  },
+  "中国·江西·赣州": {
+   "candidates": 13,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·江苏·盐城": {
+   "candidates": 20,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·江苏·泰州": {
+   "candidates": 17,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0588
+  },
+  "中国·江苏·南通": {
+   "candidates": 21,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·江苏·无锡": {
+   "candidates": 61,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0164
+  },
+  "中国·江苏·宿迁": {
+   "candidates": 18,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·江苏·连云港": {
+   "candidates": 24,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·辽宁·朝阳": {
+   "candidates": 3,
+   "check_ok": 1,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·欧洲": {
+   "candidates": 4,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.25
+  },
+  "中国·内蒙古·乌兰察布": {
+   "candidates": 15,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.2
+  },
+  "中国·河北·保定": {
+   "candidates": 18,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.1111
+  },
+  "中国·吉林·四平": {
+   "candidates": 5,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.4
+  },
+  "中国·吉林·通化": {
+   "candidates": 20,
+   "check_ok": 8,
+   "verified": 8,
+   "usable": 8,
+   "rate": 0.4
+  },
+  "中国·吉林·白山": {
+   "candidates": 11,
+   "check_ok": 7,
+   "verified": 7,
+   "usable": 7,
+   "rate": 0.6364
+  },
+  "中国·吉林·辽源": {
+   "candidates": 5,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.6
+  },
+  "中国·四川·乐山": {
+   "candidates": 26,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.1154
+  },
+  "中国·四川·广元": {
+   "candidates": 36,
+   "check_ok": 6,
+   "verified": 6,
+   "usable": 6,
+   "rate": 0.1667
+  },
+  "中国·四川·广安": {
+   "candidates": 11,
+   "check_ok": 4,
+   "verified": 4,
+   "usable": 4,
+   "rate": 0.3636
+  },
+  "中国·四川·阿坝": {
+   "candidates": 30,
+   "check_ok": 5,
+   "verified": 5,
+   "usable": 5,
+   "rate": 0.1667
+  },
+  "中国·山西·运城": {
+   "candidates": 15,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.1333
+  },
+  "中国·山西·临汾": {
+   "candidates": 15,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.1333
+  },
+  "中国·山西·朔州": {
+   "candidates": 4,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.5
+  },
+  "中国·广东·东莞": {
+   "candidates": 4,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.25
+  },
+  "中国·新疆·伊犁": {
+   "candidates": 29,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.069
+  },
+  "中国·新疆·昌吉": {
+   "candidates": 5,
+   "check_ok": 2,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·河北·沧州": {
+   "candidates": 22,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0455
+  },
+  "中国·河北·承德": {
+   "candidates": 11,
+   "check_ok": 5,
+   "verified": 5,
+   "usable": 5,
+   "rate": 0.4545
+  },
+  "中国·河北·秦皇岛": {
+   "candidates": 5,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.2
+  },
+  "中国·河北·邢台": {
+   "candidates": 13,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.2308
+  },
+  "中国·河南·南阳": {
+   "candidates": 32,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.0938
+  },
+  "中国·黑龙江·七台河": {
+   "candidates": 12,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0833
+  },
+  "中国·内蒙古·包头": {
+   "candidates": 6,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·内蒙古·鄂尔多斯": {
+   "candidates": 16,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·内蒙古·巴彦淖尔": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·内蒙古·赤峰": {
+   "candidates": 5,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·云南·文山": {
+   "candidates": 48,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·云南·红河": {
+   "candidates": 57,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·云南·丽江": {
+   "candidates": 11,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0909
+  },
+  "中国·云南·德宏": {
+   "candidates": 25,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·云南·西双版纳": {
+   "candidates": 12,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·四川·德阳": {
+   "candidates": 12,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·四川·攀枝花": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·四川·泸州": {
+   "candidates": 12,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·四川·眉山": {
+   "candidates": 18,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·山西·阳泉": {
+   "candidates": 6,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广东·河源": {
+   "candidates": 10,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广东·清远": {
+   "candidates": 11,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广东·阳江": {
+   "candidates": 16,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·新疆·哈密": {
+   "candidates": 6,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·河北·张家口": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·河南·驻马店": {
+   "candidates": 20,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·河南·三门峡": {
+   "candidates": 13,
+   "check_ok": 1,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·河南·洛阳": {
+   "candidates": 39,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·河南·信阳": {
+   "candidates": 22,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·河南·安阳": {
+   "candidates": 23,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.087
+  },
+  "中国·河南·濮阳": {
+   "candidates": 14,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·河南·新乡": {
+   "candidates": 24,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0417
+  },
+  "中国·河南·平顶山": {
+   "candidates": 41,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0244
+  },
+  "中国·河南·焦作": {
+   "candidates": 30,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.1
+  },
+  "中国·河南·许昌": {
+   "candidates": 12,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·河南·商丘": {
+   "candidates": 15,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0667
+  },
+  "中国·河南·周口": {
+   "candidates": 30,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·河南·济源": {
+   "candidates": 5,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·河南·漯河": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖北·十堰": {
+   "candidates": 6,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖北·荆门": {
+   "candidates": 11,
+   "check_ok": 4,
+   "verified": 4,
+   "usable": 4,
+   "rate": 0.3636
+  },
+  "中国·湖南·湘潭": {
+   "candidates": 10,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.2
+  },
+  "中国·甘肃·白银": {
+   "candidates": 7,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·甘肃·酒泉": {
+   "candidates": 13,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·福建·三明": {
+   "candidates": 22,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0455
+  },
+  "中国·福建·龙岩": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·福建·漳州": {
+   "candidates": 11,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.1818
+  },
+  "中国·贵州·安顺": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·贵州·遵义": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·青海·西宁": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·中国台湾": {
+   "candidates": 21,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·港澳台": {
+   "candidates": 53,
+   "check_ok": 2,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0189
+  },
+  "中国·浙江·台州": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·福建·泉州": {
+   "candidates": 12,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·甘肃·兰州": {
+   "candidates": 13,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·甘肃·嘉峪关": {
+   "candidates": 6,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.1667
+  },
+  "中国·四川·凉山": {
+   "candidates": 27,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·云南·昭通": {
+   "candidates": 13,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·云南·保山": {
+   "candidates": 21,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·云南·临沧": {
+   "candidates": 20,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·云南·怒江": {
+   "candidates": 16,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·云南·普洱": {
+   "candidates": 12,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·云南·大理": {
+   "candidates": 17,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·云南·曲靖": {
+   "candidates": 9,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·云南·楚雄": {
+   "candidates": 12,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·云南·玉溪": {
+   "candidates": 14,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·江西·上饶": {
+   "candidates": 9,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广东·江门": {
+   "candidates": 7,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·福建·南平": {
+   "candidates": 9,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖南·张家界": {
+   "candidates": 11,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·西藏·山南": {
+   "candidates": 2,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·西藏·林芝": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·新疆·乌鲁木齐": {
+   "candidates": 19,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖南·邵阳": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·贵州·黔东南": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·菲律宾": {
+   "candidates": 16,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.1875
+  },
+  "海外·泰国": {
+   "candidates": 88,
+   "check_ok": 4,
+   "verified": 4,
+   "usable": 4,
+   "rate": 0.0455
+  },
+  "海外·新西兰": {
+   "candidates": 15,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·喀麦隆": {
+   "candidates": 2,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·乌拉圭": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·巴基斯坦": {
+   "candidates": 123,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.0163
+  },
+  "海外·摩洛哥": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·中国香港": {
+   "candidates": 2,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·四川·甘孜": {
+   "candidates": 14,
+   "check_ok": 3,
+   "verified": 3,
+   "usable": 3,
+   "rate": 0.2143
+  },
+  "中国·湖南·常德": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·福建·宁德": {
+   "candidates": 12,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·甘肃·甘南": {
+   "candidates": 20,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·甘肃·天水": {
+   "candidates": 7,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·甘肃·金昌": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·甘肃·张掖": {
+   "candidates": 5,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.2
+  },
+  "中国·广东·潮州": {
+   "candidates": 11,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0909
+  },
+  "中国·广东·茂名": {
+   "candidates": 13,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·贵州·贵阳": {
+   "candidates": 13,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·贵州·铜仁": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·贵州·黔西南": {
+   "candidates": 7,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·海南·儋州": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·河北·衡水": {
+   "candidates": 22,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.0909
+  },
+  "中国·河北·廊坊": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·黑龙江·伊春": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖北·荆州": {
+   "candidates": 11,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖北·襄阳": {
+   "candidates": 10,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖北·恩施": {
+   "candidates": 14,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖北·随州": {
+   "candidates": 5,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖北·孝感": {
+   "candidates": 15,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖北·黄冈": {
+   "candidates": 12,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖北·仙桃": {
+   "candidates": 6,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖北·鄂州": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖北·咸宁": {
+   "candidates": 10,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.1
+  },
+  "中国·湖南·娄底": {
+   "candidates": 22,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0455
+  },
+  "中国·湖南·永州": {
+   "candidates": 10,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖南·衡阳": {
+   "candidates": 24,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖南·湘西": {
+   "candidates": 14,
+   "check_ok": 2,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0714
+  },
+  "中国·吉林·松原": {
+   "candidates": 5,
+   "check_ok": 4,
+   "verified": 4,
+   "usable": 4,
+   "rate": 0.8
+  },
+  "中国·吉林·白城": {
+   "candidates": 3,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.3333
+  },
+  "中国·江西·抚州": {
+   "candidates": 7,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·江西·萍乡": {
+   "candidates": 5,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·江西·宜春": {
+   "candidates": 6,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.1667
+  },
+  "中国·辽宁·鞍山": {
+   "candidates": 2,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·内蒙古·乌海": {
+   "candidates": 2,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·内蒙古·通辽": {
+   "candidates": 5,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·宁夏·银川": {
+   "candidates": 5,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·青海·海南州": {
+   "candidates": 6,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·青海·海西": {
+   "candidates": 5,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·山西·晋城": {
+   "candidates": 7,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.2857
+  },
+  "中国·山西·长治": {
+   "candidates": 23,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0435
+  },
+  "中国·山西·吕梁": {
+   "candidates": 12,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·四川·宜宾": {
+   "candidates": 12,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·四川·巴中": {
+   "candidates": 15,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0667
+  },
+  "中国·四川·达州": {
+   "candidates": 21,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·四川·自贡": {
+   "candidates": 5,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·新疆·阿勒泰": {
+   "candidates": 4,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.5
+  },
+  "中国·甘肃·平凉": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·新疆·博尔塔拉": {
+   "candidates": 2,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·甘肃·临夏": {
+   "candidates": 3,
+   "check_ok": 1,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·甘肃·定西": {
+   "candidates": 17,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广东·汕尾": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·青海·玉树": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·四川·遂宁": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖南·岳阳": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖南·怀化": {
+   "candidates": 12,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广东·揭阳": {
+   "candidates": 6,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广东·韶关": {
+   "candidates": 5,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广东·湛江": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广东·云浮": {
+   "candidates": 2,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·湖南·郴州": {
+   "candidates": 11,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·新疆·石河子": {
+   "candidates": 12,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.1667
+  },
+  "中国·新疆·新星": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·新疆·昆玉": {
+   "candidates": 2,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.5
+  },
+  "中国·新疆·可克达拉": {
+   "candidates": 2,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 1
+  },
+  "中国·黑龙江·大庆": {
+   "candidates": 7,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·辽宁·丹东": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·山西·忻州": {
+   "candidates": 9,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·甘肃·武威": {
+   "candidates": 3,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.3333
+  },
+  "中国·新疆·和田": {
+   "candidates": 6,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·辽宁·锦州": {
+   "candidates": 6,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·新疆·克拉玛依": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·西藏·拉萨": {
+   "candidates": 3,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.3333
+  },
+  "中国·四川·资阳": {
+   "candidates": 6,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.3333
+  },
+  "中国·甘肃·陇南": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·山西·大同": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·四川·内江": {
+   "candidates": 7,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·贵州·黔南": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·青海·海北": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·青海·海东": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·甘肃·庆阳": {
+   "candidates": 6,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·福建·莆田": {
+   "candidates": 2,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.5
+  },
+  "中国·内蒙古·兴安": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·宁夏·吴忠": {
+   "candidates": 6,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·宁夏·中卫": {
+   "candidates": 2,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·宁夏·固原": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·内蒙古·呼和浩特": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·新疆·巴音郭楞": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·贵州·毕节": {
+   "candidates": 4,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.25
+  },
+  "中国·新疆·塔城": {
+   "candidates": 3,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·新疆·阿克苏": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·广东·肇庆": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·新疆·双河": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·江西·新余": {
+   "candidates": 2,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·江西·鹰潭": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·江西·景德镇": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·海南·陵水": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·新疆·五家渠": {
+   "candidates": 1,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 1
+  },
+  "海外·阿曼": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·哥伦比亚": {
+   "candidates": 247,
+   "check_ok": 107,
+   "verified": 107,
+   "usable": 102,
+   "rate": 0.413
+  },
+  "海外·洪都拉斯": {
+   "candidates": 8,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·吉尔吉斯斯坦": {
+   "candidates": 2,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.5
+  },
+  "海外·孟加拉国": {
+   "candidates": 36,
+   "check_ok": 2,
+   "verified": 2,
+   "usable": 2,
+   "rate": 0.0556
+  },
+  "海外·莫桑比克": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·斯里兰卡": {
+   "candidates": 4,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·突尼斯": {
+   "candidates": 2,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·马来西亚": {
+   "candidates": 19,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·埃塞俄比亚": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·巴林": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·玻利维亚": {
+   "candidates": 2,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.5
+  },
+  "海外·赤道几内亚": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·卢旺达": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·萨尔瓦多": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "中国·贵州·六盘水": {
+   "candidates": 2,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·巴拿马": {
+   "candidates": 1,
+   "check_ok": 0,
+   "verified": 0,
+   "usable": 0,
+   "rate": 0
+  },
+  "海外·南非": {
+   "candidates": 22,
+   "check_ok": 1,
+   "verified": 1,
+   "usable": 1,
+   "rate": 0.0455
+  }
+ }
+}

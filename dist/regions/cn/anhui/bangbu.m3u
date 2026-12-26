@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="固镇新闻" tvg-country="CN" group-title="新闻",固镇新闻
+http://www.guzhenm.com:7001/hls/hd-live.m3u8?zanhd

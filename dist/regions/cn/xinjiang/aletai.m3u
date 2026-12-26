@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="福海汉语综合" tvg-country="CN" group-title="综合",福海汉语综合
+http://222.81.86.42:8060/hls/ch3/ch3.m3u8
+#EXTINF:-1 tvg-name="福海维语综合" tvg-country="CN" group-title="综合",福海维语综合
+http://222.81.86.42:8060/hls/ch4/ch4.m3u8

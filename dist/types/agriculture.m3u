@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="CCTV17" tvg-country="CN" group-title="中国·央视",CCTV17
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229762/117317448.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="黑龙江公共农业" tvg-id="黑龙江公共农业频道" tvg-logo="http://tv.haoqu99.com/d/file/2016/0623/20160623113356882.jpg" tvg-country="CN" group-title="中国·黑龙江·齐齐哈尔",黑龙江公共农业
+https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8
+#EXTINF:-1 tvg-name="亳州农村" tvg-country="CN" group-title="中国·安徽·亳州",亳州农村
+http://zbbf2.ahbztv.com/live/418.m3u8?zanhd
+#EXTINF:-1 tvg-name="临沂农科" tvg-id="临沂农科频道" tvg-logo="http://tv.haoqu99.com/d/file/2017/1122/smalld57fa920f60359a272b80d1dfcea2bd41511330982.jpg" tvg-country="CN" group-title="中国·山东·临沂",临沂农科
+https://m3u8-channel.lytv.tv/nmip-media/channellive/channel115062/playlist.m3u8
+#EXTINF:-1 tvg-name="NEWTV农业致富" tvg-id="NEWTV农业致富" tvg-logo="https://live.fanmingming.cn/tv/NEWTV农业致富.png" tvg-country="CN" group-title="无明确地区",NEWTV农业致富
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236233/index.m3u8

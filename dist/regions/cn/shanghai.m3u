@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="东方卫视" tvg-id="东方卫视" tvg-logo="http://live.cooltv.top/logo/dfws.png" tvg-country="CN" group-title="综合",东方卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228354/42329929.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="上海新视觉" tvg-country="CN" group-title="综合",上海新视觉
+http://112.27.5.218:9901/tsfile/live/faacts/1043_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="东方财经·浦东" tvg-country="CN" group-title="财经",东方财经·浦东
+http://115.150.63.77:9902/tsfile/live/1042_1.m3u8
+#EXTINF:-1 tvg-name="上海点掌财经" tvg-country="CN" group-title="财经",上海点掌财经
+https://volcanopull.aniu.tv/live/aniu2/index.m3u8
+#EXTINF:-1 tvg-name="五星体育" tvg-country="CN" group-title="体育",五星体育
+http://rd.gavinping.top:8188/rtp/238.200.200.131:5540/stream.ts
+#EXTINF:-1 tvg-name="上海教育" tvg-country="CN" group-title="科教",上海教育
+http://tencent-live.setv.sh.cn/live/programme_setvweb.m3u8?txSecret=fd19aacaed289e44e3f6d8baa5485a41&txTime=82DF98A7
+#EXTINF:-1 tvg-name="东方购物" tvg-country="CN" group-title="购物",东方购物
+https://ocj2.kksmg.com/ocj2/ocj2.m3u8
+#EXTINF:-1 tvg-name="东方购物·爆款热播" tvg-country="CN" group-title="购物",东方购物·爆款热播
+https://ocj2.kksmg.com/ocj1/ocj1.m3u8

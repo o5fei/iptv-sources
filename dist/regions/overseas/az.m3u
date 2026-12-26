@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="阿塞拜疆 EL TV" tvg-country="AZ" group-title="综合",阿塞拜疆 EL TV
+http://85.132.53.162:1935/live/eltv/playlist.m3u8

@@ -1,0 +1,105 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="法国Warner TV" tvg-id="WarnerTV.fr@SD" tvg-country="FR" group-title="海外·法国",法国Warner TV
+http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
+#EXTINF:-1 tvg-name="arte" tvg-id="arte.fr@SD" tvg-country="FR" group-title="海外·法国",arte
+http://edge02.cdn.omxx.net/live/fr/fr/unit/arte/index.m3u8
+#EXTINF:-1 tvg-name="Berbere TV" tvg-id="BerbereTV.fr@SD" tvg-country="FR" group-title="海外·法国",Berbere TV
+http://edge02.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
+#EXTINF:-1 tvg-name="C Star" tvg-id="CStar.fr@SD" tvg-country="FR" group-title="海外·法国",C Star
+http://edge02.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8
+#EXTINF:-1 tvg-name="Canal+" tvg-id="CanalPlus.fr@SD" tvg-country="FR" group-title="海外·法国",Canal+
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
+#EXTINF:-1 tvg-name="Canal+ Box Office" tvg-id="CanalPlusBoxOffice.fr@French" tvg-country="FR" group-title="海外·法国",Canal+ Box Office
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
+#EXTINF:-1 tvg-name="Canal+ Docs" tvg-id="CanalPlusDocs.fr@SD" tvg-country="FR" group-title="海外·法国",Canal+ Docs
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
+#EXTINF:-1 tvg-name="Canal+ Foot" tvg-id="CanalPlusFoot.fr@SD" tvg-country="FR" group-title="海外·法国",Canal+ Foot
+http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
+#EXTINF:-1 tvg-name="Gulli" tvg-id="Gulli.fr@SD" tvg-country="FR" group-title="海外·法国",Gulli
+http://99.27.51.147:8080/Gulli/index.m3u8
+#EXTINF:-1 tvg-name="M6" tvg-id="M6.fr@HD" tvg-country="FR" group-title="海外·法国",M6
+http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8
+#EXTINF:-1 tvg-name="MCM Top" tvg-id="MCMTop.fr@SD" tvg-country="FR" group-title="海外·法国",MCM Top
+http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
+#EXTINF:-1 tvg-name="Mezzo" tvg-id="Mezzo.fr@SD" tvg-country="FR" group-title="海外·法国",Mezzo
+http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
+#EXTINF:-1 tvg-name="Novelas TV" tvg-id="NovelasTV.fr@SD" tvg-country="FR" group-title="海外·法国",Novelas TV
+http://edge02.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8
+#EXTINF:-1 tvg-name="Paris Premiere" tvg-id="ParisPremiere.fr@SD" tvg-country="FR" group-title="海外·法国",Paris Premiere
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Piwi+" tvg-id="PiwiPlus.fr@SD" tvg-country="FR" group-title="海外·法国",Piwi+
+http://edge02.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
+#EXTINF:-1 tvg-name="Planete+ Aventure" tvg-id="PlanetePlusAventure.fr@SD" tvg-country="FR" group-title="海外·法国",Planete+ Aventure
+http://edge02.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8
+#EXTINF:-1 tvg-name="RFM TV" tvg-id="RFMTV.fr@SD" tvg-country="FR" group-title="海外·法国",RFM TV
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
+#EXTINF:-1 tvg-name="SciFi" tvg-id="SciFi.fr@HD" tvg-country="FR" group-title="海外·法国",SciFi
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Serie Club" tvg-id="SerieClub.fr@SD" tvg-country="FR" group-title="海外·法国",Serie Club
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="T18" tvg-id="T18.fr@HD" tvg-country="FR" group-title="海外·法国",T18
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Teletoon+" tvg-id="TeletoonPlus.fr@SD" tvg-country="FR" group-title="海外·法国",Teletoon+
+http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
+#EXTINF:-1 tvg-name="Teva" tvg-id="Teva.fr@SD" tvg-country="FR" group-title="海外·法国",Teva
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="TF1" tvg-id="TF1.fr@SD" tvg-country="FR" group-title="海外·法国",TF1
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="TFX" tvg-id="TFX.fr@SD" tvg-country="FR" group-title="海外·法国",TFX
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="TiJi" tvg-id="TiJi.fr@SD" tvg-country="FR" group-title="海外·法国",TiJi
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
+#EXTINF:-1 tvg-name="TMC" tvg-id="TMC.fr@SD" tvg-country="FR" group-title="海外·法国",TMC
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Toute l'Histoire" tvg-id="ToutelHistoire.fr@SD" tvg-country="FR" group-title="海外·法国",Toute l'Histoire
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Breizh" tvg-id="TVBreizh.fr@SD" tvg-country="FR" group-title="海外·法国",TV Breizh
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="TV5 Monde" tvg-id="TV5Monde.fr@SD" tvg-country="FR" group-title="海外·法国",TV5 Monde
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
+#EXTINF:-1 tvg-name="TV5Monde Africa" tvg-id="TV5MondeAfrica.fr@SD" tvg-country="FR" group-title="海外·法国",TV5Monde Africa
+http://5.9.121.178/tv5monde/index.m3u8
+#EXTINF:-1 tvg-name="Ushuaia TV" tvg-id="UshuaiaTV.fr@SD" tvg-country="FR" group-title="海外·法国",Ushuaia TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="W9" tvg-id="W9.fr@SD" tvg-country="FR" group-title="海外·法国",W9
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="France 24 法语" tvg-country="FR" group-title="海外·法国",France 24 法语
+https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_900.m3u8
+#EXTINF:-1 tvg-name="France 24 英语" tvg-country="FR" group-title="海外·法国",France 24 英语
+https://amg00106-france24-france24-samsunguk-qvpp8.amagi.tv/playlist/amg00106-france24-france24-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-name="France 24 English" tvg-id="France24.fr@English" tvg-country="FR" group-title="海外·法国",France 24 English
+http://170.83.16.50/FRANCE_24/index.m3u8
+#EXTINF:-1 tvg-name="France 24 Spanish" tvg-id="France24.fr@Spanish" tvg-country="FR" group-title="海外·法国",France 24 Spanish
+http://138.121.15.230:9002/FRANCE-24/index.m3u8
+#EXTINF:-1 tvg-name="Eurosport 1 Bulgaria" tvg-id="Eurosport1.fr@Bulgaria" tvg-country="FR" group-title="海外·法国",Eurosport 1 Bulgaria
+http://213.91.179.28:8000/play/a05y
+#EXTINF:-1 tvg-name="Eurosport 1 Czechia" tvg-id="Eurosport1.fr@Czechia" tvg-country="FR" group-title="海外·法国",Eurosport 1 Czechia
+http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="Eurosport 1 Hungary" tvg-id="Eurosport1.fr@Hungary" tvg-country="FR" group-title="海外·法国",Eurosport 1 Hungary
+http://88.212.7.14/live/esp1_hun/index.m3u8
+#EXTINF:-1 tvg-name="Eurosport 2 Bulgaria" tvg-id="Eurosport2.fr@Bulgaria" tvg-country="FR" group-title="海外·法国",Eurosport 2 Bulgaria
+http://213.91.179.28:8000/play/a04b
+#EXTINF:-1 tvg-name="Eurosport 2 Czechia" tvg-id="Eurosport2.fr@Czechia" tvg-country="FR" group-title="海外·法国",Eurosport 2 Czechia
+http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="Eurosport 2 Hungary" tvg-id="Eurosport2.fr@Hungary" tvg-country="FR" group-title="海外·法国",Eurosport 2 Hungary
+http://88.212.7.14/live/esp2_hun/index.m3u8
+#EXTINF:-1 tvg-name="RMC Sport 1" tvg-id="RMCSport1.fr@SD" tvg-country="FR" group-title="海外·法国",RMC Sport 1
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+#EXTINF:-1 tvg-name="Cine+ Emotion" tvg-id="CinePlusEmotion.fr@SD" tvg-country="FR" group-title="海外·法国",Cine+ Emotion
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
+#EXTINF:-1 tvg-name="Cine+ Frisson" tvg-id="CinePlusFrisson.fr@SD" tvg-country="FR" group-title="海外·法国",Cine+ Frisson
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
+#EXTINF:-1 tvg-name="TCM Cinema" tvg-id="TCMCinema.fr@SD" tvg-country="FR" group-title="海外·法国",TCM Cinema
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
+#EXTINF:-1 tvg-name="TF1 Series Films" tvg-id="TF1SeriesFilms.fr@SD" tvg-country="FR" group-title="海外·法国",TF1 Series Films
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="法国Discovery Channel" tvg-id="DiscoveryChannel.fr@SD" tvg-country="FR" group-title="海外·法国",法国Discovery Channel
+http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
+#EXTINF:-1 tvg-name="Planete+ Crime" tvg-id="PlanetePlusCrime.fr@SD" tvg-country="FR" group-title="海外·法国",Planete+ Crime
+http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
+#EXTINF:-1 tvg-name="Science &amp; Vie TV" tvg-id="ScienceVieTV.fr@SD" tvg-country="FR" group-title="海外·法国",Science &amp; Vie TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="法国Disney Channel" tvg-id="DisneyChannel.fr@SD" tvg-country="FR" group-title="海外·法国",法国Disney Channel
+http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8
+#EXTINF:-1 tvg-name="M6 Music" tvg-id="M6Music.fr@SD" tvg-country="FR" group-title="海外·法国",M6 Music
+http://edge02.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8

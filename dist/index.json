@@ -1,0 +1,377 @@
+{
+ "generated_at": "2026-12-26T02:59:06.755Z",
+ "channels": 2383,
+ "playlists": [
+  {
+   "name": "电视频道（七类）",
+   "file": "all.m3u"
+  },
+  {
+   "name": "电视频道（按类型分组）",
+   "file": "all-by-type.m3u"
+  },
+  {
+   "name": "央视",
+   "file": "categories/cctv.m3u",
+   "channels": 31
+  },
+  {
+   "name": "省级卫视",
+   "file": "categories/satellite.m3u",
+   "channels": 35
+  },
+  {
+   "name": "港澳",
+   "file": "categories/hkmo.m3u",
+   "channels": 6
+  },
+  {
+   "name": "台湾",
+   "file": "categories/tw.m3u",
+   "channels": 11
+  },
+  {
+   "name": "地方台（按省）",
+   "file": "categories/local.m3u",
+   "channels": 356
+  },
+  {
+   "name": "海外（按国家）",
+   "file": "categories/overseas.m3u",
+   "channels": 1468
+  },
+  {
+   "name": "其他",
+   "file": "categories/other.m3u",
+   "channels": 246
+  },
+  {
+   "name": "广播（单独，不计入七类）",
+   "file": "radio.m3u",
+   "channels": 230
+  },
+  {
+   "name": "浙江移动 CDN 优先（电视）",
+   "file": "priority/zhejiang-mobile.m3u"
+  },
+  {
+   "name": "浙江移动 CDN 优先（广播）",
+   "file": "priority/zhejiang-mobile-radio.m3u"
+  },
+  {
+   "name": "类型 · 综合",
+   "file": "types/general.m3u",
+   "channels": 1235
+  },
+  {
+   "name": "类型 · 新闻",
+   "file": "types/news.m3u",
+   "channels": 157
+  },
+  {
+   "name": "类型 · 财经",
+   "file": "types/finance.m3u",
+   "channels": 16
+  },
+  {
+   "name": "类型 · 体育",
+   "file": "types/sports.m3u",
+   "channels": 120
+  },
+  {
+   "name": "类型 · 影视剧场",
+   "file": "types/movie.m3u",
+   "channels": 289
+  },
+  {
+   "name": "类型 · 综艺娱乐",
+   "file": "types/variety.m3u",
+   "channels": 53
+  },
+  {
+   "name": "类型 · 纪录",
+   "file": "types/documentary.m3u",
+   "channels": 81
+  },
+  {
+   "name": "类型 · 科教",
+   "file": "types/education.m3u",
+   "channels": 22
+  },
+  {
+   "name": "类型 · 少儿",
+   "file": "types/kids.m3u",
+   "channels": 98
+  },
+  {
+   "name": "类型 · 音乐",
+   "file": "types/music.m3u",
+   "channels": 35
+  },
+  {
+   "name": "类型 · 戏曲曲艺",
+   "file": "types/opera.m3u",
+   "channels": 1
+  },
+  {
+   "name": "类型 · 法治",
+   "file": "types/law.m3u",
+   "channels": 2
+  },
+  {
+   "name": "类型 · 军事",
+   "file": "types/military.m3u",
+   "channels": 2
+  },
+  {
+   "name": "类型 · 农业",
+   "file": "types/agriculture.m3u",
+   "channels": 5
+  },
+  {
+   "name": "类型 · 生活",
+   "file": "types/life.m3u",
+   "channels": 35
+  },
+  {
+   "name": "类型 · 购物",
+   "file": "types/shopping.m3u",
+   "channels": 2
+  },
+  {
+   "name": "类型 · 广播",
+   "file": "types/radio.m3u",
+   "channels": 230
+  },
+  {
+   "name": "中国 · 北京",
+   "file": "regions/cn/beijing.m3u",
+   "channels": 8
+  },
+  {
+   "name": "中国 · 天津",
+   "file": "regions/cn/tianjin.m3u",
+   "channels": 3
+  },
+  {
+   "name": "中国 · 河北",
+   "file": "regions/cn/hebei.m3u",
+   "channels": 19
+  },
+  {
+   "name": "中国 · 山西",
+   "file": "regions/cn/shanxi.m3u",
+   "channels": 11
+  },
+  {
+   "name": "中国 · 内蒙古",
+   "file": "regions/cn/neimenggu.m3u",
+   "channels": 5
+  },
+  {
+   "name": "中国 · 辽宁",
+   "file": "regions/cn/liaoning.m3u",
+   "channels": 4
+  },
+  {
+   "name": "中国 · 吉林",
+   "file": "regions/cn/jilin.m3u",
+   "channels": 39
+  },
+  {
+   "name": "中国 · 黑龙江",
+   "file": "regions/cn/heilongjiang.m3u",
+   "channels": 8
+  },
+  {
+   "name": "中国 · 上海",
+   "file": "regions/cn/shanghai.m3u",
+   "channels": 8
+  },
+  {
+   "name": "中国 · 江苏",
+   "file": "regions/cn/jiangsu.m3u",
+   "channels": 22
+  },
+  {
+   "name": "中国 · 浙江",
+   "file": "regions/cn/zhejiang.m3u",
+   "channels": 116
+  },
+  {
+   "name": "中国 · 安徽",
+   "file": "regions/cn/anhui.m3u",
+   "channels": 8
+  },
+  {
+   "name": "中国 · 福建",
+   "file": "regions/cn/fujian.m3u",
+   "channels": 8
+  },
+  {
+   "name": "中国 · 江西",
+   "file": "regions/cn/jiangxi.m3u",
+   "channels": 1
+  },
+  {
+   "name": "中国 · 山东",
+   "file": "regions/cn/shandong.m3u",
+   "channels": 17
+  },
+  {
+   "name": "中国 · 河南",
+   "file": "regions/cn/henan.m3u",
+   "channels": 13
+  },
+  {
+   "name": "中国 · 湖北",
+   "file": "regions/cn/hubei.m3u",
+   "channels": 9
+  },
+  {
+   "name": "中国 · 湖南",
+   "file": "regions/cn/hunan.m3u",
+   "channels": 6
+  },
+  {
+   "name": "中国 · 广东",
+   "file": "regions/cn/guangdong.m3u",
+   "channels": 11
+  },
+  {
+   "name": "中国 · 广西",
+   "file": "regions/cn/guangxi.m3u",
+   "channels": 5
+  },
+  {
+   "name": "中国 · 海南",
+   "file": "regions/cn/hainan.m3u",
+   "channels": 1
+  },
+  {
+   "name": "中国 · 重庆",
+   "file": "regions/cn/chongqing.m3u",
+   "channels": 9
+  },
+  {
+   "name": "中国 · 四川",
+   "file": "regions/cn/sichuan.m3u",
+   "channels": 27
+  },
+  {
+   "name": "中国 · 贵州",
+   "file": "regions/cn/guizhou.m3u",
+   "channels": 2
+  },
+  {
+   "name": "中国 · 云南",
+   "file": "regions/cn/yunnan.m3u",
+   "channels": 5
+  },
+  {
+   "name": "中国 · 西藏",
+   "file": "regions/cn/xicang.m3u",
+   "channels": 4
+  },
+  {
+   "name": "中国 · 陕西",
+   "file": "regions/cn/shaanxi.m3u",
+   "channels": 2
+  },
+  {
+   "name": "中国 · 甘肃",
+   "file": "regions/cn/gansu.m3u",
+   "channels": 4
+  },
+  {
+   "name": "中国 · 青海",
+   "file": "regions/cn/qinghai.m3u",
+   "channels": 1
+  },
+  {
+   "name": "中国 · 宁夏",
+   "file": "regions/cn/ningxia.m3u",
+   "channels": 1
+  },
+  {
+   "name": "中国 · 新疆",
+   "file": "regions/cn/xinjiang.m3u",
+   "channels": 14
+  },
+  {
+   "name": "中国香港",
+   "file": "regions/hk.m3u",
+   "channels": 6
+  },
+  {
+   "name": "中国澳门",
+   "file": "regions/mo.m3u",
+   "channels": 0
+  },
+  {
+   "name": "中国台湾",
+   "file": "regions/tw.m3u",
+   "channels": 11
+  },
+  {
+   "name": "海外全部（有明确国家）",
+   "file": "regions/overseas.m3u",
+   "channels": 1468
+  },
+  {
+   "name": "兼容 · 央视",
+   "file": "cctv.m3u",
+   "channels": 31
+  },
+  {
+   "name": "兼容 · 卫视",
+   "file": "satellite.m3u",
+   "channels": 35
+  },
+  {
+   "name": "兼容 · 地方台",
+   "file": "local.m3u",
+   "channels": 288
+  },
+  {
+   "name": "兼容 · 港澳台",
+   "file": "hktw.m3u",
+   "channels": 18
+  },
+  {
+   "name": "兼容 · 影视剧场",
+   "file": "movie.m3u",
+   "channels": 287
+  },
+  {
+   "name": "兼容 · 体育",
+   "file": "sports.m3u",
+   "channels": 115
+  },
+  {
+   "name": "兼容 · 音乐",
+   "file": "music.m3u",
+   "channels": 34
+  },
+  {
+   "name": "兼容 · 少儿",
+   "file": "kids.m3u",
+   "channels": 97
+  },
+  {
+   "name": "兼容 · 新闻财经",
+   "file": "news.m3u",
+   "channels": 163
+  },
+  {
+   "name": "兼容 · 戏曲曲艺",
+   "file": "opera.m3u",
+   "channels": 0
+  },
+  {
+   "name": "兼容 · 其他",
+   "file": "other.m3u",
+   "channels": 1085
+  }
+ ]
+}

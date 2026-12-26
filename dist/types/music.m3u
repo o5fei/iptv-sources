@@ -1,0 +1,71 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="CCTV15" tvg-country="CN" group-title="中国·央视",CCTV15
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230658/42330389.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="FirstMusicChannelBielorrusia" tvg-country="BY" group-title="海外·白俄罗斯",FirstMusicChannelBielorrusia
+http://hz1.teleport.cc/HLS/SD.m3u8
+#EXTINF:-1 tvg-name="Disco Polo Music" tvg-id="DiscoPoloMusic.pl" tvg-logo="https://i.imgur.com/ZZbuTv7.png" tvg-country="PL" group-title="海外·波兰",Disco Polo Music
+http://185.227.34.179:8080/disco-polo-music/index.m3u8
+#EXTINF:-1 tvg-name="Music TV PL" tvg-id="MusicTVPL.pl@SD" tvg-country="PL" group-title="海外·波兰",Music TV PL
+http://edge02.cdn.omxx.net/live/pl/pl/unit/nuta_tv/index.m3u8
+#EXTINF:-1 tvg-name="俄罗斯First Music" tvg-country="RU" group-title="海外·俄罗斯",俄罗斯First Music
+http://rtmp.one.by:1200
+#EXTINF:-1 tvg-name="FON Music" tvg-id="FONMusic.ru@SD" tvg-country="RU" group-title="海外·俄罗斯",FON Music
+http://185.121.1.163:8083/THTMusic/index.m3u8
+#EXTINF:-1 tvg-name="M6 Music" tvg-id="M6Music.fr@SD" tvg-country="FR" group-title="海外·法国",M6 Music
+http://edge02.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8
+#EXTINF:-1 tvg-name="Claro Musica TV" tvg-id="ClaroMusicaTV.co@SD" tvg-country="CO" group-title="海外·哥伦比亚",Claro Musica TV
+http://45.171.64.30:6060/play/a010/index.m3u8
+#EXTINF:-1 tvg-name="Music Box Classic" tvg-id="MusicBoxClassic.cz@SD" tvg-country="CZ" group-title="海外·捷克",Music Box Classic
+http://88.212.15.50/live/mb_classic/index.m3u8
+#EXTINF:-1 tvg-name="Music Box Dance" tvg-id="MusicBoxDance.cz@SD" tvg-country="CZ" group-title="海外·捷克",Music Box Dance
+http://88.212.15.50/live/mb_dance/index.m3u8
+#EXTINF:-1 tvg-name="Music Box Hits" tvg-id="MusicBoxHits.cz@SD" tvg-country="CZ" group-title="海外·捷克",Music Box Hits
+http://88.212.15.50/live/mb_hits/index.m3u8
+#EXTINF:-1 tvg-name="Music Box Sexy" tvg-id="MusicBoxSexy.cz@SD" tvg-country="CZ" group-title="海外·捷克",Music Box Sexy
+http://88.212.15.50/live/mb_sexy/index.m3u8
+#EXTINF:-1 tvg-name="JeemTV" tvg-id="JeemTV.qa@SD" tvg-country="QA" group-title="海外·卡塔尔",JeemTV
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
+#EXTINF:-1 tvg-name="H!t Music Channel" tvg-id="HtMusicChannel.ro@SD" tvg-country="RO" group-title="海外·罗马尼亚",H!t Music Channel
+http://91.235.165.117:8001/play/a01e/index.m3u8
+#EXTINF:-1 tvg-name="Music Channel" tvg-id="MusicChannel.ro@SD" tvg-country="RO" group-title="海外·罗马尼亚",Music Channel
+http://91.235.165.117:8001/play/a01u/index.m3u8
+#EXTINF:-1 tvg-name="美国MTV" tvg-id="MTV.us@East" tvg-country="US" group-title="海外·美国",美国MTV
+http://23.237.104.106:8080/USA_MTV/index.m3u8
+#EXTINF:-1 tvg-name="AMC音乐" tvg-id="AMC音乐" tvg-logo="https://tb.zbds.top/logo/AMC音乐.png" tvg-country="US" group-title="海外·美国",AMC音乐
+https://AMChls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Mi Musica Popular" tvg-id="MiMusicaPopular.us@SD" tvg-country="US" group-title="海外·美国",Mi Musica Popular
+http://45.226.205.96:48000/play/a0f8/index.m3u8
+#EXTINF:-1 tvg-name="Mi Musica Salsa" tvg-id="MiMusicaSalsa.us@SD" tvg-country="US" group-title="海外·美国",Mi Musica Salsa
+http://38.134.250.110:8000/play/a02m/index.m3u8
+#EXTINF:-1 tvg-name="MTV Latin America" tvg-id="MTVLatinAmerica.us@Panregional" tvg-country="US" group-title="海外·美国",MTV Latin America
+http://38.250.174.39:8199/play/a01m/index.m3u8
+#EXTINF:-1 tvg-name="MTV Live" tvg-id="MTVLive.us@SD" tvg-country="US" group-title="海外·美国",MTV Live
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+#EXTINF:-1 tvg-name="VH1" tvg-id="VH1.us@East" tvg-country="US" group-title="海外·美国",VH1
+http://23.237.104.106:8080/USA_VH1/index.m3u8
+#EXTINF:-1 tvg-name="Kuriakos Music" tvg-id="KuriakosMusic.pt@SD" tvg-country="PT" group-title="海外·葡萄牙",Kuriakos Music
+http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Rotana Music" tvg-id="RotanaMusic.sa@SD" tvg-country="SA" group-title="海外·沙特阿拉伯",Rotana Music
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="MusicPlus TV" tvg-id="MusicPlusTV.hu@SD" tvg-country="HU" group-title="海外·匈牙利",MusicPlus TV
+http://88.212.7.14/live/music_plus/index.m3u8
+#EXTINF:-1 tvg-name="意大利 Euro Indie Music Chart TV" tvg-country="IT" group-title="海外·意大利",意大利 Euro Indie Music Chart TV
+http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
+#EXTINF:-1 tvg-name="B4U Music" tvg-id="B4UMusic.in@India" tvg-country="IN" group-title="海外·印度",B4U Music
+http://163.61.226.31:9981/stream/channelid/494430938?profile=pass
+#EXTINF:-1 tvg-name="Dhoom Music" tvg-id="DhoomMusic.in@SD" tvg-country="IN" group-title="海外·印度",Dhoom Music
+https://fta.ektv.in/live/378/master.m3u8
+#EXTINF:-1 tvg-name="Epic Music" tvg-id="EpicMusic.in@SD" tvg-country="IN" group-title="海外·印度",Epic Music
+https://fta.ektv.in/live/469/master.m3u8
+#EXTINF:-1 tvg-name="Music India" tvg-id="MusicIndia.in@SD" tvg-country="IN" group-title="海外·印度",Music India
+https://fta.ektv.in/live/158/master.m3u8
+#EXTINF:-1 tvg-name="PTC Music" tvg-id="PTCMusic.in@SD" tvg-country="IN" group-title="海外·印度",PTC Music
+https://cdn.pishow.tv/ott/live/1501/master.m3u8
+#EXTINF:-1 tvg-name="Public Music" tvg-id="PublicMusic.in@SD" tvg-country="IN" group-title="海外·印度",Public Music
+https://fta.ektv.in/live/240/master.m3u8
+#EXTINF:-1 tvg-name="Punjabi Music" tvg-id="PunjabiMusicHD.in@SD" tvg-country="IN" group-title="海外·印度",Punjabi Music
+https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-name="SMTV" tvg-id="SMTV.id@SD" tvg-country="ID" group-title="海外·印度尼西亚",SMTV
+http://122.248.43.242:1935/SMTV/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-name="英国MTV" tvg-id="MTV.uk@SD" tvg-country="GB" group-title="海外·英国",英国MTV
+http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8

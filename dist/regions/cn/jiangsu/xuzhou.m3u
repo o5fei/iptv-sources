@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="新沂新闻" tvg-id="新沂新闻" tvg-logo="https://www.xn--rgv465a.top/tvlogo/新沂新闻.png" tvg-country="CN" group-title="新闻",新沂新闻
+http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd
+#EXTINF:-1 tvg-name="江苏新沂生活" tvg-country="CN" group-title="生活",江苏新沂生活
+http://live.xysrmt.cn/shpd/sd/live.m3u8

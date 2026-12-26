@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="前郭综合" tvg-country="CN" group-title="综合",前郭综合
+https://stream2.jlntv.cn/qg/sd/live.m3u8
+#EXTINF:-1 tvg-name="松原公共" tvg-country="CN" group-title="综合",松原公共
+http://stream8.jlntv.cn/sytv2/sd/live.m3u8
+#EXTINF:-1 tvg-name="松原新闻综合" tvg-country="CN" group-title="综合",松原新闻综合
+https://stream2.jlntv.cn/sytv/sd/live.m3u8

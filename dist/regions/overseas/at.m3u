@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="ORF 2" tvg-id="ORF2.at@SD" tvg-country="AT" group-title="综合",ORF 2
+http://88.212.7.14/live/test_orf_zwei_tizen/playlist.m3u8

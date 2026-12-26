@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="One Edge" tvg-id="OneEdge.il@SD" tvg-country="IL" group-title="海外·以色列",One Edge
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Pele" tvg-id="Pele.il@SD" tvg-country="IL" group-title="海外·以色列",Pele
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Savri Maranan" tvg-id="SavriMaranan.il@SD" tvg-country="IL" group-title="海外·以色列",Savri Maranan
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="The Israeli Network" tvg-id="TheIsraeliNetwork.il@SD" tvg-country="IL" group-title="海外·以色列",The Israeli Network
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/the_israeli_network/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Vamos" tvg-id="Vamos.il@SD" tvg-country="IL" group-title="海外·以色列",Vamos
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/vamos/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Viva Istanbul" tvg-id="VivaIstanbul.il@SD" tvg-country="IL" group-title="海外·以色列",Viva Istanbul
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Viva Telenovelas" tvg-id="VivaTelenovelas.il@SD" tvg-country="IL" group-title="海外·以色列",Viva Telenovelas
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Yalduti" tvg-id="Yalduti.il@SD" tvg-country="IL" group-title="海外·以色列",Yalduti
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Yoyo" tvg-id="Yoyo.il@SD" tvg-country="IL" group-title="海外·以色列",Yoyo
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8

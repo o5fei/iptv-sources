@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="贵州卫视" tvg-id="贵州卫视" tvg-logo="https://live.404003.xyz/LOGO/贵州卫视.png" tvg-country="CN" group-title="中国·贵州",贵州卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221231267/235855087.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="毕节-七星关电视台" tvg-country="CN" group-title="中国·贵州·毕节",毕节-七星关电视台
+https://live.us.sinaimg.cn/001LSU8Gjx07KMe2Cb6L070d010007wB0k01.m3u8

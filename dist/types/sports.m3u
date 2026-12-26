@@ -1,0 +1,241 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="CCTV-风云足球" tvg-id="风云足球" tvg-logo="https://live.fanmingming.cn/tv/风云足球.png" tvg-country="CN" group-title="中国·央视",CCTV-风云足球
+http://dassby.qqff.top:99/live/风云足球/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-央视台球" tvg-id="央视台球" tvg-logo="https://live.fanmingming.cn/tv/央视台球.png" tvg-country="CN" group-title="中国·央视",CCTV-央视台球
+http://dassby.qqff.top:99/live/央视台球/index.m3u8
+#EXTINF:-1 tvg-name="CCTV16" tvg-country="CN" group-title="中国·央视",CCTV16
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232705/382070497.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV5" tvg-country="CN" group-title="中国·央视",CCTV5
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232648/341733164.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV5+" tvg-country="CN" group-title="中国·央视",CCTV5+
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229684/42330389.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="辽宁体育" tvg-logo="https://live.fanmingming.cn/tv/辽宁体育.png" tvg-country="CN" group-title="中国·辽宁",辽宁体育
+http://dassby.qqff.top:99/live/辽宁体育/index.m3u8
+#EXTINF:-1 tvg-name="五星体育" tvg-country="CN" group-title="中国·上海",五星体育
+http://rd.gavinping.top:8188/rtp/238.200.200.131:5540/stream.ts
+#EXTINF:-1 tvg-name="杭州少儿体育" tvg-id="杭州少儿体育" tvg-logo="https://live.fanmingming.cn/tv/杭州少儿体育.png" tvg-country="CN" group-title="中国·浙江·杭州",杭州少儿体育
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230463/index.m3u8
+#EXTINF:-1 tvg-name="ESPN Premium" tvg-id="ESPNPremium.ar@HD" tvg-country="AR" group-title="海外·阿根廷",ESPN Premium
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
+#EXTINF:-1 tvg-name="Premier Sports 1" tvg-id="PremierSports1.ie@SD" tvg-country="IE" group-title="海外·爱尔兰",Premier Sports 1
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
+#EXTINF:-1 tvg-name="Premier Sports 2" tvg-id="PremierSports2.ie@SD" tvg-country="IE" group-title="海外·爱尔兰",Premier Sports 2
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8
+#EXTINF:-1 tvg-name="Band Sports" tvg-id="BandSports.br@SD" tvg-country="BR" group-title="海外·巴西",Band Sports
+http://170.83.16.50/BAND_SPORTS/index.m3u8
+#EXTINF:-1 tvg-name="Xsports" tvg-id="Xsports.br@SD" tvg-country="BR" group-title="海外·巴西",Xsports
+http://186.219.52.187/zoomoo/index.m3u8
+#EXTINF:-1 tvg-name="TVP Sport" tvg-id="TVPSport.pl@SD" tvg-country="PL" group-title="海外·波兰",TVP Sport
+http://91.226.96.110:5555/tvpsport/index.m3u8
+#EXTINF:-1 tvg-name="Eurosport 1 Bulgaria" tvg-id="Eurosport1.fr@Bulgaria" tvg-country="FR" group-title="海外·法国",Eurosport 1 Bulgaria
+http://213.91.179.28:8000/play/a05y
+#EXTINF:-1 tvg-name="Eurosport 1 Czechia" tvg-id="Eurosport1.fr@Czechia" tvg-country="FR" group-title="海外·法国",Eurosport 1 Czechia
+http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="Eurosport 1 Hungary" tvg-id="Eurosport1.fr@Hungary" tvg-country="FR" group-title="海外·法国",Eurosport 1 Hungary
+http://88.212.7.14/live/esp1_hun/index.m3u8
+#EXTINF:-1 tvg-name="Eurosport 2 Bulgaria" tvg-id="Eurosport2.fr@Bulgaria" tvg-country="FR" group-title="海外·法国",Eurosport 2 Bulgaria
+http://213.91.179.28:8000/play/a04b
+#EXTINF:-1 tvg-name="Eurosport 2 Czechia" tvg-id="Eurosport2.fr@Czechia" tvg-country="FR" group-title="海外·法国",Eurosport 2 Czechia
+http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="Eurosport 2 Hungary" tvg-id="Eurosport2.fr@Hungary" tvg-country="FR" group-title="海外·法国",Eurosport 2 Hungary
+http://88.212.7.14/live/esp2_hun/index.m3u8
+#EXTINF:-1 tvg-name="RMC Sport 1" tvg-id="RMCSport1.fr@SD" tvg-country="FR" group-title="海外·法国",RMC Sport 1
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+#EXTINF:-1 tvg-name="FightBox Rossiya" tvg-id="FightBox.nl@Rossiya" tvg-country="NL" group-title="海外·荷兰",FightBox Rossiya
+http://194.213.121.1:4321/udp/228.0.0.229:1234
+#EXTINF:-1 tvg-name="Ziggo Sport" tvg-id="ZiggoSport.nl@SD" tvg-country="NL" group-title="海外·荷兰",Ziggo Sport
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8
+#EXTINF:-1 tvg-name="Ziggo Sport 2" tvg-id="ZiggoSport2.nl@HD" tvg-country="NL" group-title="海外·荷兰",Ziggo Sport 2
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8
+#EXTINF:-1 tvg-name="Ziggo Sport 3" tvg-id="ZiggoSport3.nl@HD" tvg-country="NL" group-title="海外·荷兰",Ziggo Sport 3
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8
+#EXTINF:-1 tvg-name="Ziggo Sport 4" tvg-id="ZiggoSport4.nl@HD" tvg-country="NL" group-title="海外·荷兰",Ziggo Sport 4
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_4/index.m3u8
+#EXTINF:-1 tvg-name="Ziggo Sport 5" tvg-id="ZiggoSport5.nl@HD" tvg-country="NL" group-title="海外·荷兰",Ziggo Sport 5
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_5/index.m3u8
+#EXTINF:-1 tvg-name="Ziggo Sport 6" tvg-id="ZiggoSport6.nl@HD" tvg-country="NL" group-title="海外·荷兰",Ziggo Sport 6
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_6/index.m3u8
+#EXTINF:-1 tvg-name="ČT Sport" tvg-id="CTSport.cz@SD" tvg-country="CZ" group-title="海外·捷克",ČT Sport
+http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Eurosport Czechia" tvg-id="Eurosport4KCzechia.cz@UHD" tvg-country="CZ" group-title="海外·捷克",Eurosport Czechia
+http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
+#EXTINF:-1 tvg-name="Sport1" tvg-id="Sport1.cz@SD" tvg-country="CZ" group-title="海外·捷克",Sport1
+http://88.212.15.50/live/test_sport1_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="Sport2" tvg-id="Sport2.cz@SD" tvg-country="CZ" group-title="海外·捷克",Sport2
+http://88.212.15.50/live/test_sport_2/playlist.m3u8
+#EXTINF:-1 tvg-name="beIN Sports" tvg-id="beINSports.qa@MENA" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 1" tvg-id="beINSports1.qa@MENA" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports 1
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 1 France" tvg-id="beINSports1.qa@France" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports 1 France
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 2" tvg-id="beINSports2.qa@MENA" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports 2
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 3" tvg-id="beINSports3.qa@MENA" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports 3
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 4" tvg-id="beINSports4.qa@MENA" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports 4
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 5" tvg-id="beINSports5.qa@MENA" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports 5
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 6" tvg-id="beINSports6.qa@MENA" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports 6
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 7" tvg-id="beINSports7.qa@MENA" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports 7
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 8" tvg-id="beINSports8.qa@MENA" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports 8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 9" tvg-id="beINSports9.qa@MENA" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports 9
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports English 1" tvg-id="beINSportsEnglish1.qa@SD" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports English 1
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports News" tvg-id="beINSportsNews.qa@SD" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports News
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports Xtra 1" tvg-id="beINSportsXtra1.qa@SD" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports Xtra 1
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports Xtra 2" tvg-id="beINSportsXtra2.qa@SD" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports Xtra 2
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports Xtra 3" tvg-id="beINSportsXtra3.qa@SD" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports Xtra 3
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports Xtra 4" tvg-id="beINSportsXtra4.qa@SD" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports Xtra 4
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports Xtra 5" tvg-id="beINSportsXtra5.qa@SD" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports Xtra 5
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports Xtra 6" tvg-id="beINSportsXtra6.qa@SD" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports Xtra 6
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports Xtra 7" tvg-id="beINSportsXtra7.qa@SD" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports Xtra 7
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports Xtra 8" tvg-id="beINSportsXtra8.qa@SD" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports Xtra 8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports Xtra 9" tvg-id="beINSportsXtra9.qa@SD" tvg-country="QA" group-title="海外·卡塔尔",beIN Sports Xtra 9
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
+#EXTINF:-1 tvg-name="Digi Sport 1" tvg-id="DigiSport1.ro@HD" tvg-country="RO" group-title="海外·罗马尼亚",Digi Sport 1
+http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_1_hd/index.m3u8
+#EXTINF:-1 tvg-name="Digi Sport 2" tvg-id="DigiSport2.ro@HD" tvg-country="RO" group-title="海外·罗马尼亚",Digi Sport 2
+http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_2_hd/index.m3u8
+#EXTINF:-1 tvg-name="Digi Sport 3" tvg-id="DigiSport3.ro@SD" tvg-country="RO" group-title="海外·罗马尼亚",Digi Sport 3
+http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8
+#EXTINF:-1 tvg-name="Digi Sport 4" tvg-id="DigiSport4.ro@SD" tvg-country="RO" group-title="海外·罗马尼亚",Digi Sport 4
+http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8
+#EXTINF:-1 tvg-name="Prima Sport 1" tvg-id="PrimaSport1.ro@SD" tvg-country="RO" group-title="海外·罗马尼亚",Prima Sport 1
+http://91.235.165.117:8001/play/a07x/index.m3u8
+#EXTINF:-1 tvg-name="Prima Sport 2" tvg-id="PrimaSport2.ro@SD" tvg-country="RO" group-title="海外·罗马尼亚",Prima Sport 2
+http://91.235.165.117:8001/play/a07y/index.m3u8
+#EXTINF:-1 tvg-name="Prima Sport 3" tvg-id="PrimaSport3.ro@SD" tvg-country="RO" group-title="海外·罗马尼亚",Prima Sport 3
+http://91.235.165.117:8001/play/a07z/index.m3u8
+#EXTINF:-1 tvg-name="Prima Sport 4" tvg-id="PrimaSport4.ro@SD" tvg-country="RO" group-title="海外·罗马尼亚",Prima Sport 4
+http://91.235.165.117:8001/play/a080/index.m3u8
+#EXTINF:-1 tvg-name="Prima Sport 5" tvg-id="PrimaSport5.ro@HD" tvg-country="RO" group-title="海外·罗马尼亚",Prima Sport 5
+http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8
+#EXTINF:-1 tvg-name="Sport Extra" tvg-id="SportExtra.ro@SD" tvg-country="RO" group-title="海外·罗马尼亚",Sport Extra
+http://91.235.165.117:8001/play/a087/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports USA" tvg-id="beINSportsUSA.us@SD" tvg-country="US" group-title="海外·美国",beIN Sports USA
+http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8
+#EXTINF:-1 tvg-name="CBS Sports Network USA" tvg-id="CBSSportsNetworkUSA.us@HD" tvg-country="US" group-title="海外·美国",CBS Sports Network USA
+http://edge02.cdn.omxx.net/live/en/us/unit/cbs_sports_network/index.m3u8
+#EXTINF:-1 tvg-name="DSports" tvg-id="DSports.us@Panregional" tvg-country="US" group-title="海外·美国",DSports
+http://45.186.254.75:8000/play/a0en/index.m3u8
+#EXTINF:-1 tvg-name="ESPN" tvg-id="ESPN.us@SD" tvg-country="US" group-title="海外·美国",ESPN
+http://edge02.cdn.omxx.net/live/en/us/unit/espn/index.m3u8
+#EXTINF:-1 tvg-name="ESPN 2" tvg-id="ESPN2.us@SD" tvg-country="US" group-title="海外·美国",ESPN 2
+http://edge02.cdn.omxx.net/live/en/us/unit/espn2/index.m3u8
+#EXTINF:-1 tvg-name="ESPN 2 Latin America Colombia" tvg-id="ESPN2LatinAmerica.us@Colombia" tvg-country="US" group-title="海外·美国",ESPN 2 Latin America Colombia
+http://38.211.118.56:50002/play/a0fa/index.m3u8
+#EXTINF:-1 tvg-name="ESPN 3 Latin America" tvg-id="ESPN3LatinAmerica.us@South" tvg-country="US" group-title="海外·美国",ESPN 3 Latin America
+http://38.250.174.39:8199/play/a01l/index.m3u8
+#EXTINF:-1 tvg-name="ESPN 4 Latin America" tvg-id="ESPN4LatinAmerica.us@South" tvg-country="US" group-title="海外·美国",ESPN 4 Latin America
+http://38.250.174.39:8199/play/a03i/index.m3u8
+#EXTINF:-1 tvg-name="ESPN 6 Latin America" tvg-id="ESPN6LatinAmerica.us@SD" tvg-country="US" group-title="海外·美国",ESPN 6 Latin America
+http://38.250.174.39:8199/play/a01a/index.m3u8
+#EXTINF:-1 tvg-name="ESPN Deportes" tvg-id="ESPNDeportes.us@SD" tvg-country="US" group-title="海外·美国",ESPN Deportes
+http://168.228.194.242:48002/play/a0of/index.m3u8
+#EXTINF:-1 tvg-name="ESPN Latin America Colombia" tvg-id="ESPNLatinAmerica.us@Colombia" tvg-country="US" group-title="海外·美国",ESPN Latin America Colombia
+http://181.78.211.244:8005/play/a08q/index.m3u8
+#EXTINF:-1 tvg-name="ESPNU" tvg-id="ESPNU.us@SD" tvg-country="US" group-title="海外·美国",ESPNU
+http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8
+#EXTINF:-1 tvg-name="Fox Sports 1" tvg-id="FoxSports1.us@HD" tvg-country="US" group-title="海外·美国",Fox Sports 1
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+#EXTINF:-1 tvg-name="Fox Sports 2" tvg-id="FoxSports2.us@HD" tvg-country="US" group-title="海外·美国",Fox Sports 2
+http://23.237.104.27:8080/USA_FS1/index.m3u8
+#EXTINF:-1 tvg-name="Fubo Sports Network" tvg-id="FuboSportsNetwork.us@HD" tvg-country="US" group-title="海外·美国",Fubo Sports Network
+http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
+#EXTINF:-1 tvg-name="Golf Channel" tvg-id="GolfChannel.us@SD" tvg-country="US" group-title="海外·美国",Golf Channel
+http://edge02.cdn.omxx.net/live/en/us/unit/golf_channel/index.m3u8
+#EXTINF:-1 tvg-name="NBA TV" tvg-id="NBATV.us@SD" tvg-country="US" group-title="海外·美国",NBA TV
+http://23.237.104.106:8080/USA_NBA/index.m3u8
+#EXTINF:-1 tvg-name="NBC Sports Boston" tvg-id="NBCSportsBoston.us@SD" tvg-country="US" group-title="海外·美国",NBC Sports Boston
+http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8
+#EXTINF:-1 tvg-name="NBC Sports California Plus" tvg-id="NBCSportsCaliforniaPlus.us@HD" tvg-country="US" group-title="海外·美国",NBC Sports California Plus
+http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_california/index.m3u8
+#EXTINF:-1 tvg-name="Tennis Channel" tvg-id="TennisChannel.us@SD" tvg-country="US" group-title="海外·美国",Tennis Channel
+http://23.237.104.106:8080/USA_TENNIS/index.m3u8
+#EXTINF:-1 tvg-name="Tennis Channel 2" tvg-id="TennisChannel2.us@SD" tvg-country="US" group-title="海外·美国",Tennis Channel 2
+https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
+#EXTINF:-1 tvg-name="WWE Network" tvg-id="WWENetwork.us@SD" tvg-country="US" group-title="海外·美国",WWE Network
+http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8
+#EXTINF:-1 tvg-name="Claro Sports" tvg-id="ClaroSports.mx@SD" tvg-country="MX" group-title="海外·墨西哥",Claro Sports
+http://45.171.64.30:6060/play/a00w/index.m3u8
+#EXTINF:-1 tvg-name="W-Sport" tvg-id="WSport.za@SD" tvg-country="ZA" group-title="海外·南非",W-Sport
+http://88.212.7.14/live/wsport_atk/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Sport Live 1" tvg-id="TV4SportLive1.se@SD" tvg-country="SE" group-title="海外·瑞典",TV4 Sport Live 1
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_1/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Sport Live 2" tvg-id="TV4SportLive2.se@SD" tvg-country="SE" group-title="海外·瑞典",TV4 Sport Live 2
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Sport Live 3" tvg-id="TV4SportLive3.se@SD" tvg-country="SE" group-title="海外·瑞典",TV4 Sport Live 3
+http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Sport Live 4" tvg-id="TV4SportLive4.se@SD" tvg-country="SE" group-title="海外·瑞典",TV4 Sport Live 4
+http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Sportkanalen" tvg-id="TV4Sportkanalen.se@SD" tvg-country="SE" group-title="海外·瑞典",TV4 Sportkanalen
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Tennis" tvg-id="TV4Tennis.se@SD" tvg-country="SE" group-title="海外·瑞典",TV4 Tennis
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8
+#EXTINF:-1 tvg-name="V Sport Golf" tvg-id="VSportGolf.se@SD" tvg-country="SE" group-title="海外·瑞典",V Sport Golf
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
+#EXTINF:-1 tvg-name="V Sport Motor" tvg-id="VSportMotor.se@SD" tvg-country="SE" group-title="海外·瑞典",V Sport Motor
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
+#EXTINF:-1 tvg-name="V Sport Vinter" tvg-id="VSportVinter.se@SD" tvg-country="SE" group-title="海外·瑞典",V Sport Vinter
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 1 Turk" tvg-id="beINSports1Turk.tr@SD" tvg-country="TR" group-title="海外·土耳其",beIN Sports 1 Turk
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 2 Turk" tvg-id="beINSports2Turk.tr@SD" tvg-country="TR" group-title="海外·土耳其",beIN Sports 2 Turk
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 3 Turk" tvg-id="beINSports3Turk.tr@SD" tvg-country="TR" group-title="海外·土耳其",beIN Sports 3 Turk
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 4 Turk" tvg-id="beINSports4Turk.tr@SD" tvg-country="TR" group-title="海外·土耳其",beIN Sports 4 Turk
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
+#EXTINF:-1 tvg-name="土库曼斯坦 Turkmenistan Sport" tvg-country="TM" group-title="海外·土库曼斯坦",土库曼斯坦 Turkmenistan Sport
+http://217.174.225.146/hls/ch004_720/index.m3u8?q=?seg-user-zona-iptv.ru-v1-a1.m3u8
+#EXTINF:-1 tvg-name="MEGOGO Sport" tvg-id="MEGOGOSport.ua@SD" tvg-country="UA" group-title="海外·乌克兰",MEGOGO Sport
+http://194.213.121.1:4321/udp/228.0.0.19:1234
+#EXTINF:-1 tvg-name="M4 Sport" tvg-id="M4Sport.hu@SD" tvg-country="HU" group-title="海外·匈牙利",M4 Sport
+http://88.212.7.14/live/uatlmvixrr/index.m3u8
+#EXTINF:-1 tvg-name="Sport 1" tvg-id="Sport1.hu@SD" tvg-country="HU" group-title="海外·匈牙利",Sport 1
+http://88.212.7.14/live/sport1_hun/index.m3u8
+#EXTINF:-1 tvg-name="Sport 2" tvg-id="Sport2.hu@SD" tvg-country="HU" group-title="海外·匈牙利",Sport 2
+http://88.212.7.14/live/sport2_hun/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport Max" tvg-id="SkySportMax.it@SD" tvg-country="IT" group-title="海外·意大利",Sky Sport Max
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport Moto GP" tvg-id="SkySportMotoGP.it@SD" tvg-country="IT" group-title="海外·意大利",Sky Sport Moto GP
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8
+#EXTINF:-1 tvg-name="Sky Sport Tennis" tvg-id="SkySportTennis.it@SD" tvg-country="IT" group-title="海外·意大利",Sky Sport Tennis
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-tennis/index.m3u8
+#EXTINF:-1 tvg-name="DD Sports" tvg-id="DDSports.in@SD" tvg-country="IN" group-title="海外·印度",DD Sports
+https://fta.ektv.in/live/280/master.m3u8
+#EXTINF:-1 tvg-name="Star Sports Khel" tvg-id="StarSportsKhel.in@SD" tvg-country="IN" group-title="海外·印度",Star Sports Khel
+http://103.175.73.12:8080/live/151/151_0.m3u8
+#EXTINF:-1 tvg-name="TNT Sports Premium Argentina" tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-country="CL" group-title="海外·智利",TNT Sports Premium Argentina
+http://181.78.79.131:8000/play/a0q9
+#EXTINF:-1 tvg-name="爱赛车" tvg-id="爱赛车" tvg-logo="https://live.fanmingming.cn/tv/爱赛车.png" tvg-country="CN" group-title="无明确地区",爱赛车
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230032/index.m3u8
+#EXTINF:-1 tvg-name="爱体育" tvg-id="爱体育" tvg-logo="https://live.fanmingming.cn/tv/爱体育.png" tvg-country="CN" group-title="无明确地区",爱体育
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230103/index.m3u8
+#EXTINF:-1 tvg-name="哒波赛事" tvg-id="哒波赛事" tvg-logo="https://live.fanmingming.cn/tv/哒波赛事.png" tvg-country="CN" group-title="无明确地区",哒波赛事
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236207/index.m3u8
+#EXTINF:-1 tvg-name="电子竞技" tvg-country="CN" group-title="无明确地区",电子竞技
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228572/59463316.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="咪咕精彩足球" tvg-country="CN" group-title="无明确地区",咪咕精彩足球
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232657/357219566.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="咪咕综合体育" tvg-country="CN" group-title="无明确地区",咪咕综合体育
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232629/357220554.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="NewTV 精品体育" tvg-id="精品体育" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/NEWTV精品体育.png" tvg-country="CN" group-title="无明确地区",NewTV 精品体育
+http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236300/index.m3u8
+#EXTINF:-1 tvg-name="NEWTV精品体育" tvg-id="NEWTV精品体育" tvg-logo="https://live.fanmingming.cn/tv/NEWTV精品体育.png" tvg-country="CN" group-title="无明确地区",NEWTV精品体育
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236300/index.m3u8

@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="新疆二套" tvg-country="CN" group-title="地方台·新疆",新疆二套
+https://infolive.hongshannet.cn/RedHillEye/1781077833267957853648adb1cc9957853648adb1cc9.m3u8?auth_key=1812613833-0-0-4dabcc60fbe41e40712b37dbf24dc877
+#EXTINF:-1 tvg-name="新疆三套" tvg-country="CN" group-title="地方台·新疆",新疆三套
+http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?authid=0&key=txiptv&playlive=1
+#EXTINF:-1 tvg-name="Xinjiang TV 8" tvg-id="XinjiangTV8.cn@SD" tvg-country="CN" group-title="地方台·新疆",Xinjiang TV 8
+http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
+#EXTINF:-1 tvg-name="福海汉语综合" tvg-country="CN" group-title="地方台·新疆",福海汉语综合
+http://222.81.86.42:8060/hls/ch3/ch3.m3u8
+#EXTINF:-1 tvg-name="福海维语综合" tvg-country="CN" group-title="地方台·新疆",福海维语综合
+http://222.81.86.42:8060/hls/ch4/ch4.m3u8
+#EXTINF:-1 tvg-name="兵团可克达拉综合" tvg-country="CN" group-title="地方台·新疆",兵团可克达拉综合
+http://test5.btzx.com.cn:80/live/kkdl.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="兵团四师可克达拉综合" tvg-country="CN" group-title="地方台·新疆",兵团四师可克达拉综合
+http://test5.btzx.com.cn/live/kkdl.stream/playlist.m3u8?zxinjd
+#EXTINF:-1 tvg-name="兵团十四师昆玉综合" tvg-country="CN" group-title="地方台·新疆",兵团十四师昆玉综合
+http://test5.btzx.com.cn/live/14TV.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="兵团八师石河子新闻综合" tvg-id="兵团八师石河子新闻综合" tvg-logo="https://livecdn.zbds.org/logo/兵团八师石河子新闻综合.png" tvg-country="CN" group-title="地方台·新疆",兵团八师石河子新闻综合
+http://124.88.144.73:1935/live/xwzh/playlist.m3u8?zxinjd
+#EXTINF:-1 tvg-name="石河子新闻综合" tvg-country="CN" group-title="地方台·新疆",石河子新闻综合
+http://124.88.144.73:1935/live/xwzh/playlist.m3u8
+#EXTINF:-1 tvg-name="六师五家渠综合" tvg-country="CN" group-title="地方台·新疆",六师五家渠综合
+https://liveout.btzx.com.cn/62ds9e/d9vi5g.m3u8
+#EXTINF:-1 tvg-name="奎屯汉语综合" tvg-country="CN" group-title="地方台·新疆",奎屯汉语综合
+http://218.84.12.186:8001/hls/main/playlist.m3u8

@@ -1,0 +1,307 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="央视" tvg-country="CN" group-title="中国·央视",央视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229373/42330389.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV1" tvg-country="CN" group-title="中国·央视",CCTV1
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228318/42329859.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV4" tvg-country="CN" group-title="中国·央视",CCTV4
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229749/114276458.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV13" tvg-country="CN" group-title="中国·央视",CCTV13
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221231193/224624642.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CGTN" tvg-country="CN" group-title="中国·央视",CGTN
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228416/44198373.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CGTN阿语" tvg-id="CGTN阿语" tvg-logo="https://live.fanmingming.cn/tv/CGTN阿语.png" tvg-country="CN" group-title="中国·央视",CGTN阿语
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236290/index.m3u8
+#EXTINF:-1 tvg-name="CGTN俄语" tvg-id="CGTN俄语" tvg-logo="https://live.fanmingming.cn/tv/CGTN俄语.png" tvg-country="CN" group-title="中国·央视",CGTN俄语
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236228/index.m3u8
+#EXTINF:-1 tvg-name="CGTN法语" tvg-id="CGTN法语" tvg-logo="https://live.fanmingming.cn/tv/CGTN法语.png" tvg-country="CN" group-title="中国·央视",CGTN法语
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236288/index.m3u8
+#EXTINF:-1 tvg-name="CGTN西语" tvg-id="CGTN西语" tvg-logo="https://live.fanmingming.cn/tv/CGTN西语.png" tvg-country="CN" group-title="中国·央视",CGTN西语
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236235/index.m3u8
+#EXTINF:-1 tvg-name="CCTV2" tvg-country="CN" group-title="中国·央视",CCTV2
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228348/42329899.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV16" tvg-country="CN" group-title="中国·央视",CCTV16
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232705/382070497.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV5" tvg-country="CN" group-title="中国·央视",CCTV5
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232648/341733164.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV5+" tvg-country="CN" group-title="中国·央视",CCTV5+
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229684/42330389.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV6" tvg-country="CN" group-title="中国·央视",CCTV6
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232599/341734307.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV8" tvg-country="CN" group-title="中国·央视",CCTV8
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232645/341734473.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV3" tvg-country="CN" group-title="中国·央视",CCTV3
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232596/341734363.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV9" tvg-country="CN" group-title="中国·央视",CCTV9
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228342/42329996.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CGTN纪录" tvg-id="CGTN纪录" tvg-logo="https://live.fanmingming.cn/tv/CGTN记录.png" tvg-country="CN" group-title="中国·央视",CGTN纪录
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236205/index.m3u8
+#EXTINF:-1 tvg-name="CCTV10" tvg-country="CN" group-title="中国·央视",CCTV10
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228327/42329895.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV14" tvg-country="CN" group-title="中国·央视",CCTV14
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228335/42329999.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV15" tvg-country="CN" group-title="中国·央视",CCTV15
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230658/42330389.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV11" tvg-country="CN" group-title="中国·央视",CCTV11
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232449/312776616.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV12" tvg-country="CN" group-title="中国·央视",CCTV12
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228312/42329831.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV7" tvg-country="CN" group-title="中国·央视",CCTV7
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228330/42329865.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV17" tvg-country="CN" group-title="中国·央视",CCTV17
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229762/117317448.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CETV-4" tvg-id="CETV-4" tvg-logo="https://live.fanmingming.cn/tv/CETV4.png" tvg-country="CN" group-title="中国·全国",CETV-4
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235543/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="中国教育" tvg-country="CN" group-title="中国·全国",中国教育
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228285/42329224.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="中国教育2" tvg-country="CN" group-title="中国·全国",中国教育2
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233746/482524877.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="北京卫视" tvg-id="北京卫视" tvg-logo="http://live.cooltv.top/logo/btv.png" tvg-country="CN" group-title="中国·北京",北京卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228321/42329925.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="NBTV-1" tvg-id="NBTV-1" tvg-logo="https://live.fanmingming.cn/tv/NBTV1.png" tvg-country="CN" group-title="中国·北京",NBTV-1
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235593/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="NBTV-2" tvg-id="NBTV-2" tvg-logo="https://live.fanmingming.cn/tv/NBTV2.png" tvg-country="CN" group-title="中国·北京",NBTV-2
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235608/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="NBTV-3" tvg-id="NBTV-3" tvg-logo="https://live.fanmingming.cn/tv/NBTV3.png" tvg-country="CN" group-title="中国·北京",NBTV-3
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235612/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="NBTV-4" tvg-id="NBTV-4" tvg-logo="https://live.fanmingming.cn/tv/NBTV4.png" tvg-country="CN" group-title="中国·北京",NBTV-4
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235597/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="卡酷动画" tvg-country="CN" group-title="中国·北京",卡酷动画
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228375/42613213.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="卡酷少儿" tvg-id="卡酷少儿" tvg-logo="https://live.fanmingming.cn/tv/卡酷少儿.png" tvg-country="CN" group-title="中国·北京",卡酷少儿
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228375/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="天津卫视" tvg-id="天津卫视" tvg-logo="http://live.cooltv.top/logo/tianjinweishi.png" tvg-country="CN" group-title="中国·天津",天津卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228320/42329956.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="河北卫视" tvg-id="河北卫视" tvg-logo="https://live.404003.xyz/LOGO/河北卫视.png" tvg-country="CN" group-title="中国·河北",河北卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221231270/235855194.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="山西卫视" tvg-id="山西卫视" tvg-logo="https://live.404003.xyz/LOGO/山西卫视.png" tvg-country="CN" group-title="中国·山西",山西卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228291/42329192.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="内蒙古卫视" tvg-id="内蒙古卫视" tvg-logo="https://live.fanmingming.cn/tv/内蒙古卫视.png" tvg-country="CN" group-title="中国·内蒙古",内蒙古卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228339/42329883.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="辽宁卫视" tvg-id="辽宁卫视" tvg-logo="https://live.404003.xyz/LOGO/辽宁卫视.png" tvg-country="CN" group-title="中国·辽宁",辽宁卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228317/42329987.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="吉林卫视" tvg-id="吉林卫视" tvg-logo="https://live.404003.xyz/LOGO/吉林卫视.png" tvg-country="CN" group-title="中国·吉林",吉林卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221231289/235855024.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="黑龙江卫视" tvg-id="黑龙江卫视" tvg-logo="https://live.404003.xyz/LOGO/黑龙江卫视.png" tvg-country="CN" group-title="中国·黑龙江·齐齐哈尔",黑龙江卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228302/42329917.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="东方卫视" tvg-id="东方卫视" tvg-logo="http://live.cooltv.top/logo/dfws.png" tvg-country="CN" group-title="中国·上海",东方卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228354/42329929.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="江苏卫视" tvg-id="江苏卫视" tvg-logo="http://live.cooltv.top/logo/jsws.png" tvg-country="CN" group-title="中国·江苏",江苏卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228351/42329921.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="优漫卡通" tvg-id="优漫卡通" tvg-logo="https://live.fanmingming.cn/tv/优漫卡通.png" tvg-country="CN" group-title="中国·江苏",优漫卡通
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228378/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="浙江民生" tvg-id="浙江民生" tvg-logo="https://live.fanmingming.cn/tv/浙江民生.png" tvg-country="CN" group-title="中国·浙江",浙江民生
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232996/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="浙江民生休闲" tvg-country="CN" group-title="中国·浙江",浙江民生休闲
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232996/396328848.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="浙江钱江都市" tvg-id="浙江钱江都市" tvg-logo="https://live.fanmingming.cn/tv/浙江钱江都市.png" tvg-country="CN" group-title="中国·浙江",浙江钱江都市
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233005/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="浙江卫视" tvg-logo="http://live.cooltv.top/logo/zhejiangweishi.png" tvg-country="CN" group-title="中国·浙江",浙江卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228324/42329891.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="浙江公共新闻" tvg-country="CN" group-title="中国·浙江",浙江公共新闻
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233052/396328936.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="浙江新闻" tvg-id="浙江新闻" tvg-logo="https://live.fanmingming.cn/tv/浙江新闻.png" tvg-country="CN" group-title="中国·浙江",浙江新闻
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233052/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="浙江经济" tvg-id="浙江经济" tvg-logo="https://live.fanmingming.cn/tv/浙江经济.png" tvg-country="CN" group-title="中国·浙江",浙江经济
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233008/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="浙江经济生活" tvg-id="浙江经济生活" tvg-logo="https://www.xn--rgv465a.top/tvlogo/浙江经济生活.png" tvg-country="CN" group-title="中国·浙江",浙江经济生活
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233008/396328971.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="浙江教科影视" tvg-id="浙江教科影视" tvg-logo="https://live.fanmingming.cn/tv/浙江教科影视.png" tvg-country="CN" group-title="中国·浙江",浙江教科影视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233002/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="浙江少儿" tvg-id="浙江少儿" tvg-logo="https://live.fanmingming.cn/tv/浙江少儿.png" tvg-country="CN" group-title="中国·浙江",浙江少儿
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221233011/396328929.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="杭州西湖明珠" tvg-id="杭州西湖明珠" tvg-logo="https://live.fanmingming.cn/tv/杭州西湖明珠.png" tvg-country="CN" group-title="中国·浙江·杭州",杭州西湖明珠
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230466/index.m3u8
+#EXTINF:-1 tvg-name="杭州综合" tvg-id="杭州综合" tvg-logo="https://live.fanmingming.cn/tv/杭州综合.png" tvg-country="CN" group-title="中国·浙江·杭州",杭州综合
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230497/index.m3u8
+#EXTINF:-1 tvg-name="杭州少儿体育" tvg-id="杭州少儿体育" tvg-logo="https://live.fanmingming.cn/tv/杭州少儿体育.png" tvg-country="CN" group-title="中国·浙江·杭州",杭州少儿体育
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230463/index.m3u8
+#EXTINF:-1 tvg-name="杭州影视" tvg-id="杭州影视" tvg-logo="https://live.fanmingming.cn/tv/杭州影视.png" tvg-country="CN" group-title="中国·浙江·杭州",杭州影视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230500/index.m3u8
+#EXTINF:-1 tvg-name="杭州生活" tvg-id="杭州生活" tvg-logo="https://live.fanmingming.cn/tv/杭州生活.png" tvg-country="CN" group-title="中国·浙江·杭州",杭州生活
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230472/index.m3u8
+#EXTINF:-1 tvg-name="湖州公共" tvg-id="湖州公共" tvg-logo="https://live.fanmingming.cn/tv/湖州公共.png" tvg-country="CN" group-title="中国·浙江·湖州",湖州公共
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235526/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="湖州新闻综合" tvg-id="湖州新闻综合" tvg-logo="https://live.fanmingming.cn/tv/湖州新闻综合.png" tvg-country="CN" group-title="中国·浙江·湖州",湖州新闻综合
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235527/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="湖州文化娱乐" tvg-id="湖州文化娱乐" tvg-logo="https://live.fanmingming.cn/tv/湖州文化娱乐.png" tvg-country="CN" group-title="中国·浙江·湖州",湖州文化娱乐
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235529/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="金华公共" tvg-id="金华公共" tvg-logo="https://live.fanmingming.cn/tv/金华公共.png" tvg-country="CN" group-title="中国·浙江·金华",金华公共
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221234615/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="金华新闻综合" tvg-id="金华新闻综合" tvg-logo="https://live.fanmingming.cn/tv/金华新闻综合.png" tvg-country="CN" group-title="中国·浙江·金华",金华新闻综合
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221234612/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="金华教育科技" tvg-id="金华教育科技" tvg-logo="https://live.fanmingming.cn/tv/金华教育科技.png" tvg-country="CN" group-title="中国·浙江·金华",金华教育科技
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221234568/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="丽水公共" tvg-id="丽水公共" tvg-logo="https://live.fanmingming.cn/tv/丽水公共.png" tvg-country="CN" group-title="中国·浙江·丽水",丽水公共
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235525/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="丽水新闻" tvg-id="丽水新闻" tvg-logo="https://live.fanmingming.cn/tv/丽水新闻.png" tvg-country="CN" group-title="中国·浙江·丽水",丽水新闻
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235523/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="温州新闻综合" tvg-id="温州新闻综合" tvg-logo="https://live.fanmingming.cn/tv/温州新闻综合.png" tvg-country="CN" group-title="中国·浙江·温州",温州新闻综合
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236328/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="舟山公共" tvg-id="舟山公共" tvg-logo="https://live.fanmingming.cn/tv/舟山公共.png" tvg-country="CN" group-title="中国·浙江·舟山",舟山公共
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235445/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="舟山新闻综合" tvg-id="舟山新闻综合" tvg-logo="https://live.fanmingming.cn/tv/舟山新闻综合.png" tvg-country="CN" group-title="中国·浙江·舟山",舟山新闻综合
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235449/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="安徽卫视" tvg-id="安徽卫视" tvg-logo="http://live.cooltv.top/logo/ahws.png" tvg-country="CN" group-title="中国·安徽",安徽卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228332/42329873.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="东南卫视" tvg-id="东南卫视" tvg-logo="http://live.cooltv.top/logo/dongnan.png" tvg-country="CN" group-title="中国·福建",东南卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221231261/235855022.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="江西卫视" tvg-id="江西卫视" tvg-logo="https://live.404003.xyz/LOGO/江西卫视.png" tvg-country="CN" group-title="中国·江西",江西卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228293/42329843.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="山东卫视" tvg-id="山东卫视" tvg-logo="http://live.cooltv.top/logo/shandongweishi.png" tvg-country="CN" group-title="中国·山东",山东卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228308/42329957.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="河南卫视" tvg-id="河南卫视" tvg-logo="https://live.404003.xyz/LOGO/河南卫视.png" tvg-country="CN" group-title="中国·河南",河南卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221231264/235855023.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="湖北卫视" tvg-id="湖北卫视" tvg-logo="https://live.404003.xyz/LOGO/湖北卫视.png" tvg-country="CN" group-title="中国·湖北",湖北卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228357/42329887.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="湖南卫视" tvg-id="湖南卫视" tvg-logo="http://live.cooltv.top/logo/hunanweishi.png" tvg-country="CN" group-title="中国·湖南",湖南卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228336/42329937.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-id="金鹰卡通" tvg-logo="https://live.fanmingming.cn/tv/金鹰卡通.png" tvg-country="CN" group-title="中国·湖南",金鹰卡通
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228362/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="广东卫视" tvg-id="广东卫视" tvg-logo="http://live.cooltv.top/logo/gd.png" tvg-country="CN" group-title="中国·广东",广东卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228329/42329945.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-id="嘉佳卡通" tvg-logo="https://live.fanmingming.cn/tv/嘉佳卡通.png" tvg-country="CN" group-title="中国·广东",嘉佳卡通
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228593/59463357.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="深圳卫视" tvg-id="深圳卫视" tvg-logo="http://live.cooltv.top/logo/shenzhen.png" tvg-country="CN" group-title="中国·广东·深圳",深圳卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228314/42329941.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="广西卫视" tvg-id="广西卫视" tvg-logo="https://live.404003.xyz/LOGO/广西卫视.png" tvg-country="CN" group-title="中国·广西",广西卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221231292/235855143.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="海南卫视" tvg-id="海南卫视" tvg-logo="https://live.404003.xyz/LOGO/海南卫视.png" tvg-country="CN" group-title="中国·海南",海南卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232687/376173485.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="重庆卫视" tvg-id="重庆卫视" tvg-logo="http://live.cooltv.top/logo/cqws.png" tvg-country="CN" group-title="中国·重庆",重庆卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232642/341733166.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="四川卫视" tvg-id="四川卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sichuan.png" tvg-country="CN" group-title="中国·四川",四川卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221231298/236035585.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="贵州卫视" tvg-id="贵州卫视" tvg-logo="https://live.404003.xyz/LOGO/贵州卫视.png" tvg-country="CN" group-title="中国·贵州",贵州卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221231267/235855087.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="云南卫视" tvg-id="云南卫视" tvg-logo="https://live.404003.xyz/LOGO/云南卫视.png" tvg-country="CN" group-title="中国·云南",云南卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232675/372759824.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="西藏卫视" tvg-id="西藏卫视" tvg-logo="https://live.404003.xyz/LOGO/西藏卫视.png" tvg-country="CN" group-title="中国·西藏",西藏卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228345/42330007.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="陕西卫视" tvg-country="CN" group-title="中国·陕西",陕西卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228272/42329208.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="甘肃卫视" tvg-id="甘肃卫视" tvg-logo="https://live.404003.xyz/LOGO/甘肃卫视.png" tvg-country="CN" group-title="中国·甘肃",甘肃卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228288/42329156.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="青海卫视" tvg-id="青海卫视" tvg-logo="https://live.404003.xyz/LOGO/青海卫视.png" tvg-country="CN" group-title="中国·青海",青海卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228287/42329203.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="宁夏卫视" tvg-id="宁夏卫视" tvg-logo="https://live.404003.xyz/LOGO/宁夏卫视.png" tvg-country="CN" group-title="中国·宁夏",宁夏卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228284/42329159.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="兵团卫视" tvg-id="兵团卫视" tvg-logo="https://live.404003.xyz/LOGO/兵团卫视.png" tvg-country="CN" group-title="中国·新疆",兵团卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228419/44198443.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="新疆卫视" tvg-id="新疆卫视" tvg-logo="https://live.404003.xyz/LOGO/新疆卫视.png" tvg-country="CN" group-title="中国·新疆",新疆卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228326/42329879.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="凤凰中文" tvg-id="凤凰中文" tvg-logo="https://live.404003.xyz/LOGO/凤凰中文.png" tvg-country="HK" group-title="中国·香港",凤凰中文
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236260/index.m3u8
+#EXTINF:-1 tvg-name="凤凰资讯" tvg-id="凤凰资讯" tvg-logo="https://live.404003.xyz/LOGO/凤凰资讯.png" tvg-country="HK" group-title="中国·香港",凤凰资讯
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236197/index.m3u8
+#EXTINF:-1 tvg-name="Y+" tvg-id="Y+" tvg-logo="https://live.fanmingming.cn/tv/Y+.png" tvg-country="INT" group-title="海外·国际",Y+
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229999/133380193.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="移动电视" tvg-id="移动高清电视" tvg-logo="https://live.fanmingming.cn/tv/移动高清电视.png" tvg-country="CN" group-title="无明确地区",移动电视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229434/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="NEWTV精品大剧" tvg-id="NEWTV精品大剧" tvg-logo="https://live.fanmingming.cn/tv/NEWTV精品大剧.png" tvg-country="CN" group-title="无明确地区",NEWTV精品大剧
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236239/index.m3u8
+#EXTINF:-1 tvg-name="NEWTV炫舞未来" tvg-id="NEWTV炫舞未来" tvg-logo="https://live.fanmingming.cn/tv/NEWTV炫舞未来.png" tvg-country="CN" group-title="无明确地区",NEWTV炫舞未来
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236230/index.m3u8
+#EXTINF:-1 tvg-name="NEWTV中国功夫" tvg-id="NEWTV中国功夫" tvg-logo="https://live.fanmingming.cn/tv/NEWTV中国功夫.png" tvg-country="CN" group-title="无明确地区",NEWTV中国功夫
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236267/index.m3u8
+#EXTINF:-1 tvg-name="爱赛车" tvg-id="爱赛车" tvg-logo="https://live.fanmingming.cn/tv/爱赛车.png" tvg-country="CN" group-title="无明确地区",爱赛车
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230032/index.m3u8
+#EXTINF:-1 tvg-name="爱体育" tvg-id="爱体育" tvg-logo="https://live.fanmingming.cn/tv/爱体育.png" tvg-country="CN" group-title="无明确地区",爱体育
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230103/index.m3u8
+#EXTINF:-1 tvg-name="哒波赛事" tvg-id="哒波赛事" tvg-logo="https://live.fanmingming.cn/tv/哒波赛事.png" tvg-country="CN" group-title="无明确地区",哒波赛事
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236207/index.m3u8
+#EXTINF:-1 tvg-name="电子竞技" tvg-country="CN" group-title="无明确地区",电子竞技
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228572/59463316.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="咪咕精彩足球" tvg-country="CN" group-title="无明确地区",咪咕精彩足球
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232657/357219566.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="咪咕综合体育" tvg-country="CN" group-title="无明确地区",咪咕综合体育
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232629/357220554.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="NewTV 精品体育" tvg-id="精品体育" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/NEWTV精品体育.png" tvg-country="CN" group-title="无明确地区",NewTV 精品体育
+http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236300/index.m3u8
+#EXTINF:-1 tvg-name="NEWTV精品体育" tvg-id="NEWTV精品体育" tvg-logo="https://live.fanmingming.cn/tv/NEWTV精品体育.png" tvg-country="CN" group-title="无明确地区",NEWTV精品体育
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236300/index.m3u8
+#EXTINF:-1 tvg-name="爱谍战" tvg-id="爱谍战" tvg-logo="https://live.fanmingming.cn/tv/爱谍战.png" tvg-country="CN" group-title="无明确地区",爱谍战
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230092/index.m3u8
+#EXTINF:-1 tvg-name="爱科幻" tvg-id="爱科幻" tvg-logo="https://live.fanmingming.cn/tv/爱科幻.png" tvg-country="CN" group-title="无明确地区",爱科幻
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230025/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="爱浪漫" tvg-id="爱浪漫" tvg-logo="https://live.fanmingming.cn/tv/爱浪漫.png" tvg-country="CN" group-title="无明确地区",爱浪漫
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230005/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="爱喜剧" tvg-id="爱喜剧" tvg-logo="https://live.fanmingming.cn/tv/爱喜剧.png" tvg-country="CN" group-title="无明确地区",爱喜剧
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230022/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="爱院线" tvg-id="爱院线" tvg-logo="https://live.fanmingming.cn/tv/爱院线.png" tvg-country="CN" group-title="无明确地区",爱院线
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230019/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="潮婆辣妈" tvg-id="潮婆辣妈" tvg-logo="https://live.fanmingming.cn/tv/潮婆辣妈.png" tvg-country="CN" group-title="无明确地区",潮婆辣妈
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236167/index.m3u8
+#EXTINF:-1 tvg-name="欢乐剧场" tvg-id="欢乐剧场" tvg-logo="https://live.fanmingming.cn/tv/欢乐剧场.png" tvg-country="CN" group-title="无明确地区",欢乐剧场
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236173/index.m3u8
+#EXTINF:-1 tvg-name="精品剧场" tvg-country="CN" group-title="无明确地区",精品剧场
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221231330/247557658.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="咪咕" tvg-id="咪咕直播" tvg-logo="https://live.fanmingming.cn/tv/咪咕直播.png" tvg-country="CN" group-title="无明确地区",咪咕
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232657/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="欧美影院" tvg-country="CN" group-title="无明确地区",欧美影院
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228384/42613784.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="亚洲影院" tvg-country="CN" group-title="无明确地区",亚洲影院
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228365/42613673.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="优优宝贝" tvg-id="优优宝贝" tvg-logo="https://live.fanmingming.cn/tv/优优宝贝.png" tvg-country="CN" group-title="无明确地区",优优宝贝
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229380/78052125.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CATCHPLAY电影" tvg-id="CATCHPLAY电影" tvg-logo="https://live.fanmingming.cn/tv/CATCHPLAY电影.png" tvg-country="CN" group-title="无明确地区",CATCHPLAY电影
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236204/index.m3u8
+#EXTINF:-1 tvg-name="CHC动作电影" tvg-id="CHC动作电影" tvg-logo="https://live.fanmingming.cn/tv/CHC动作电影.png" tvg-country="CN" group-title="无明确地区",CHC动作电影
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236183/index.m3u8
+#EXTINF:-1 tvg-name="iHOT 爱科幻" tvg-id="爱科幻" tvg-logo="https://epg.iill.top/logo/iHOT爱科幻.png" tvg-country="CN" group-title="无明确地区",iHOT 爱科幻
+http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230025/smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="iHOT 爱科学" tvg-id="爱科学" tvg-logo="https://epg.iill.top/logo/iHOT爱科学.png" tvg-country="CN" group-title="无明确地区",iHOT 爱科学
+http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235603/smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="iHOT 爱浪漫" tvg-id="爱浪漫" tvg-logo="https://epg.iill.top/logo/iHOT爱浪漫.png" tvg-country="CN" group-title="无明确地区",iHOT 爱浪漫
+http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230005/smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="iHOT 爱喜剧" tvg-id="爱喜剧" tvg-logo="https://epg.iill.top/logo/iHOT爱喜剧.png" tvg-country="CN" group-title="无明确地区",iHOT 爱喜剧
+http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230022/smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="iHOT 爱院线" tvg-id="爱院线" tvg-logo="https://epg.iill.top/logo/iHOT爱院线.png" tvg-country="CN" group-title="无明确地区",iHOT 爱院线
+http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230019/smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="NewTV 动作电影" tvg-id="动作电影" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/NEWTV动作电影.png" tvg-country="CN" group-title="无明确地区",NewTV 动作电影
+http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236183/index.m3u8
+#EXTINF:-1 tvg-name="NEWTV爱情喜剧" tvg-id="NEWTV爱情喜剧" tvg-logo="https://live.fanmingming.cn/tv/NEWTV爱情喜剧.png" tvg-country="CN" group-title="无明确地区",NEWTV爱情喜剧
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236179/index.m3u8
+#EXTINF:-1 tvg-name="NEWTV古装剧场" tvg-id="NEWTV古装剧场" tvg-logo="https://live.fanmingming.cn/tv/NEWTV古装剧场.png" tvg-country="CN" group-title="无明确地区",NEWTV古装剧场
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236240/index.m3u8
+#EXTINF:-1 tvg-name="NEWTV家庭剧场" tvg-id="NEWTV家庭剧场" tvg-logo="https://live.fanmingming.cn/tv/NEWTV家庭剧场.png" tvg-country="CN" group-title="无明确地区",NEWTV家庭剧场
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236206/index.m3u8
+#EXTINF:-1 tvg-name="NEWTV惊悚悬疑" tvg-id="NEWTV惊悚悬疑" tvg-logo="https://live.fanmingming.cn/tv/NEWTV惊悚悬疑.png" tvg-country="CN" group-title="无明确地区",NEWTV惊悚悬疑
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236223/index.m3u8
+#EXTINF:-1 tvg-name="NEWTV军旅剧场" tvg-id="NEWTV军旅剧场" tvg-logo="https://live.fanmingming.cn/tv/NEWTV军旅剧场.png" tvg-country="CN" group-title="无明确地区",NEWTV军旅剧场
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236278/index.m3u8
+#EXTINF:-1 tvg-name="娱乐" tvg-country="CN" group-title="无明确地区",娱乐
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228575/59463282.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="NEWTV金牌综艺" tvg-id="NEWTV金牌综艺" tvg-logo="https://live.fanmingming.cn/tv/NEWTV金牌综艺.png" tvg-country="CN" group-title="无明确地区",NEWTV金牌综艺
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236282/index.m3u8
+#EXTINF:-1 tvg-name="爱历史" tvg-id="爱历史" tvg-logo="https://live.fanmingming.cn/tv/爱历史.png" tvg-country="CN" group-title="无明确地区",爱历史
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230100/index.m3u8
+#EXTINF:-1 tvg-name="精品记录" tvg-id="精品记录" tvg-logo="https://live.fanmingming.cn/tv/精品记录.png" tvg-country="CN" group-title="无明确地区",精品记录
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236276/index.m3u8
+#EXTINF:-1 tvg-name="漫游世界" tvg-country="CN" group-title="无明确地区",漫游世界
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228581/59463297.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="探索纪实" tvg-country="CN" group-title="无明确地区",探索纪实
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221231385/247557772.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="爱科学" tvg-id="爱科学" tvg-logo="https://live.fanmingming.cn/tv/爱科学.png" tvg-country="CN" group-title="无明确地区",爱科学
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235603/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="爱玩具" tvg-id="爱玩具" tvg-logo="https://live.fanmingming.cn/tv/爱玩具.png" tvg-country="CN" group-title="无明确地区",爱玩具
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235626/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="爱幼教" tvg-id="爱幼教" tvg-logo="https://live.fanmingming.cn/tv/爱幼教.png" tvg-country="CN" group-title="无明确地区",爱幼教
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235622/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="黑莓动画" tvg-id="黑莓动画" tvg-logo="https://live.fanmingming.cn/tv/黑莓动画.png" tvg-country="CN" group-title="无明确地区",黑莓动画
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236261/index.m3u8
+#EXTINF:-1 tvg-name="少儿动漫" tvg-country="CN" group-title="无明确地区",少儿动漫
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228387/42613922.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="iHOT 爱玩具" tvg-id="爱玩具" tvg-logo="https://epg.iill.top/logo/iHOT爱玩具.png" tvg-country="CN" group-title="无明确地区",iHOT 爱玩具
+http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235626/smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="iHOT 爱幼教" tvg-id="爱幼教" tvg-logo="https://epg.iill.top/logo/iHOT爱幼教.png" tvg-country="CN" group-title="无明确地区",iHOT 爱幼教
+http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235622/smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="NEWTV军事评论" tvg-id="NEWTV军事评论" tvg-logo="https://live.fanmingming.cn/tv/NEWTV军事评论.png" tvg-country="CN" group-title="无明确地区",NEWTV军事评论
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236155/index.m3u8
+#EXTINF:-1 tvg-name="NEWTV农业致富" tvg-id="NEWTV农业致富" tvg-logo="https://live.fanmingming.cn/tv/NEWTV农业致富.png" tvg-country="CN" group-title="无明确地区",NEWTV农业致富
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236233/index.m3u8
+#EXTINF:-1 tvg-name="爱旅行" tvg-id="爱旅行" tvg-logo="https://live.fanmingming.cn/tv/爱旅行.png" tvg-country="CN" group-title="无明确地区",爱旅行
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230052/index.m3u8
+#EXTINF:-1 tvg-name="四海钓鱼" tvg-id="四海钓鱼" tvg-logo="https://live.fanmingming.cn/tv/四海钓鱼.png" tvg-country="CN" group-title="无明确地区",四海钓鱼
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228662/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="NEWTV怡伴健康" tvg-id="NEWTV怡伴健康" tvg-logo="https://live.fanmingming.cn/tv/NEWTV怡伴健康.png" tvg-country="CN" group-title="无明确地区",NEWTV怡伴健康
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236220/index.m3u8

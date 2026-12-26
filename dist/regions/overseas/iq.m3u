@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="伊拉克 Al Sharqiya" tvg-country="IQ" group-title="综合",伊拉克 Al Sharqiya
+http://ns8.indexforce.com:1935/home/mystream/playlist.m3u8
+#EXTINF:-1 tvg-name="伊拉克 Dijlah" tvg-country="IQ" group-title="综合",伊拉克 Dijlah
+http://91.134.145.75:10001/Dijlah/index.m3u8
+#EXTINF:-1 tvg-name="伊拉克 Sharqiya News" tvg-country="IQ" group-title="新闻",伊拉克 Sharqiya News
+http://ns8.indexforce.com:1935/alsharqiyalive/mystream/playlist.m3u8

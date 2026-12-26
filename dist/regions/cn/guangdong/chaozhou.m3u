@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Chaozhou Public Channel" tvg-id="ChaozhouPublicChannel.cn@SD" tvg-country="CN" group-title="综合",Chaozhou Public Channel
+http://113.64.146.48:1688/hls/4/index.m3u8

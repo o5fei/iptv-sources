@@ -1,0 +1,53 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="西班牙Mega" tvg-id="Mega.es@SD" tvg-country="ES" group-title="海外·西班牙",西班牙Mega
+http://edge02.cdn.omxx.net/live/es/es/unit/mega/index.m3u8
+#EXTINF:-1 tvg-name="西班牙TCM" tvg-id="TCM.es@SD" tvg-country="ES" group-title="海外·西班牙",西班牙TCM
+http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
+#EXTINF:-1 tvg-name="西班牙Warner TV" tvg-id="WarnerTV.es@SD" tvg-country="ES" group-title="海外·西班牙",西班牙Warner TV
+http://edge02.cdn.omxx.net/live/es/es/unit/warner_tv/index.m3u8
+#EXTINF:-1 tvg-name="Alcarria TV" tvg-id="AlcarriaTV.es@SD" tvg-country="ES" group-title="海外·西班牙",Alcarria TV
+http://217.182.77.27/live/alcarriatv-livestream.m3u8
+#EXTINF:-1 tvg-name="Antena 3 Internacional" tvg-id="Antena3Internacional.es@SD" tvg-country="ES" group-title="海外·西班牙",Antena 3 Internacional
+http://138.59.177.78:9999/play/a08q/index.m3u8
+#EXTINF:-1 tvg-name="AXN CEE" tvg-id="AXNCEE.es@Hungary" tvg-country="ES" group-title="海外·西班牙",AXN CEE
+http://88.212.15.50/live/axn_hun/index.m3u8
+#EXTINF:-1 tvg-name="Canal Hollywood" tvg-id="CanalHollywood.es@SD" tvg-country="ES" group-title="海外·西班牙",Canal Hollywood
+http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8
+#EXTINF:-1 tvg-name="DKISS" tvg-id="DKISS.es@SD" tvg-country="ES" group-title="海外·西班牙",DKISS
+http://edge02.cdn.omxx.net/live/es/es/unit/dkiss/index.m3u8
+#EXTINF:-1 tvg-name="Energy" tvg-id="Energy.es@SD" tvg-country="ES" group-title="海外·西班牙",Energy
+http://edge02.cdn.omxx.net/live/es/es/unit/energy/index.m3u8
+#EXTINF:-1 tvg-name="Galicia TV America" tvg-id="GaliciaTVAmerica.es@SD" tvg-country="ES" group-title="海外·西班牙",Galicia TV America
+http://200.59.191.177:8000/play/a0p7/index.m3u8
+#EXTINF:-1 tvg-name="Historia" tvg-id="Historia.es@HD" tvg-country="ES" group-title="海外·西班牙",Historia
+http://edge02.cdn.omxx.net/live/es/es/unit/historia/index.m3u8
+#EXTINF:-1 tvg-name="La Sexta" tvg-id="LaSexta.es@SD" tvg-country="ES" group-title="海外·西班牙",La Sexta
+http://edge02.cdn.omxx.net/live/es/es/unit/la_sexta_fhd/index.m3u8
+#EXTINF:-1 tvg-name="Neox" tvg-id="Neox.es@SD" tvg-country="ES" group-title="海外·西班牙",Neox
+http://edge02.cdn.omxx.net/live/es/es/unit/neox_hd/index.m3u8
+#EXTINF:-1 tvg-name="Nova" tvg-id="Nova.es@SD" tvg-country="ES" group-title="海外·西班牙",Nova
+http://edge02.cdn.omxx.net/live/es/es/unit/nova_hd/index.m3u8
+#EXTINF:-1 tvg-name="Ràdio Bocairent TV" tvg-id="RadioBocairentTV.es@SD" tvg-country="ES" group-title="海外·西班牙",Ràdio Bocairent TV
+http://185.81.77.4/BocairentTV/index.m3u8
+#EXTINF:-1 tvg-name="Real Madrid TV English" tvg-id="RealMadridTVEnglish.es@SD" tvg-country="ES" group-title="海外·西班牙",Real Madrid TV English
+http://88.212.15.50/live/real_madrid_tv/index.m3u8
+#EXTINF:-1 tvg-name="Somos" tvg-id="Somos.es@SD" tvg-country="ES" group-title="海外·西班牙",Somos
+http://edge02.cdn.omxx.net/live/es/es/unit/somos/index.m3u8
+#EXTINF:-1 tvg-name="Star Channel" tvg-id="StarChannel.es@SD" tvg-country="ES" group-title="海外·西班牙",Star Channel
+http://edge02.cdn.omxx.net/live/es/es/unit/fox/index.m3u8
+#EXTINF:-1 tvg-name="Syfy" tvg-id="Syfy.es@SD" tvg-country="ES" group-title="海外·西班牙",Syfy
+http://edge02.cdn.omxx.net/live/es/es/unit/syfy_fhd/index.m3u8
+#EXTINF:-1 tvg-name="Telecinco" tvg-id="Telecinco.es@SD" tvg-country="ES" group-title="海外·西班牙",Telecinco
+http://edge02.cdn.omxx.net/live/es/es/unit/telecinco_fhd/index.m3u8
+#EXTINF:-1 tvg-name="VinTV" tvg-id="VinTV.es@SD" tvg-country="ES" group-title="海外·西班牙",VinTV
+http://edge02.cdn.omxx.net/live/es/es/unit/enfamilia/index.m3u8
+#EXTINF:-1 tvg-name="XTRM" tvg-id="XTRM.es@SD" tvg-country="ES" group-title="海外·西班牙",XTRM
+http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8
+#EXTINF:-1 tvg-name="AXN CEE Czech Republic" tvg-id="AXNCEE.es@CzechRepublic" tvg-country="ES" group-title="海外·西班牙",AXN CEE Czech Republic
+http://88.212.15.50/live/test_axn/playlist.m3u8
+#EXTINF:-1 tvg-name="France 24 西班牙语" tvg-country="ES" group-title="海外·西班牙",France 24 西班牙语
+https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_900.m3u8
+#EXTINF:-1 tvg-name="Atreseries Internacional" tvg-id="AtreseriesInternacional.es@SD" tvg-country="ES" group-title="海外·西班牙",Atreseries Internacional
+http://168.228.44.241:9997/play/a071/index.m3u8
+#EXTINF:-1 tvg-name="西班牙Nickelodeon" tvg-id="Nickelodeon.es@HD" tvg-country="ES" group-title="海外·西班牙",西班牙Nickelodeon
+http://edge02.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8

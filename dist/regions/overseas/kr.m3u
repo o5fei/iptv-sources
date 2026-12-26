@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="韩国中央" tvg-country="KR" group-title="综合",韩国中央
+http://119.77.96.184:1935/chn21/chn21/playlist.m3u8
+#EXTINF:-1 tvg-name="韩国Arirang" tvg-country="KR" group-title="综合",韩国Arirang
+http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="韩国BBS 불교방송" tvg-country="KR" group-title="综合",韩国BBS 불교방송
+http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist.m3u8
+#EXTINF:-1 tvg-name="韩国EBS第二" tvg-country="KR" group-title="综合",韩国EBS第二
+http://ebsonairios.ebs.co.kr/ebs2tablet500k/tablet500k/ebs2tablet500k.index.m3u8
+#EXTINF:-1 tvg-name="韩国EBS第一" tvg-country="KR" group-title="综合",韩国EBS第一
+http://ebsonairios.ebs.co.kr/groundwavetablet500k/tablet500k/groundwavetablet500k.m3u8
+#EXTINF:-1 tvg-name="韩国EBS加二" tvg-country="KR" group-title="综合",韩国EBS加二
+http://ebsonairios.ebs.co.kr/plus2tablet500k/tablet500k/plus2tablet500k.index.m3u8
+#EXTINF:-1 tvg-name="韩国EBS加一" tvg-country="KR" group-title="综合",韩国EBS加一
+http://ebsonairios.ebs.co.kr/plus1tablet500k/tablet500k/plus1tablet500k.index.m3u8
+#EXTINF:-1 tvg-name="韩国EBSe" tvg-country="KR" group-title="综合",韩国EBSe
+http://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
+#EXTINF:-1 tvg-name="韩国KBS LiveCam DokDo" tvg-country="KR" group-title="综合",韩国KBS LiveCam DokDo
+http://kbs-dokdo.gscdn.com/dokdo_300/definst/dokdo_300.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="韩国KBS1" tvg-country="KR" group-title="综合",韩国KBS1
+http://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/chunklist_w1960240276.m3u8
+#EXTINF:-1 tvg-name="韩国KCTV" tvg-country="KR" group-title="综合",韩国KCTV
+http://119.77.96.184:1935/chn21/chn21/chunklist_w252131137.m3u8
+#EXTINF:-1 tvg-name="韩国SBS CJB" tvg-country="KR" group-title="综合",韩国SBS CJB
+http://1.222.207.80:1935/live/cjbtv/chunklist_w1357270949.m3u8
+#EXTINF:-1 tvg-name="KBSV/AssyriaSat" tvg-country="KR" group-title="综合",KBSV/AssyriaSat
+http://66.242.170.53/hls/live/temp/index.m3u8
+#EXTINF:-1 tvg-name="KCTV 광주 CH05" tvg-id="KCTV.kr@SD" tvg-country="KR" group-title="综合",KCTV 광주 CH05
+http://119.77.96.184:1935/chn05/chn05/playlist.m3u8
+#EXTINF:-1 tvg-name="MBC Chungbuk" tvg-id="HLAODTV.kr@SD" tvg-country="KR" group-title="综合",MBC Chungbuk
+http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="SBS CJB" tvg-id="HLDRDTV.kr@SD" tvg-country="KR" group-title="综合",SBS CJB
+http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
+#EXTINF:-1 tvg-name="SBS JTV" tvg-id="HLDQDTV.kr@SD" tvg-country="KR" group-title="综合",SBS JTV
+http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
+#EXTINF:-1 tvg-name="韩国MBC综艺" tvg-country="KR" group-title="综艺娱乐",韩国MBC综艺
+http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
+#EXTINF:-1 tvg-name="韩国EBS儿童" tvg-country="KR" group-title="少儿",韩国EBS儿童
+http://ebsonairios.ebs.co.kr/ebsutablet500k/_definst_/tablet500k/chunklist_w1965791004.m3u8
+#EXTINF:-1 tvg-name="韩国EBS少儿" tvg-id="韩国EBS少儿" tvg-logo="https://live.fanmingming.cn/tv/韩国EBS少儿.png" tvg-country="KR" group-title="少儿",韩国EBS少儿
+http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8

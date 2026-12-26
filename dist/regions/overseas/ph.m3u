@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="CCTN 47" tvg-id="CCTN47.ph@SD" tvg-country="PH" group-title="综合",CCTN 47
+http://122.55.252.134:8443/live/bba5b536faeacb9b56a3239f1ee8e3b3/1.m3u8
+#EXTINF:-1 tvg-name="The Filipino Channel" tvg-id="TheFilipinoChannel.ph@APACEMEA" tvg-country="PH" group-title="综合",The Filipino Channel
+http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
+#EXTINF:-1 tvg-name="Cinema One Global" tvg-id="CinemaOneGlobal.ph@SD" tvg-country="PH" group-title="影视剧场",Cinema One Global
+http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8

@@ -1,0 +1,133 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="英国DMAX" tvg-id="DMAX.uk@UK" tvg-country="GB" group-title="综合",英国DMAX
+http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
+#EXTINF:-1 tvg-name="AMC Europe Bulgary" tvg-id="AMCEurope.uk@Bulgary" tvg-country="GB" group-title="综合",AMC Europe Bulgary
+http://213.91.179.28:8000/play/a0by
+#EXTINF:-1 tvg-name="AMC Europe Hungary" tvg-id="AMCEurope.uk@Hungary" tvg-country="GB" group-title="综合",AMC Europe Hungary
+http://88.212.7.14/live/amc_hun/index.m3u8
+#EXTINF:-1 tvg-name="AMC Europe Poland" tvg-id="AMCEurope.uk@Poland" tvg-country="GB" group-title="综合",AMC Europe Poland
+http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
+#EXTINF:-1 tvg-name="AMC Europe Spain" tvg-id="AMCEurope.uk@Spain" tvg-country="GB" group-title="综合",AMC Europe Spain
+http://edge02.cdn.omxx.net/live/en/us/unit/amc_hd/index.m3u8
+#EXTINF:-1 tvg-name="BBC Earth Czechia" tvg-id="BBCEarth.uk@Czechia" tvg-country="GB" group-title="综合",BBC Earth Czechia
+http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="BBC Earth Hungary" tvg-id="BBCEarth.uk@Hungary" tvg-country="GB" group-title="综合",BBC Earth Hungary
+http://88.212.7.14/live/bbce_hun/index.m3u8
+#EXTINF:-1 tvg-name="BBC Earth Middle East" tvg-id="BBCEarth.uk@MiddleEast" tvg-country="GB" group-title="综合",BBC Earth Middle East
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
+#EXTINF:-1 tvg-name="BBC First Turkiye" tvg-id="BBCFirst.uk@Turkiye" tvg-country="GB" group-title="综合",BBC First Turkiye
+http://88.212.7.14/live/bbc_first/index.m3u8
+#EXTINF:-1 tvg-name="BBC Four" tvg-id="BBCFour.uk@UK" tvg-country="GB" group-title="综合",BBC Four
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="BBC One" tvg-id="BBCOne.uk@London" tvg-country="GB" group-title="综合",BBC One
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Blippi &amp; Friends" tvg-id="BlippiFriends.uk@SD" tvg-country="GB" group-title="综合",Blippi &amp; Friends
+http://edge02.cdn.omxx.net/live/ar/ae/osn/blippi_and_friends/index.m3u8
+#EXTINF:-1 tvg-name="CBBC" tvg-id="CBBC.uk@HD" tvg-country="GB" group-title="综合",CBBC
+http://41.180.140.146:4202/bysid/6972
+#EXTINF:-1 tvg-name="Channel 4" tvg-id="Channel4.uk@UK" tvg-country="GB" group-title="综合",Channel 4
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="DAZN 1 Spain" tvg-id="DAZN1.uk@Spain" tvg-country="GB" group-title="综合",DAZN 1 Spain
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
+#EXTINF:-1 tvg-name="DAZN 3 Spain" tvg-id="DAZN3.uk@Spain" tvg-country="GB" group-title="综合",DAZN 3 Spain
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
+#EXTINF:-1 tvg-name="DAZN F1" tvg-id="DAZNF1.uk@Spain" tvg-country="GB" group-title="综合",DAZN F1
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
+#EXTINF:-1 tvg-name="GOD TV Asia" tvg-id="GODTV.uk@Asia" tvg-country="GB" group-title="综合",GOD TV Asia
+https://cdn.pishow.tv/ott/live/1391/master.m3u8
+#EXTINF:-1 tvg-name="ITV1" tvg-id="ITV1.uk@London" tvg-country="GB" group-title="综合",ITV1
+http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
+#EXTINF:-1 tvg-name="ITV2" tvg-id="ITV2.uk@SD" tvg-country="GB" group-title="综合",ITV2
+http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
+#EXTINF:-1 tvg-name="ITV3" tvg-id="ITV3.uk@SD" tvg-country="GB" group-title="综合",ITV3
+http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
+#EXTINF:-1 tvg-name="ITV4" tvg-id="ITV4.uk@SD" tvg-country="GB" group-title="综合",ITV4
+http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
+#EXTINF:-1 tvg-name="LuaLua TV" tvg-id="LuaLuaTV.uk@SD" tvg-country="GB" group-title="综合",LuaLua TV
+http://edge02.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8
+#EXTINF:-1 tvg-name="Star Bharat" tvg-id="StarBharat.uk@SD" tvg-country="GB" group-title="综合",Star Bharat
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8
+#EXTINF:-1 tvg-name="Utsav Plus" tvg-id="UtsavPlus.uk@SD" tvg-country="GB" group-title="综合",Utsav Plus
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8
+#EXTINF:-1 tvg-name="AMC Europe Czech Republic" tvg-id="AMCEurope.uk@CzechRepublic" tvg-country="GB" group-title="新闻",AMC Europe Czech Republic
+http://88.212.7.14/live/test_amc_25p/playlist.m3u8
+#EXTINF:-1 tvg-name="BBC News South Asia" tvg-id="BBCNews.uk@SouthAsia" tvg-country="GB" group-title="新闻",BBC News South Asia
+https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
+#EXTINF:-1 tvg-name="Reuters 路透" tvg-country="GB" group-title="新闻",Reuters 路透
+https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8
+#EXTINF:-1 tvg-name="CNBC Europe" tvg-id="CNBCEurope.uk@SD" tvg-country="GB" group-title="财经",CNBC Europe
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnbc_europe/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Viasat Epic Drama Czechia" tvg-id="ViasatEpicDrama.uk@Czechia" tvg-country="GB" group-title="影视剧场",Viasat Epic Drama Czechia
+http://88.212.7.14/live/test_epic_drama_atk_tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Viasat Epic Drama Poland" tvg-id="ViasatEpicDrama.uk@Poland" tvg-country="GB" group-title="影视剧场",Viasat Epic Drama Poland
+http://edge02.cdn.omxx.net/live/pl/pl/unit/epic_drama_hd/index.m3u8
+#EXTINF:-1 tvg-name="英国Comedy Central" tvg-id="ComedyCentral.uk@SD" tvg-country="GB" group-title="综艺娱乐",英国Comedy Central
+http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
+#EXTINF:-1 tvg-name="英国Animal Planet" tvg-id="AnimalPlanet.uk@SD" tvg-country="GB" group-title="纪录",英国Animal Planet
+http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
+#EXTINF:-1 tvg-name="英国Discovery Channel" tvg-id="DiscoveryChannel.uk@UK" tvg-country="GB" group-title="纪录",英国Discovery Channel
+http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
+#EXTINF:-1 tvg-name="Animal Planet Europe" tvg-id="AnimalPlanetEurope.uk@SD" tvg-country="GB" group-title="纪录",Animal Planet Europe
+http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
+#EXTINF:-1 tvg-name="Crime + Investigation CEE" tvg-id="CrimePlusInvestigationCEE.uk@SD" tvg-country="GB" group-title="纪录",Crime + Investigation CEE
+http://88.212.7.14/live/test_cai_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="National Geographic Middle East" tvg-id="NationalGeographicMiddleEast.uk@SD" tvg-country="GB" group-title="纪录",National Geographic Middle East
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
+#EXTINF:-1 tvg-name="National Geographic Wild Middle East" tvg-id="NationalGeographicWildMiddleEast.uk@SD" tvg-country="GB" group-title="纪录",National Geographic Wild Middle East
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
+#EXTINF:-1 tvg-name="英国Boomerang" tvg-id="Boomerang.uk@SD" tvg-country="GB" group-title="少儿",英国Boomerang
+http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
+#EXTINF:-1 tvg-name="英国Cartoon Network" tvg-id="CartoonNetwork.uk@SD" tvg-country="GB" group-title="少儿",英国Cartoon Network
+http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
+#EXTINF:-1 tvg-name="英国Nick Jr." tvg-id="NickJr.uk@SD" tvg-country="GB" group-title="少儿",英国Nick Jr.
+http://edge02.cdn.omxx.net/live/en/uk/unit/nick_jr/index.m3u8
+#EXTINF:-1 tvg-name="英国Nickelodeon" tvg-id="Nickelodeon.uk@SD" tvg-country="GB" group-title="少儿",英国Nickelodeon
+http://edge02.cdn.omxx.net/live/en/uk/unit/nickelodeon/index.m3u8
+#EXTINF:-1 tvg-name="BabyTV Latin America" tvg-id="BabyTV.uk@LatinAmerica" tvg-country="GB" group-title="少儿",BabyTV Latin America
+http://138.121.15.230:9002/BABY-TV/index.m3u8
+#EXTINF:-1 tvg-name="BabyTV MENA" tvg-id="BabyTV.uk@MENA" tvg-country="GB" group-title="少儿",BabyTV MENA
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
+#EXTINF:-1 tvg-name="BabyTV Netherlands" tvg-id="BabyTV.uk@Netherlands" tvg-country="GB" group-title="少儿",BabyTV Netherlands
+http://edge02.cdn.omxx.net/live/nl/nl/unit/baby_tv/index.m3u8
+#EXTINF:-1 tvg-name="BabyTV Spain" tvg-id="BabyTV.uk@Spain" tvg-country="GB" group-title="少儿",BabyTV Spain
+http://edge02.cdn.omxx.net/live/fr/fr/unit/baby_tv/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network CEE" tvg-id="CartoonNetworkCEE.uk@Hungary" tvg-country="GB" group-title="少儿",Cartoon Network CEE
+http://edge02.cdn.omxx.net/live/hu/hu/cartoon_network/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network CEE Bulgary" tvg-id="CartoonNetworkCEE.uk@Bulgary" tvg-country="GB" group-title="少儿",Cartoon Network CEE Bulgary
+http://213.91.179.28:8000/play/a08g
+#EXTINF:-1 tvg-name="Cartoon Network CEE Czech Republic" tvg-id="CartoonNetworkCEE.uk@CzechRepublic" tvg-country="GB" group-title="少儿",Cartoon Network CEE Czech Republic
+http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network CEE France" tvg-id="CartoonNetworkCEE.uk@France" tvg-country="GB" group-title="少儿",Cartoon Network CEE France
+http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network CEE Poland" tvg-id="CartoonNetworkCEE.uk@Poland" tvg-country="GB" group-title="少儿",Cartoon Network CEE Poland
+http://edge02.cdn.omxx.net/live/pl/pl/cartoon_network/cartoon_network_hd/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network CEE Ukraine" tvg-id="CartoonNetworkCEE.uk@Ukraine" tvg-country="GB" group-title="少儿",Cartoon Network CEE Ukraine
+http://45.132.87.69:8080/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network MENA" tvg-id="CartoonNetworkMENA.uk@SD" tvg-country="GB" group-title="少儿",Cartoon Network MENA
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network Western Europe Sweden" tvg-id="CartoonNetworkWesternEurope.uk@Sweden" tvg-country="GB" group-title="少儿",Cartoon Network Western Europe Sweden
+http://edge02.cdn.omxx.net/live/se/se/cartoon_network/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-name="Cartoonito" tvg-id="Cartoonito.uk@SD" tvg-country="GB" group-title="少儿",Cartoonito
+http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8
+#EXTINF:-1 tvg-name="Cartoonito CEE Bulgary" tvg-id="CartoonitoCEE.uk@Bulgary" tvg-country="GB" group-title="少儿",Cartoonito CEE Bulgary
+http://213.91.179.28:8000/play/a0c7
+#EXTINF:-1 tvg-name="Cartoonito CEE Czechia" tvg-id="CartoonitoCEE.uk@Czechia" tvg-country="GB" group-title="少儿",Cartoonito CEE Czechia
+http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="Cartoonito CEE Germany" tvg-id="CartoonitoCEE.uk@Germany" tvg-country="GB" group-title="少儿",Cartoonito CEE Germany
+http://edge02.cdn.omxx.net/live/de/de/unit/cartoonito/index.m3u8
+#EXTINF:-1 tvg-name="Cartoonito MENA" tvg-id="CartoonitoMENA.uk@SD" tvg-country="GB" group-title="少儿",Cartoonito MENA
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
+#EXTINF:-1 tvg-name="Cartoonito Western Europe Norway" tvg-id="CartoonitoWesternEurope.uk@Norway" tvg-country="GB" group-title="少儿",Cartoonito Western Europe Norway
+http://edge02.cdn.omxx.net/live/no/no/unit/cartoonito_hd/index.m3u8
+#EXTINF:-1 tvg-name="Disney Channel EMEA" tvg-id="DisneyChannelEMEA.uk@SD" tvg-country="GB" group-title="少儿",Disney Channel EMEA
+http://5.57.74.130/Disney/index.m3u8
+#EXTINF:-1 tvg-name="Disney Channel Scandinavia" tvg-id="DisneyChannelScandinavia.uk@SD" tvg-country="GB" group-title="少儿",Disney Channel Scandinavia
+http://edge02.cdn.omxx.net/live/se/se/disney/disney_channel/index.m3u8
+#EXTINF:-1 tvg-name="Moonbug Kids" tvg-id="MoonbugKids.uk@SD" tvg-country="GB" group-title="少儿",Moonbug Kids
+http://edge02.cdn.omxx.net/live/ar/ae/osn/moonbug_kids/index.m3u8
+#EXTINF:-1 tvg-name="Sky Kids" tvg-id="SkyKids.uk@SD" tvg-country="GB" group-title="少儿",Sky Kids
+http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
+#EXTINF:-1 tvg-name="英国MTV" tvg-id="MTV.uk@SD" tvg-country="GB" group-title="音乐",英国MTV
+http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
+#EXTINF:-1 tvg-name="Travel Channel EMEA" tvg-id="TravelChannelEMEA.uk@SD" tvg-country="GB" group-title="生活",Travel Channel EMEA
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8

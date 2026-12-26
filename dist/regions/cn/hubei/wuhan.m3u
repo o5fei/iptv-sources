@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="湖北江夏新闻综合" tvg-country="CN" group-title="综合",湖北江夏新闻综合
+http://59.175.226.142:280/gb28181/xwzh.m3u8
+#EXTINF:-1 tvg-name="江夏" tvg-country="CN" group-title="综合",江夏
+http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubdhttp://hbqjdb.chinashadt.com:2035/live/3.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="江夏新闻综合" tvg-id="江夏新闻综合" tvg-logo="https://tb.zbds.top/logo/江夏新闻综合.png" tvg-country="CN" group-title="综合",江夏新闻综合
+http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd

@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="夹江新闻综合" tvg-country="CN" group-title="综合",夹江新闻综合
+http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8
+#EXTINF:-1 tvg-name="井研综合" tvg-country="CN" group-title="综合",井研综合
+https://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
+#EXTINF:-1 tvg-name="沐川综合" tvg-country="CN" group-title="综合",沐川综合
+http://tvfile.mcrm.org.cn/nmip-media/channellive/channel103064/playlist.m3u8

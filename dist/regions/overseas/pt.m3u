@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Kuriakos Music" tvg-id="KuriakosMusic.pt@SD" tvg-country="PT" group-title="音乐",Kuriakos Music
+http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8

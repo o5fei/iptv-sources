@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="海南卫视" tvg-id="海南卫视" tvg-logo="https://live.404003.xyz/LOGO/海南卫视.png" tvg-country="CN" group-title="综合",海南卫视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232687/376173485.smil/index.m3u8?fmt=ts2hls

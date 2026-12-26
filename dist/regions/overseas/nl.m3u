@@ -1,0 +1,33 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="BVN" tvg-id="BVN.nl@SD" tvg-country="NL" group-title="综合",BVN
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bvn/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="OmroepTilburg" tvg-country="NL" group-title="综合",OmroepTilburg
+https://ms2.mx-cd.net/tv/184-782326/Omroep_Tilburg_TV.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="OpenRotterdam" tvg-country="NL" group-title="综合",OpenRotterdam
+http://ms2.mx-cd.net/tv/141-573555/OPEN_Rotterdam.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="RTVNOF" tvg-country="NL" group-title="综合",RTVNOF
+http://593aed234297b.streamlock.net:1935/rtvnof2/live/playlist.m3u8
+#EXTINF:-1 tvg-name="RTVNOFTV" tvg-country="NL" group-title="综合",RTVNOFTV
+http://593aed234297b.streamlock.net:1935/rtvnof/rtvnof/playlist.m3u8
+#EXTINF:-1 tvg-name="RTVNoordoostFriesland" tvg-country="NL" group-title="综合",RTVNoordoostFriesland
+https://593aed234297b.streamlock.net/rtvnof/rtvnof/playlist.m3u8
+#EXTINF:-1 tvg-name="WOSTV" tvg-country="NL" group-title="综合",WOSTV
+https://ms7.mx-cd.net/dtv-11/99-660295/WOS.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="FightBox Rossiya" tvg-id="FightBox.nl@Rossiya" tvg-country="NL" group-title="体育",FightBox Rossiya
+http://194.213.121.1:4321/udp/228.0.0.229:1234
+#EXTINF:-1 tvg-name="Ziggo Sport" tvg-id="ZiggoSport.nl@SD" tvg-country="NL" group-title="体育",Ziggo Sport
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8
+#EXTINF:-1 tvg-name="Ziggo Sport 2" tvg-id="ZiggoSport2.nl@HD" tvg-country="NL" group-title="体育",Ziggo Sport 2
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8
+#EXTINF:-1 tvg-name="Ziggo Sport 3" tvg-id="ZiggoSport3.nl@HD" tvg-country="NL" group-title="体育",Ziggo Sport 3
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8
+#EXTINF:-1 tvg-name="Ziggo Sport 4" tvg-id="ZiggoSport4.nl@HD" tvg-country="NL" group-title="体育",Ziggo Sport 4
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_4/index.m3u8
+#EXTINF:-1 tvg-name="Ziggo Sport 5" tvg-id="ZiggoSport5.nl@HD" tvg-country="NL" group-title="体育",Ziggo Sport 5
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_5/index.m3u8
+#EXTINF:-1 tvg-name="Ziggo Sport 6" tvg-id="ZiggoSport6.nl@HD" tvg-country="NL" group-title="体育",Ziggo Sport 6
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_6/index.m3u8
+#EXTINF:-1 tvg-name="DocuBox Russia" tvg-id="DocuBox.nl@Russia" tvg-country="NL" group-title="纪录",DocuBox Russia
+http://194.213.121.1:4321/udp/228.0.0.226:1234
+#EXTINF:-1 tvg-name="荷兰Nickelodeon" tvg-id="Nickelodeon.nl@HD" tvg-country="NL" group-title="少儿",荷兰Nickelodeon
+http://edge02.cdn.omxx.net/live/hu/hu/nickelodeon/nickelodeon/index.m3u8

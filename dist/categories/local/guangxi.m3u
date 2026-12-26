@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="广西国际" tvg-id="广西国际" tvg-logo="https://livecdn.zbds.org/logo/广西国际.png" tvg-country="CN" group-title="地方台·广西",广西国际
+https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
+#EXTINF:-1 tvg-name="黄飞鸿之壮志凌云" tvg-logo="https://epg.112114.xyz/logo/黄飞鸿之壮志凌云.png" tvg-country="CN" group-title="地方台·广西",黄飞鸿之壮志凌云
+http://jsmov2.a.yximgs.com/bs3/video-hls/5189554175568165120_hlsb.m3u8
+#EXTINF:-1 tvg-name="来宾综合" tvg-id="来宾综合" tvg-logo="https://livecdn.zbds.org/logo/来宾综合.png" tvg-country="CN" group-title="地方台·广西",来宾综合
+http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="南宁都市生活" tvg-country="CN" group-title="地方台·广西",南宁都市生活
+http://hls.nntv.cn/nnlive/WLSH_24.m3u8

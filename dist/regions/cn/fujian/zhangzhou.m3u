@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="福建云霄综合" tvg-country="CN" group-title="综合",福建云霄综合
+http://live.zzyxxw.com:85/live/xwzh.m3u8
+#EXTINF:-1 tvg-name="云霄综合" tvg-country="CN" group-title="综合",云霄综合
+http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian

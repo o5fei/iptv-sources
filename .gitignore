@@ -1,6 +1,8 @@
 raw/
+items.json
 items-*.json
 check*.json
 verify2*.json
+verify-overseas*.json
 check.log
 node_modules/

@@ -1,0 +1,135 @@
+#EXTM3U
+#EXTINF:-1 tvg-name=".red" tvg-id="red.ru@HD" tvg-country="RU" group-title="综合",.red
+http://178.134.1.158:8081/red/index.m3u8
+#EXTINF:-1 tvg-name="2x2" tvg-id="2x2.ru@SD" tvg-country="RU" group-title="综合",2x2
+http://185.23.80.23:8080/2x2/index.m3u8
+#EXTINF:-1 tvg-name="6 TV Gorlovka" tvg-id="6TVGorlovka.ru@SD" tvg-country="RU" group-title="综合",6 TV Gorlovka
+http://91.214.48.158:4022/udp/224.2.2.4:10000
+#EXTINF:-1 tvg-name="俄罗斯-UniverTV" tvg-country="RU" group-title="综合",俄罗斯-UniverTV
+http://cdn.universmotri.ru/live/hq.sdp/chunklist_w1792531.m3u8
+#EXTINF:-1 tvg-name="俄罗斯联邦 НТС" tvg-country="RU" group-title="综合",俄罗斯联邦 НТС
+https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
+#EXTINF:-1 tvg-name="俄罗斯联邦 С1 [" tvg-country="RU" group-title="综合",俄罗斯联邦 С1 [
+https://sitv.ru/hls/stv.m3u8
+#EXTINF:-1 tvg-name="俄罗斯联邦 Телплюс ТВ" tvg-country="RU" group-title="综合",俄罗斯联邦 Телплюс ТВ
+http://streaming.astrakhan.ru/telplushd/playlist.m3u8
+#EXTINF:-1 tvg-name="俄罗斯Astrakhan 24" tvg-country="RU" group-title="综合",俄罗斯Astrakhan 24
+http://streaming.astrakhan.ru/astrakhan24/index.m3u8
+#EXTINF:-1 tvg-name="俄罗斯Mir 24" tvg-country="RU" group-title="综合",俄罗斯Mir 24
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:-1 tvg-name="俄罗斯RBC" tvg-country="RU" group-title="综合",俄罗斯RBC
+http://online.video.rbc.ru/online/rbctv_576p/index.m3u8
+#EXTINF:-1 tvg-name="A1" tvg-id="A1.ru@SD" tvg-country="RU" group-title="综合",A1
+http://58.147.140.106:8000/play/a0ji/index.m3u8
+#EXTINF:-1 tvg-name="A2" tvg-id="A2.ru@SD" tvg-country="RU" group-title="综合",A2
+http://58.147.140.106:8000/play/a0jj/index.m3u8
+#EXTINF:-1 tvg-name="AIST TV" tvg-id="AISTTV.ru@SD" tvg-country="RU" group-title="综合",AIST TV
+http://194.143.148.28:8080/Aist/index.m3u8
+#EXTINF:-1 tvg-name="ART" tvg-id="ART.ru@SD" tvg-country="RU" group-title="综合",ART
+http://89.104.114.24:8080/art/index.m3u8
+#EXTINF:-1 tvg-name="Avto24" tvg-id="Avto24.ru@SD" tvg-country="RU" group-title="综合",Avto24
+http://185.121.1.163:8083/Avto24/index.m3u8
+#EXTINF:-1 tvg-name="Bollywood" tvg-id="Bollywood.ru@HD" tvg-country="RU" group-title="综合",Bollywood
+http://185.121.1.163:8083/Bollywood/index.m3u8
+#EXTINF:-1 tvg-name="BRIDGE" tvg-id="BRIDGE.ru@SD" tvg-country="RU" group-title="综合",BRIDGE
+http://58.147.140.106:8000/play/a0hw/index.m3u8
+#EXTINF:-1 tvg-name="BRIDGE Rock" tvg-id="BRIDGERock.ru@SD" tvg-country="RU" group-title="综合",BRIDGE Rock
+http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
+#EXTINF:-1 tvg-name="Carousel" tvg-id="Carousel.ru@Plus4" tvg-country="RU" group-title="综合",Carousel
+http://185.37.150.46/Karusel/index.m3u8
+#EXTINF:-1 tvg-name="Channel One" tvg-id="ChannelOne.ru@SD" tvg-country="RU" group-title="综合",Channel One
+http://178.217.49.7/1/index.m3u8
+#EXTINF:-1 tvg-name="Doctor" tvg-id="Doctor.ru@SD" tvg-country="RU" group-title="综合",Doctor
+http://178.134.1.158:8081/doktor/index.m3u8
+#EXTINF:-1 tvg-name="Kineko" tvg-id="Kineko.ru@SD" tvg-country="RU" group-title="综合",Kineko
+http://185.121.1.163:8083/Kineko/index.m3u8
+#EXTINF:-1 tvg-name="Match! Premier" tvg-id="MatchPremier.ru@SD" tvg-country="RU" group-title="综合",Match! Premier
+http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
+#EXTINF:-1 tvg-name="Match! Ultra" tvg-id="MatchUltra.ru@4K" tvg-country="RU" group-title="综合",Match! Ultra
+http://45.132.87.69:8080/match/index.m3u8
+#EXTINF:-1 tvg-name="Mir" tvg-id="Mir.ru@SD" tvg-country="RU" group-title="综合",Mir
+http://45.153.24.78/MIR/index.m3u8
+#EXTINF:-1 tvg-name="Muz-TV" tvg-id="MuzTV.ru@SD" tvg-country="RU" group-title="综合",Muz-TV
+http://185.121.1.163:8083/MUZTV/index.m3u8
+#EXTINF:-1 tvg-name="Novorossiya TV" tvg-id="NovorossiyaTV.ru@SD" tvg-country="RU" group-title="综合",Novorossiya TV
+http://31.131.139.253:9002/novoros/index.m3u8
+#EXTINF:-1 tvg-name="NTV-Hit" tvg-id="NTVHit.ru@SD" tvg-country="RU" group-title="综合",NTV-Hit
+http://178.134.1.158:8081/ntvhit/index.m3u8
+#EXTINF:-1 tvg-name="Okhota i rybalka" tvg-id="Okhotairybalka.ru@SD" tvg-country="RU" group-title="综合",Okhota i rybalka
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
+#EXTINF:-1 tvg-name="Oplot 2" tvg-id="Oplot2.ru@SD" tvg-country="RU" group-title="综合",Oplot 2
+http://91.224.16.9:7779/Oplot_2/index.m3u8
+#EXTINF:-1 tvg-name="Oplot TV" tvg-id="OplotTV.ru@SD" tvg-country="RU" group-title="综合",Oplot TV
+http://31.131.141.195:8000/play/a006/index.m3u8
+#EXTINF:-1 tvg-name="REN TV" tvg-id="RENTV.ru@SD" tvg-country="RU" group-title="综合",REN TV
+http://185.23.80.23:8080/REN/index.m3u8
+#EXTINF:-1 tvg-name="RT" tvg-id="RT.ru@HD" tvg-country="RU" group-title="综合",RT
+http://186.33.57.100:8000/play/a2sl/index.m3u8
+#EXTINF:-1 tvg-name="RTG int." tvg-id="RTGint.ru@SD" tvg-country="RU" group-title="综合",RTG int.
+http://213.91.179.28:8000/play/a0bw
+#EXTINF:-1 tvg-name="RU.TV" tvg-id="RUTV.ru@SD" tvg-country="RU" group-title="综合",RU.TV
+http://185.121.1.163:8083/RuTV/index.m3u8
+#EXTINF:-1 tvg-name="Russia-1" tvg-id="Russia1.ru@SD" tvg-country="RU" group-title="综合",Russia-1
+http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8
+#EXTINF:-1 tvg-name="Solnce" tvg-id="Solnce.ru@SD" tvg-country="RU" group-title="综合",Solnce
+http://217.114.191.150/Solnce/index.m3u8
+#EXTINF:-1 tvg-name="Subbota!" tvg-id="Subbota.ru@SD" tvg-country="RU" group-title="综合",Subbota!
+http://217.114.191.150/Subbota/index.m3u8
+#EXTINF:-1 tvg-name="SuperGeroi" tvg-id="SuperGeroi.ru@SD" tvg-country="RU" group-title="综合",SuperGeroi
+http://109.94.1.3:8080/132/index.m3u8
+#EXTINF:-1 tvg-name="T24" tvg-id="T24.ru@SD" tvg-country="RU" group-title="综合",T24
+http://178.134.1.158:8081/t24/index.m3u8
+#EXTINF:-1 tvg-name="Tonus" tvg-id="Tonus.ru@SD" tvg-country="RU" group-title="综合",Tonus
+http://194.143.148.28:8080/Mir24/index.m3u8
+#EXTINF:-1 tvg-name="TV BRICS Russian" tvg-id="TVBRICSRussian.ru@SD" tvg-country="RU" group-title="综合",TV BRICS Russian
+http://185.23.80.23:8080/TVBRICS/index.m3u8
+#EXTINF:-1 tvg-name="Unknown Russia" tvg-id="UnknownRussia.ru@HD" tvg-country="RU" group-title="综合",Unknown Russia
+http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
+#EXTINF:-1 tvg-name="viju TV1000" tvg-id="vijuTV1000.ru@SD" tvg-country="RU" group-title="综合",viju TV1000
+http://185.121.1.163:8083/TV1000/index.m3u8
+#EXTINF:-1 tvg-name="viju TV1000 action" tvg-id="vijuTV1000action.ru@HD" tvg-country="RU" group-title="综合",viju TV1000 action
+http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
+#EXTINF:-1 tvg-name="viju TV1000 russkoe" tvg-id="vijuTV1000russkoe.ru@SD" tvg-country="RU" group-title="综合",viju TV1000 russkoe
+http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
+#EXTINF:-1 tvg-name="Vkus" tvg-id="Vkus.ru@SD" tvg-country="RU" group-title="综合",Vkus
+http://178.134.1.158:8081/vkus/index.m3u8
+#EXTINF:-1 tvg-name="Zagorodnaya Zhizn" tvg-id="ZagorodnayaZhizn.ru@SD" tvg-country="RU" group-title="综合",Zagorodnaya Zhizn
+http://185.57.68.33/40/index.m3u8
+#EXTINF:-1 tvg-name="RT news" tvg-country="RU" group-title="新闻",RT news
+https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
+#EXTINF:-1 tvg-name="Dom kino" tvg-id="Domkino.ru@SD" tvg-country="RU" group-title="影视剧场",Dom kino
+http://185.121.1.163:8083/DomKino/index.m3u8
+#EXTINF:-1 tvg-name="Indiyskoye Kino" tvg-id="IndiyskoyeKino.ru@SD" tvg-country="RU" group-title="影视剧场",Indiyskoye Kino
+http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
+#EXTINF:-1 tvg-name="Kino TV" tvg-id="KinoTV.ru@SD" tvg-country="RU" group-title="影视剧场",Kino TV
+http://185.121.1.163:8083/KinoTV/index.m3u8
+#EXTINF:-1 tvg-name="Kinoman" tvg-id="Kinoman.ru@SD" tvg-country="RU" group-title="影视剧场",Kinoman
+http://185.121.1.163:8083/Kinoman/index.m3u8
+#EXTINF:-1 tvg-name="Kinomix" tvg-id="Kinomix.ru@SD" tvg-country="RU" group-title="影视剧场",Kinomix
+http://185.121.1.163:8083/Kinomiks/index.m3u8
+#EXTINF:-1 tvg-name="Kinopremyera" tvg-id="Kinopremyera.ru@HD" tvg-country="RU" group-title="影视剧场",Kinopremyera
+http://185.121.1.163:8083/Kinopremyera/index.m3u8
+#EXTINF:-1 tvg-name="Kinosemja" tvg-id="Kinosemja.ru@SD" tvg-country="RU" group-title="影视剧场",Kinosemja
+http://185.121.1.163:8083/Kinosemya/index.m3u8
+#EXTINF:-1 tvg-name="Kinouzhas" tvg-id="Kinouzhas.ru@SD" tvg-country="RU" group-title="影视剧场",Kinouzhas
+http://185.121.1.163:8083/Kinouzhas/index.m3u8
+#EXTINF:-1 tvg-name="Mosfilm Gold Collection" tvg-id="MosfilmGoldCollection.ru@SD" tvg-country="RU" group-title="影视剧场",Mosfilm Gold Collection
+http://185.121.1.163:8083/Mosfilm/index.m3u8
+#EXTINF:-1 tvg-name="Muzhskoe kino" tvg-id="Muzhskoekino.ru@SD" tvg-country="RU" group-title="影视剧场",Muzhskoe kino
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
+#EXTINF:-1 tvg-name="Nashe Novoe Kino" tvg-id="NasheNovoeKino.ru@SD" tvg-country="RU" group-title="影视剧场",Nashe Novoe Kino
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+#EXTINF:-1 tvg-name="TV1000 Russian Kino Global" tvg-id="TV1000RussianKinoGlobal.ru@SD" tvg-country="RU" group-title="影视剧场",TV1000 Russian Kino Global
+http://213.91.179.28:8000/play/a0bx
+#EXTINF:-1 tvg-name="RT Documentary" tvg-id="RT06" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/RTDoc.png" tvg-country="RU" group-title="纪录",RT Documentary
+https://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m3u8
+#EXTINF:-1 tvg-name="Baby Time" tvg-id="BabyTime.ru@SD" tvg-country="RU" group-title="少儿",Baby Time
+http://178.134.1.158:8081/babytime/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Classics" tvg-id="CartoonClassics.ru@SD" tvg-country="RU" group-title="少儿",Cartoon Classics
+http://88.218.242.237:8001/Cartoon_Classics
+#EXTINF:-1 tvg-name="俄罗斯First Music" tvg-country="RU" group-title="音乐",俄罗斯First Music
+http://rtmp.one.by:1200
+#EXTINF:-1 tvg-name="FON Music" tvg-id="FONMusic.ru@SD" tvg-country="RU" group-title="音乐",FON Music
+http://185.121.1.163:8083/THTMusic/index.m3u8
+#EXTINF:-1 tvg-name="Home" tvg-id="Home4K.ru@SD" tvg-country="RU" group-title="生活",Home
+http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8

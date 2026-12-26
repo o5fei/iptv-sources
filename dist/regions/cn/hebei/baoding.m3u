@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="农安新闻综合" tvg-country="CN" group-title="综合",农安新闻综合
+https://stream2.jlntv.cn/naxw/sd/live.m3u8
+#EXTINF:-1 tvg-name="徐水综合" tvg-country="CN" group-title="综合",徐水综合
+https://jwcdnqx.hebyun.com.cn/live/jiyunxushui123/1500k/tzwj_video.m3u8

@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="德惠综合" tvg-country="CN" group-title="综合",德惠综合
+http://stream11.jlntv.cn/dehuitv/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-name="九台综合" tvg-id="九台综合" tvg-logo="https://livecdn.zbds.org/logo/九台综合.png" tvg-country="CN" group-title="综合",九台综合
+http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8
+#EXTINF:-1 tvg-name="双阳综合" tvg-country="CN" group-title="综合",双阳综合
+http://stream11.jlntv.cn/shuangyang/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-name="长春综合" tvg-country="CN" group-title="综合",长春综合
+https://stream2.jlntv.cn/jlcc/sd/live.m3u8

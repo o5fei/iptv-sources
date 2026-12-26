@@ -1,0 +1,33 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="乌克兰 ТВА Чернівці" tvg-country="UA" group-title="海外·乌克兰",乌克兰 ТВА Чернівці
+http://hls.cdn.ua/tva.ua_live/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="Army TV" tvg-id="ArmyTV.ua@SD" tvg-country="UA" group-title="海外·乌克兰",Army TV
+http://195.54.52.40/test/index.m3u8
+#EXTINF:-1 tvg-name="PLUSPLUS" tvg-id="PLUSPLUS.ua@SD" tvg-country="UA" group-title="海外·乌克兰",PLUSPLUS
+http://194.213.121.1:4321/udp/228.0.3.61:1234
+#EXTINF:-1 tvg-name="Renome" tvg-id="RenomeTV.ua@SD" tvg-country="UA" group-title="海外·乌克兰",Renome
+http://85.238.112.40:8810/hls_sec/online/list-renome.m3u8
+#EXTINF:-1 tvg-name="Telekanal RAI" tvg-id="TelekanalRAI.ua@SD" tvg-country="UA" group-title="海外·乌克兰",Telekanal RAI
+http://92.253.233.136/uploads/playlist.m3u8
+#EXTINF:-1 tvg-name="TET" tvg-id="TET.ua@SD" tvg-country="UA" group-title="海外·乌克兰",TET
+http://edge02.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8
+#EXTINF:-1 tvg-name="Глас" tvg-id="Glas.ua@SD" tvg-country="UA" group-title="海外·乌克兰",Глас
+http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
+#EXTINF:-1 tvg-name="Общественное Независимое Телевидение" tvg-id="ObshchestvennoeNezavisimoeTelevidenie.ua@SD" tvg-country="UA" group-title="海外·乌克兰",Общественное Независимое Телевидение
+http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
+#EXTINF:-1 tvg-name="Первый городской" tvg-id="PervyygorodskoyOdessa.ua@SD" tvg-country="UA" group-title="海外·乌克兰",Первый городской
+http://91.194.79.46:8081/stream1/channel1/playlist.m3u8
+#EXTINF:-1 tvg-name="Первый Городской" tvg-id="PervyygorodskoyOdessa.ua@SD" tvg-country="UA" group-title="海外·乌克兰",Первый Городской
+http://91.194.79.46:8081/stream2/channel2/playlist.m3u8
+#EXTINF:-1 tvg-name="乌克兰100% News" tvg-country="UA" group-title="海外·乌克兰",乌克兰100% News
+http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
+#EXTINF:-1 tvg-name="MEGOGO Sport" tvg-id="MEGOGOSport.ua@SD" tvg-country="UA" group-title="海外·乌克兰",MEGOGO Sport
+http://194.213.121.1:4321/udp/228.0.0.19:1234
+#EXTINF:-1 tvg-name="Tvoye Kino Action" tvg-id="TvoyeKinoAction.ua@SD" tvg-country="UA" group-title="海外·乌克兰",Tvoye Kino Action
+http://194.213.121.1:4321/udp/228.0.3.174:1234
+#EXTINF:-1 tvg-name="Tvoye Kino Hit" tvg-id="TvoyeKinoHit.ua@SD" tvg-country="UA" group-title="海外·乌克兰",Tvoye Kino Hit
+http://194.213.121.1:4321/udp/228.0.3.173:1234
+#EXTINF:-1 tvg-name="Tvoye Kino Relax" tvg-id="TvoyeKinoRelax.ua@SD" tvg-country="UA" group-title="海外·乌克兰",Tvoye Kino Relax
+http://194.213.121.1:4321/udp/228.0.3.175:1234
+#EXTINF:-1 tvg-name="U Travel" tvg-id="UTravel.ua@SD" tvg-country="UA" group-title="海外·乌克兰",U Travel
+http://194.213.121.1:4321/udp/228.0.0.42:1234

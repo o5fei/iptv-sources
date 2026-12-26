@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="KTK" tvg-id="KTK.kz@HD" tvg-country="KZ" group-title="综合",KTK
+http://89.218.30.37/ktklive/live.hq/playlist.m3u8
+#EXTINF:-1 tvg-name="Novoe televidenie" tvg-id="Novoetelevidenie.kz@SD" tvg-country="KZ" group-title="综合",Novoe televidenie
+http://120.70.60.179:9901/tsfile/live/1010_1.m3u8?authid=0&key=txiptv&playlive=0
+#EXTINF:-1 tvg-name="Qazaqstan" tvg-id="Qazaqstan.kz@SD" tvg-country="KZ" group-title="综合",Qazaqstan
+http://120.70.60.179:9901/tsfile/live/1011_1.m3u8?authid=0&key=txiptv&playlive=0

@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="EkuseyTV" tvg-country="BD" group-title="海外·孟加拉国",EkuseyTV
+http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
+#EXTINF:-1 tvg-name="News 21 Bangla TV" tvg-id="News21BanglaTV.bd@SD" tvg-country="BD" group-title="海外·孟加拉国",News 21 Bangla TV
+http://103.190.133.68:1935/news21live/live/playlist.m3u8

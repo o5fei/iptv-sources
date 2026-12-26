@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Sor TV" tvg-id="SorTV.md" tvg-logo="https://i.imgur.com/BcfZgD8.png" tvg-country="MD" group-title="海外·摩尔多瓦",Sor TV
+http://188.237.212.16:8888/live/cameraFeed.m3u8
+#EXTINF:-1 tvg-name="TNT_EXCLUSIV" tvg-country="MD" group-title="海外·摩尔多瓦",TNT_EXCLUSIV
+http://89.28.25.122/hls/tnt_md.m3u8

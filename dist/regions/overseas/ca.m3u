@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="5AAB TV" tvg-id="5AABTV.ca@SD" tvg-country="CA" group-title="综合",5AAB TV
+http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8
+#EXTINF:-1 tvg-name="加拿大 Pardesi TV" tvg-country="CA" group-title="综合",加拿大 Pardesi TV
+http://stream.pardesitv.online/pardesi/index.m3u8
+#EXTINF:-1 tvg-name="加拿大Bravo" tvg-id="Bravo.ca@SD" tvg-country="CA" group-title="综合",加拿大Bravo
+http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8
+#EXTINF:-1 tvg-name="加拿大FX" tvg-id="FX.ca@SD" tvg-country="CA" group-title="综合",加拿大FX
+http://edge02.cdn.omxx.net/live/en/us/unit/fxx_hd/index.m3u8
+#EXTINF:-1 tvg-name="Love Nature Czechia" tvg-id="LoveNature.ca@4KCzechia" tvg-country="CA" group-title="综合",Love Nature Czechia
+http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8
+#EXTINF:-1 tvg-name="Sardari TV" tvg-id="SardariTV.ca@SD" tvg-country="CA" group-title="综合",Sardari TV
+http://158.69.124.9:1935/sardaritv/sardaritv/playlist.m3u8
+#EXTINF:-1 tvg-name="TV5 Quebec Canada" tvg-id="TV5QuebecCanada.ca@SD" tvg-country="CA" group-title="综合",TV5 Quebec Canada
+http://192.99.186.30/stream/192/index.m3u8
+#EXTINF:-1 tvg-name="Probashi TV News" tvg-id="ProbashiTVNews.ca@SD" tvg-country="CA" group-title="新闻",Probashi TV News
+http://158.69.24.53:8080/probashi_tv/index.m3u8

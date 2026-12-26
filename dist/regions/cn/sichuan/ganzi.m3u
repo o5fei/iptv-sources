@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="德格综合" tvg-country="CN" group-title="综合",德格综合
+http://tv.drs.ganzitv.com:8100/channellive/dege.flv
+#EXTINF:-1 tvg-name="甘孜综合" tvg-id="甘孜综合" tvg-logo="https://tb.zbds.top/logo/甘孜综合.png" tvg-country="CN" group-title="综合",甘孜综合
+http://tv.drs.ganzitv.com:8100/channellive/gztv.flv?zsicd

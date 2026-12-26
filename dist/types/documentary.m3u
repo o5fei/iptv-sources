@@ -1,0 +1,163 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="CCTV9" tvg-country="CN" group-title="中国·央视",CCTV9
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228342/42329996.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CGTN纪录" tvg-id="CGTN纪录" tvg-logo="https://live.fanmingming.cn/tv/CGTN记录.png" tvg-country="CN" group-title="中国·央视",CGTN纪录
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236205/index.m3u8
+#EXTINF:-1 tvg-name="白山公共" tvg-id="白山公共" tvg-logo="https://tb.zbds.top/logo/白山公共.png" tvg-country="CN" group-title="中国·吉林·白山",白山公共
+http://stream8.jlntv.cn/baishan2/playlist.m3u8?zjild
+#EXTINF:-1 tvg-name="靖宇" tvg-id="靖宇" tvg-logo="https://tb.zbds.top/logo/靖宇.png" tvg-country="CN" group-title="中国·吉林·白山",靖宇
+http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-name="东丰" tvg-id="东丰" tvg-logo="https://tb.zbds.top/logo/东丰.png" tvg-country="CN" group-title="中国·吉林·辽源",东丰
+http://stream5.jlntv.cn/df/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-name="双辽" tvg-id="双辽" tvg-logo="https://tb.zbds.top/logo/双辽.png" tvg-country="CN" group-title="中国·吉林·四平",双辽
+http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-name="汪清" tvg-id="汪清" tvg-logo="https://tb.zbds.top/logo/汪清.png" tvg-country="CN" group-title="中国·吉林·延边",汪清
+http://stream5.jlntv.cn/wq/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-name="之江纪录" tvg-id="之江纪录" tvg-logo="https://live.fanmingming.cn/tv/之江纪录.png" tvg-country="CN" group-title="中国·浙江",之江纪录
+https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+#EXTINF:-1 tvg-name="巴西History" tvg-id="History.br@SD" tvg-country="BR" group-title="海外·巴西",巴西History
+http://170.83.16.50/HISTORY/index.m3u8
+#EXTINF:-1 tvg-name="Crime + Investigation Polsat" tvg-id="CrimePlusInvestigationPolsat.pl@SD" tvg-country="PL" group-title="海外·波兰",Crime + Investigation Polsat
+http://185.227.34.179:8080/ci_polsat_hd/index.m3u8
+#EXTINF:-1 tvg-name="Polsat Viasat History" tvg-id="PolsatViasatHistory.pl" tvg-logo="https://i.imgur.com/X16UGUf.png" tvg-country="PL" group-title="海外·波兰",Polsat Viasat History
+http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8
+#EXTINF:-1 tvg-name="RT Documentary" tvg-id="RT06" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/RTDoc.png" tvg-country="RU" group-title="海外·俄罗斯",RT Documentary
+https://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m3u8
+#EXTINF:-1 tvg-name="法国Discovery Channel" tvg-id="DiscoveryChannel.fr@SD" tvg-country="FR" group-title="海外·法国",法国Discovery Channel
+http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
+#EXTINF:-1 tvg-name="Planete+ Crime" tvg-id="PlanetePlusCrime.fr@SD" tvg-country="FR" group-title="海外·法国",Planete+ Crime
+http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
+#EXTINF:-1 tvg-name="DocuBox Russia" tvg-id="DocuBox.nl@Russia" tvg-country="NL" group-title="海外·荷兰",DocuBox Russia
+http://194.213.121.1:4321/udp/228.0.0.226:1234
+#EXTINF:-1 tvg-name="捷克Animal Planet" tvg-id="AnimalPlanet.cz@SD" tvg-country="CZ" group-title="海外·捷克",捷克Animal Planet
+http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="捷克Discovery Channel" tvg-id="DiscoveryChannel.cz@SD" tvg-country="CZ" group-title="海外·捷克",捷克Discovery Channel
+http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="捷克History" tvg-id="History.cz@SD" tvg-country="CZ" group-title="海外·捷克",捷克History
+http://88.212.15.50/live/test_history/playlist.m3u8
+#EXTINF:-1 tvg-name="捷克Investigation Discovery" tvg-id="InvestigationDiscovery.cz@SD" tvg-country="CZ" group-title="海外·捷克",捷克Investigation Discovery
+http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8
+#EXTINF:-1 tvg-name="捷克National Geographic" tvg-id="NationalGeographic.cz@SD" tvg-country="CZ" group-title="海外·捷克",捷克National Geographic
+http://88.212.15.50/live/test_ngc/playlist.m3u8
+#EXTINF:-1 tvg-name="捷克National Geographic Wild" tvg-id="NationalGeographicWild.cz@SD" tvg-country="CZ" group-title="海外·捷克",捷克National Geographic Wild
+http://88.212.15.50/live/test_ngw/playlist.m3u8
+#EXTINF:-1 tvg-name="History2" tvg-id="History2.cz@SD" tvg-country="CZ" group-title="海外·捷克",History2
+http://88.212.15.50/live/test_h2/playlist.m3u8
+#EXTINF:-1 tvg-name="Viasat History" tvg-id="ViasatHistory.cz@SD" tvg-country="CZ" group-title="海外·捷克",Viasat History
+http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8
+#EXTINF:-1 tvg-name="罗马尼亚History" tvg-id="History.ro@SD" tvg-country="RO" group-title="海外·罗马尼亚",罗马尼亚History
+http://91.235.165.117:8001/play/a08t/index.m3u8
+#EXTINF:-1 tvg-name="美国Animal Planet" tvg-id="AnimalPlanet.us@East" tvg-country="US" group-title="海外·美国",美国Animal Planet
+http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
+#EXTINF:-1 tvg-name="美国Discovery Channel" tvg-id="DiscoveryChannel.us@East" tvg-country="US" group-title="海外·美国",美国Discovery Channel
+http://edge02.cdn.omxx.net/live/en/us/unit/discovery_channel/index.m3u8
+#EXTINF:-1 tvg-name="美国Discovery Science" tvg-id="DiscoveryScience.us@SD" tvg-country="US" group-title="海外·美国",美国Discovery Science
+http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
+#EXTINF:-1 tvg-name="美国History" tvg-id="History.us@East" tvg-country="US" group-title="海外·美国",美国History
+http://edge02.cdn.omxx.net/live/en/us/unit/history/index.m3u8
+#EXTINF:-1 tvg-name="美国National Geographic Wild" tvg-id="NationalGeographicWild.us@East" tvg-country="US" group-title="海外·美国",美国National Geographic Wild
+http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
+#EXTINF:-1 tvg-name="AXN Crime" tvg-id="AXNCrime.us@SD" tvg-country="US" group-title="海外·美国",AXN Crime
+http://88.212.7.14/live/viasat_film/index.m3u8
+#EXTINF:-1 tvg-name="Crime + Investigation" tvg-id="CrimePlusInvestigation.us@SD" tvg-country="US" group-title="海外·美国",Crime + Investigation
+http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Channel Latin America" tvg-id="DiscoveryChannelLatinAmerica.us@Panregional" tvg-country="US" group-title="海外·美国",Discovery Channel Latin America
+http://45.171.64.30:6060/play/a032/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Channel Latin America South" tvg-id="DiscoveryChannelLatinAmerica.us@South" tvg-country="US" group-title="海外·美国",Discovery Channel Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
+#EXTINF:-1 tvg-name="Discovery Channel Middle East &amp; Africa" tvg-id="DiscoveryChannelMiddleEastAfrica.us@SD" tvg-country="US" group-title="海外·美国",Discovery Channel Middle East &amp; Africa
+http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Family Middle East" tvg-id="DiscoveryFamilyMiddleEast.us@SD" tvg-country="US" group-title="海外·美国",Discovery Family Middle East
+http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Kids Latin America" tvg-id="DiscoveryKidsLatinAmerica.us@Panregional" tvg-country="US" group-title="海外·美国",Discovery Kids Latin America
+http://181.224.200.5:2277/play/a00o/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Kids Latin America Chile" tvg-id="DiscoveryKidsLatinAmerica.us@Chile" tvg-country="US" group-title="海外·美国",Discovery Kids Latin America Chile
+http://38.224.231.176:8000/play/a01j/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Kids Latin America Colombia" tvg-id="DiscoveryKidsLatinAmerica.us@Colombia" tvg-country="US" group-title="海外·美国",Discovery Kids Latin America Colombia
+http://38.134.250.110:8000/play/a003/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Science Latin America" tvg-id="DiscoveryScienceLatinAmerica.us@SD" tvg-country="US" group-title="海外·美国",Discovery Science Latin America
+http://45.171.64.30:6060/play/a007/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Theater Latin America" tvg-id="DiscoveryTheaterLatinAmerica.us@SD" tvg-country="US" group-title="海外·美国",Discovery Theater Latin America
+http://181.224.200.5:2277/play/a0bj/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Turbo" tvg-id="DiscoveryTurbo.us@SD" tvg-country="US" group-title="海外·美国",Discovery Turbo
+http://41.205.93.154/ESPNNEWS/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Turbo Latin America" tvg-id="DiscoveryTurboLatinAmerica.us@Panregional" tvg-country="US" group-title="海外·美国",Discovery Turbo Latin America
+http://38.134.250.110:8000/play/a01y/index.m3u8
+#EXTINF:-1 tvg-name="Discovery World" tvg-id="DiscoveryWorld.us@LatinAmerica" tvg-country="US" group-title="海外·美国",Discovery World
+http://38.250.174.39:8199/play/a01i/index.m3u8
+#EXTINF:-1 tvg-name="History 2 Latin America" tvg-id="History2LatinAmerica.us@Panregional" tvg-country="US" group-title="海外·美国",History 2 Latin America
+http://138.121.15.230:9002/HISTORY-2/index.m3u8
+#EXTINF:-1 tvg-name="History Latin America" tvg-id="HistoryLatinAmerica.us@Panregional" tvg-country="US" group-title="海外·美国",History Latin America
+http://138.121.15.230:9002/HISTORY-CHANNEL/index.m3u8
+#EXTINF:-1 tvg-name="History Latin America South" tvg-id="HistoryLatinAmerica.us@South" tvg-country="US" group-title="海外·美国",History Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
+#EXTINF:-1 tvg-name="Investigation Discovery Europe" tvg-id="InvestigationDiscoveryEurope.us@SD" tvg-country="US" group-title="海外·美国",Investigation Discovery Europe
+http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
+#EXTINF:-1 tvg-name="Investigation Discovery Latin America" tvg-id="InvestigationDiscoveryLatinAmerica.us@Panregional" tvg-country="US" group-title="海外·美国",Investigation Discovery Latin America
+http://38.250.174.39:8199/play/a03f/index.m3u8
+#EXTINF:-1 tvg-name="Investigation Discovery Latin America South" tvg-id="InvestigationDiscoveryLatinAmerica.us@South" tvg-country="US" group-title="海外·美国",Investigation Discovery Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8
+#EXTINF:-1 tvg-name="National Geographic Latin America" tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-country="US" group-title="海外·美国",National Geographic Latin America
+http://190.93.224.42/NAT-GEO/index.m3u8
+#EXTINF:-1 tvg-name="Oxygen True Crime" tvg-id="OxygenTrueCrime.us@East" tvg-country="US" group-title="海外·美国",Oxygen True Crime
+http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8
+#EXTINF:-1 tvg-name="墨西哥National Geographic" tvg-id="NationalGeographic.mx@SD" tvg-country="MX" group-title="海外·墨西哥",墨西哥National Geographic
+http://138.121.15.230:9002/NAT-GEO/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Home &amp; Health Latin America South" tvg-id="DiscoveryHomeHealthLatinAmerica.mx@South" tvg-country="MX" group-title="海外·墨西哥",Discovery Home &amp; Health Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
+#EXTINF:-1 tvg-name="挪威Discovery Channel" tvg-id="DiscoveryChannel.no@SD" tvg-country="NO" group-title="海外·挪威",挪威Discovery Channel
+http://edge02.cdn.omxx.net/live/no/no/discovery/discovery_channel_hd/index.m3u8
+#EXTINF:-1 tvg-name="瑞典National Geographic" tvg-id="NationalGeographic.se@SD" tvg-country="SE" group-title="海外·瑞典",瑞典National Geographic
+http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8
+#EXTINF:-1 tvg-name="CNA Originals 亚洲纪实" tvg-country="SG" group-title="海外·新加坡",CNA Originals 亚洲纪实
+https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist480p.m3u8
+#EXTINF:-1 tvg-name="匈牙利Animal Planet" tvg-id="AnimalPlanet.hu@SD" tvg-country="HU" group-title="海外·匈牙利",匈牙利Animal Planet
+http://88.212.7.14/live/animal_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Discovery Channel" tvg-id="DiscoveryChannel.hu@SD" tvg-country="HU" group-title="海外·匈牙利",匈牙利Discovery Channel
+http://88.212.7.14/live/discovery_hungary/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利History" tvg-id="History.hu@SD" tvg-country="HU" group-title="海外·匈牙利",匈牙利History
+http://88.212.7.14/live/history_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利Investigation Discovery" tvg-id="InvestigationDiscovery.hu@SD" tvg-country="HU" group-title="海外·匈牙利",匈牙利Investigation Discovery
+http://88.212.7.14/live/id_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利National Geographic" tvg-id="NationalGeographic.hu@SD" tvg-country="HU" group-title="海外·匈牙利",匈牙利National Geographic
+http://88.212.7.14/live/ngc_hun/index.m3u8
+#EXTINF:-1 tvg-name="匈牙利National Geographic Wild" tvg-id="NationalGeographicWild.hu@SD" tvg-country="HU" group-title="海外·匈牙利",匈牙利National Geographic Wild
+http://88.212.7.14/live/ngw_hun/index.m3u8
+#EXTINF:-1 tvg-name="意大利Discovery Channel" tvg-id="DiscoveryChannel.it@HD" tvg-country="IT" group-title="海外·意大利",意大利Discovery Channel
+http://102.129.186.182:81/discovery/index.m3u8
+#EXTINF:-1 tvg-name="Sky Crime" tvg-id="SkyCrime.it@HD" tvg-country="IT" group-title="海外·意大利",Sky Crime
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8
+#EXTINF:-1 tvg-name="Sky Documentaries" tvg-id="SkyDocumentaries.it@SD" tvg-country="IT" group-title="海外·意大利",Sky Documentaries
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8
+#EXTINF:-1 tvg-name="Sky Investigation" tvg-id="SkyInvestigation.it@SD" tvg-country="IT" group-title="海外·意大利",Sky Investigation
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-investigation/index.m3u8
+#EXTINF:-1 tvg-name="印度Discovery Channel" tvg-id="DiscoveryChannel.in@HD" tvg-country="IN" group-title="海外·印度",印度Discovery Channel
+http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
+#EXTINF:-1 tvg-name="印度Discovery Science" tvg-id="DiscoveryScience.in@SD" tvg-country="IN" group-title="海外·印度",印度Discovery Science
+http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
+#EXTINF:-1 tvg-name="英国Animal Planet" tvg-id="AnimalPlanet.uk@SD" tvg-country="GB" group-title="海外·英国",英国Animal Planet
+http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
+#EXTINF:-1 tvg-name="英国Discovery Channel" tvg-id="DiscoveryChannel.uk@UK" tvg-country="GB" group-title="海外·英国",英国Discovery Channel
+http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
+#EXTINF:-1 tvg-name="Animal Planet Europe" tvg-id="AnimalPlanetEurope.uk@SD" tvg-country="GB" group-title="海外·英国",Animal Planet Europe
+http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
+#EXTINF:-1 tvg-name="Crime + Investigation CEE" tvg-id="CrimePlusInvestigationCEE.uk@SD" tvg-country="GB" group-title="海外·英国",Crime + Investigation CEE
+http://88.212.7.14/live/test_cai_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="National Geographic Middle East" tvg-id="NationalGeographicMiddleEast.uk@SD" tvg-country="GB" group-title="海外·英国",National Geographic Middle East
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
+#EXTINF:-1 tvg-name="National Geographic Wild Middle East" tvg-id="NationalGeographicWildMiddleEast.uk@SD" tvg-country="GB" group-title="海外·英国",National Geographic Wild Middle East
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
+#EXTINF:-1 tvg-name="HISTORY" tvg-country="INT" group-title="海外·国际",HISTORY
+http://37.27.111.214:8080/live/27/hls.m3u8
+#EXTINF:-1 tvg-name="爱历史" tvg-id="爱历史" tvg-logo="https://live.fanmingming.cn/tv/爱历史.png" tvg-country="CN" group-title="无明确地区",爱历史
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230100/index.m3u8
+#EXTINF:-1 tvg-name="贝爷求生" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/斗鱼.png" tvg-country="CN" group-title="无明确地区",贝爷求生
+http://www.goodiptv.club/douyu/9661369
+#EXTINF:-1 tvg-name="国视纪录" tvg-country="CN" group-title="无明确地区",国视纪录
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+#EXTINF:-1 tvg-name="精品记录" tvg-id="精品记录" tvg-logo="https://live.fanmingming.cn/tv/精品记录.png" tvg-country="CN" group-title="无明确地区",精品记录
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236276/index.m3u8
+#EXTINF:-1 tvg-name="漫游世界" tvg-country="CN" group-title="无明确地区",漫游世界
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228581/59463297.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="探索纪实" tvg-country="CN" group-title="无明确地区",探索纪实
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221231385/247557772.smil/index.m3u8?fmt=ts2hls

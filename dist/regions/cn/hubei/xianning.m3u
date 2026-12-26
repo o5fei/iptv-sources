@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="湖北崇阳综合" tvg-country="CN" group-title="综合",湖北崇阳综合
+http://61.184.176.248:10500/live/live.m3u8

@@ -1,0 +1,59 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="墨西哥FX" tvg-id="FX.mx@SD" tvg-country="MX" group-title="综合",墨西哥FX
+http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8
+#EXTINF:-1 tvg-name="Az Corazon" tvg-id="AzCorazon.mx@SD" tvg-country="MX" group-title="综合",Az Corazon
+http://200.115.120.1:8000/play/ca020/index.m3u8
+#EXTINF:-1 tvg-name="Azteca 7" tvg-id="Azteca7.mx@SD" tvg-country="MX" group-title="综合",Azteca 7
+http://187.245.231.226:8000/play/a0uz/index.m3u8
+#EXTINF:-1 tvg-name="Azteca Deportes Network" tvg-id="AztecaDeportesNetwork.mx@SD" tvg-country="MX" group-title="综合",Azteca Deportes Network
+http://186.33.57.100:8000/play/a1x4/index.m3u8
+#EXTINF:-1 tvg-name="Bandamax" tvg-id="Bandamax.mx@SD" tvg-country="MX" group-title="综合",Bandamax
+http://181.78.106.127:5000/play/ca064/index.m3u8
+#EXTINF:-1 tvg-name="Canal 5 XET-TDT" tvg-id="Canal5.mx@XETTDT" tvg-country="MX" group-title="综合",Canal 5 XET-TDT
+http://45.5.118.152:8000/play/a03i/index.m3u8
+#EXTINF:-1 tvg-name="De Pelicula Latin America" tvg-id="DePeliculaLatinAmerica.mx@SD" tvg-country="MX" group-title="综合",De Pelicula Latin America
+http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
+#EXTINF:-1 tvg-name="De Pelicula Plus" tvg-id="DePeliculaPlus.mx@SD" tvg-country="MX" group-title="综合",De Pelicula Plus
+http://200.115.120.1:8000/play/ca030/index.m3u8
+#EXTINF:-1 tvg-name="Distrito Comedia" tvg-id="DistritoComedia.mx@SD" tvg-country="MX" group-title="综合",Distrito Comedia
+http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8
+#EXTINF:-1 tvg-name="FOX" tvg-id="FOX.mx@HD" tvg-country="MX" group-title="综合",FOX
+http://186.33.57.100:8000/play/a1t9/index.m3u8
+#EXTINF:-1 tvg-name="FOX Central" tvg-id="FOXCentral.mx@CostaRica" tvg-country="MX" group-title="综合",FOX Central
+http://181.78.106.127:5000/play/a009/index.m3u8
+#EXTINF:-1 tvg-name="FOX Central ElSalvador" tvg-id="FOXCentral.mx@ElSalvador" tvg-country="MX" group-title="综合",FOX Central ElSalvador
+http://186.33.57.100:8000/play/a2po/index.m3u8
+#EXTINF:-1 tvg-name="FOX Central Guatemala" tvg-id="FOXCentral.mx@Guatemala" tvg-country="MX" group-title="综合",FOX Central Guatemala
+http://186.33.57.100:8000/play/a2on/index.m3u8
+#EXTINF:-1 tvg-name="FOX Central Nicaragua" tvg-id="FOXCentral.mx@Nicaragua" tvg-country="MX" group-title="综合",FOX Central Nicaragua
+http://186.33.57.100:8000/play/a2r5/index.m3u8
+#EXTINF:-1 tvg-name="FOX Central Pamana" tvg-id="FOXCentral.mx@Pamana" tvg-country="MX" group-title="综合",FOX Central Pamana
+http://186.33.57.100:8000/play/a2oo/index.m3u8
+#EXTINF:-1 tvg-name="Golden" tvg-id="Golden.mx@Panregional" tvg-country="MX" group-title="综合",Golden
+http://138.121.15.230:9002/GOLDEN/index.m3u8
+#EXTINF:-1 tvg-name="Golden Edge" tvg-id="GoldenEdge.mx@Panregional" tvg-country="MX" group-title="综合",Golden Edge
+http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8
+#EXTINF:-1 tvg-name="Golden Plus" tvg-id="GoldenPlus.mx@SD" tvg-country="MX" group-title="综合",Golden Plus
+http://45.5.118.152:8000/play/a03p/index.m3u8
+#EXTINF:-1 tvg-name="Las Estrellas Latin America" tvg-id="LasEstrellasLatinAmerica.mx@SD" tvg-country="MX" group-title="综合",Las Estrellas Latin America
+http://190.93.224.42/CANAL-LAS-ESTRELLAS/index.m3u8
+#EXTINF:-1 tvg-name="MC" tvg-id="MC.mx@SD" tvg-country="MX" group-title="综合",MC
+http://45.5.118.152:8000/play/a03r/index.m3u8
+#EXTINF:-1 tvg-name="Panico" tvg-id="Panico.mx@SD" tvg-country="MX" group-title="综合",Panico
+http://181.78.8.199:8000/play/a0bt/index.m3u8
+#EXTINF:-1 tvg-name="TeleHit" tvg-id="TeleHit.mx@SD" tvg-country="MX" group-title="综合",TeleHit
+http://200.115.120.1:8000/play/ca048/index.m3u8
+#EXTINF:-1 tvg-name="Tlnovelas Latin America" tvg-id="TlnovelasLatinAmerica.mx@SD" tvg-country="MX" group-title="综合",Tlnovelas Latin America
+http://138.121.15.230:9002/TELENOVELAS/index.m3u8
+#EXTINF:-1 tvg-name="Univision Latin America" tvg-id="UnivisionLatinAmerica.mx@Panregional" tvg-country="MX" group-title="综合",Univision Latin America
+http://138.121.15.230:9002/UNIVISION/index.m3u8
+#EXTINF:-1 tvg-name="Claro Sports" tvg-id="ClaroSports.mx@SD" tvg-country="MX" group-title="体育",Claro Sports
+http://45.171.64.30:6060/play/a00w/index.m3u8
+#EXTINF:-1 tvg-name="CineLatino" tvg-id="CineLatino.mx@SD" tvg-country="MX" group-title="影视剧场",CineLatino
+http://200.115.96.61:9090/play/a0i5/index.m3u8
+#EXTINF:-1 tvg-name="Claro Cinema" tvg-id="ClaroCinema.mx@SD" tvg-country="MX" group-title="影视剧场",Claro Cinema
+http://45.171.64.30:6060/play/a039/index.m3u8
+#EXTINF:-1 tvg-name="墨西哥National Geographic" tvg-id="NationalGeographic.mx@SD" tvg-country="MX" group-title="纪录",墨西哥National Geographic
+http://138.121.15.230:9002/NAT-GEO/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Home &amp; Health Latin America South" tvg-id="DiscoveryHomeHealthLatinAmerica.mx@South" tvg-country="MX" group-title="纪录",Discovery Home &amp; Health Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8

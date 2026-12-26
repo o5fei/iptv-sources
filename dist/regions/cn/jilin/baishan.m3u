@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="白山新闻综合" tvg-country="CN" group-title="综合",白山新闻综合
+https://stream2.jlntv.cn/baishan1/sd/live.m3u8
+#EXTINF:-1 tvg-name="吉林白山公共" tvg-country="CN" group-title="综合",吉林白山公共
+http://stream8.jlntv.cn/baishan2/playlist.m3u8
+#EXTINF:-1 tvg-name="吉林靖宇综合" tvg-country="CN" group-title="综合",吉林靖宇综合
+http://stream8.jlntv.cn/jytv/sd/live.m3u8
+#EXTINF:-1 tvg-name="吉林长白山电视台" tvg-country="CN" group-title="综合",吉林长白山电视台
+http://stream8.jlntv.cn/cbstv/sd/live.m3u8
+#EXTINF:-1 tvg-name="江源综合" tvg-country="CN" group-title="综合",江源综合
+http://stream10.jlntv.cn/jiangyuantv/sd/live.m3u8
+#EXTINF:-1 tvg-name="白山公共" tvg-id="白山公共" tvg-logo="https://tb.zbds.top/logo/白山公共.png" tvg-country="CN" group-title="纪录",白山公共
+http://stream8.jlntv.cn/baishan2/playlist.m3u8?zjild
+#EXTINF:-1 tvg-name="靖宇" tvg-id="靖宇" tvg-logo="https://tb.zbds.top/logo/靖宇.png" tvg-country="CN" group-title="纪录",靖宇
+http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild

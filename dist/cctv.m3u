@@ -1,49 +1,63 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="CCTV1" group-title="央视",CCTV1
+#EXTINF:-1 tvg-name="CCTV1" tvg-country="CN" group-title="央视",CCTV1
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228318/42329859.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV2" group-title="央视",CCTV2
+#EXTINF:-1 tvg-name="CCTV2" tvg-country="CN" group-title="央视",CCTV2
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228348/42329899.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV3" group-title="央视",CCTV3
+#EXTINF:-1 tvg-name="CCTV3" tvg-country="CN" group-title="央视",CCTV3
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232596/341734363.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV4" tvg-id="CCTV4Europe.cn" tvg-logo="https://i.imgur.com/kx8metk.png" group-title="央视",CCTV4
+#EXTINF:-1 tvg-name="CCTV4" tvg-country="CN" group-title="央视",CCTV4
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229749/114276458.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV5" group-title="央视",CCTV5
+#EXTINF:-1 tvg-name="CCTV5" tvg-country="CN" group-title="央视",CCTV5
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232648/341733164.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV5+" group-title="央视",CCTV5+
+#EXTINF:-1 tvg-name="CCTV5+" tvg-country="CN" group-title="央视",CCTV5+
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229684/42330389.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV6" group-title="央视",CCTV6
+#EXTINF:-1 tvg-name="CCTV6" tvg-country="CN" group-title="央视",CCTV6
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232599/341734307.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV7" group-title="央视",CCTV7
+#EXTINF:-1 tvg-name="CCTV7" tvg-country="CN" group-title="央视",CCTV7
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228330/42329865.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV8" tvg-id="CCTV8K" tvg-logo="https://cdn.jsdelivr.net/gh/Meroser/Media_Coll@main/TVlogo/CCTV/CCTV8K.png" group-title="央视",CCTV8
+#EXTINF:-1 tvg-name="CCTV8" tvg-country="CN" group-title="央视",CCTV8
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232645/341734473.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV9" group-title="央视",CCTV9
+#EXTINF:-1 tvg-name="CCTV9" tvg-country="CN" group-title="央视",CCTV9
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228342/42329996.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV10" group-title="央视",CCTV10
+#EXTINF:-1 tvg-name="CCTV10" tvg-country="CN" group-title="央视",CCTV10
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228327/42329895.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV11" group-title="央视",CCTV11
-http://222.223.41.27:8888/hls/11/index.m3u8
-#EXTINF:-1 tvg-name="CCTV12" group-title="央视",CCTV12
+#EXTINF:-1 tvg-name="CCTV11" tvg-country="CN" group-title="央视",CCTV11
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232449/312776616.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CCTV12" tvg-country="CN" group-title="央视",CCTV12
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228312/42329831.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV13" group-title="央视",CCTV13
+#EXTINF:-1 tvg-name="CCTV13" tvg-country="CN" group-title="央视",CCTV13
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221231193/224624642.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV14" group-title="央视",CCTV14
+#EXTINF:-1 tvg-name="CCTV14" tvg-country="CN" group-title="央视",CCTV14
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228335/42329999.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV15" group-title="央视",CCTV15
+#EXTINF:-1 tvg-name="CCTV15" tvg-country="CN" group-title="央视",CCTV15
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230658/42330389.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV16" group-title="央视",CCTV16
+#EXTINF:-1 tvg-name="CCTV16" tvg-country="CN" group-title="央视",CCTV16
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232705/382070497.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CCTV17" group-title="央视",CCTV17
+#EXTINF:-1 tvg-name="CCTV17" tvg-country="CN" group-title="央视",CCTV17
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229762/117317448.smil/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="CGTN纪录" tvg-id="CGTN纪录" group-title="央视",CGTN纪录
-https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
-#EXTINF:-1 tvg-name="CGTN记录" tvg-id="CGTN-记录" tvg-logo="https://live.fanmingming.cn/tv/CGTN记录.png" group-title="央视",CGTN记录
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236205/index.m3u8
-#EXTINF:-1 tvg-name="CGTN法语" tvg-id="CGTN法语" tvg-logo="https://live.fanmingming.cn/tv/CGTN法语.png" group-title="央视",CGTN法语
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236288/index.m3u8
-#EXTINF:-1 tvg-name="CGTN阿语" tvg-id="CGTN阿语" tvg-logo="https://live.fanmingming.cn/tv/CGTN阿语.png" group-title="央视",CGTN阿语
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236290/index.m3u8
-#EXTINF:-1 tvg-name="CGTN俄语" tvg-id="CGTN俄语" tvg-logo="https://live.fanmingming.cn/tv/CGTN俄语.png" group-title="央视",CGTN俄语
+#EXTINF:-1 tvg-name="CCTV-世界地理" tvg-id="世界地理" tvg-logo="https://live.fanmingming.cn/tv/世界地理.png" tvg-country="CN" group-title="央视",CCTV-世界地理
+http://dassby.qqff.top:99/live/世界地理/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-央视台球" tvg-id="央视台球" tvg-logo="https://live.fanmingming.cn/tv/央视台球.png" tvg-country="CN" group-title="央视",CCTV-央视台球
+http://dassby.qqff.top:99/live/央视台球/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-央视高网" tvg-id="央视高网" tvg-logo="https://live.fanmingming.cn/tv/央视高网.png" tvg-country="CN" group-title="央视",CCTV-央视高网
+http://dassby.qqff.top:99/live/高尔夫网球/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-女性时尚" tvg-id="女性时尚" tvg-logo="https://live.fanmingming.cn/tv/女性时尚.png" tvg-country="CN" group-title="央视",CCTV-女性时尚
+http://dassby.qqff.top:99/live/女性时尚/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-风云足球" tvg-id="风云足球" tvg-logo="https://live.fanmingming.cn/tv/风云足球.png" tvg-country="CN" group-title="央视",CCTV-风云足球
+http://dassby.qqff.top:99/live/风云足球/index.m3u8
+#EXTINF:-1 tvg-name="央视" tvg-country="CN" group-title="央视",央视
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229373/42330389.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CGTN" tvg-country="CN" group-title="央视",CGTN
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228416/44198373.smil/index.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="CGTN Spanish" tvg-id="CGTNSpanish.cn@SD" tvg-country="CN" group-title="央视",CGTN Spanish
+http://45.186.106.147:8880/play/a06f/index.m3u8
+#EXTINF:-1 tvg-name="CGTN俄语" tvg-id="CGTN俄语" tvg-logo="https://live.fanmingming.cn/tv/CGTN俄语.png" tvg-country="CN" group-title="央视",CGTN俄语
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236228/index.m3u8
-#EXTINF:-1 tvg-name="CGTN西语" tvg-id="CGTN西语" tvg-logo="https://live.fanmingming.cn/tv/CGTN西语.png" group-title="央视",CGTN西语
+#EXTINF:-1 tvg-name="CGTN法语" tvg-id="CGTN法语" tvg-logo="https://live.fanmingming.cn/tv/CGTN法语.png" tvg-country="CN" group-title="央视",CGTN法语
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236288/index.m3u8
+#EXTINF:-1 tvg-name="CGTN纪录" tvg-id="CGTN纪录" tvg-logo="https://live.fanmingming.cn/tv/CGTN记录.png" tvg-country="CN" group-title="央视",CGTN纪录
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236205/index.m3u8
+#EXTINF:-1 tvg-name="CGTN西语" tvg-id="CGTN西语" tvg-logo="https://live.fanmingming.cn/tv/CGTN西语.png" tvg-country="CN" group-title="央视",CGTN西语
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236235/index.m3u8
+#EXTINF:-1 tvg-name="CGTN阿语" tvg-id="CGTN阿语" tvg-logo="https://live.fanmingming.cn/tv/CGTN阿语.png" tvg-country="CN" group-title="央视",CGTN阿语
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236290/index.m3u8

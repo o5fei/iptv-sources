@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Paigham Television" tvg-id="PaighamTelevision.pk@SD" tvg-country="PK" group-title="海外·巴基斯坦",Paigham Television
+https://samitaorigin.tangotv.in/PAIGAMTV/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-name="PTV Home" tvg-id="PTVHome.pk@SD" tvg-country="PK" group-title="海外·巴基斯坦",PTV Home
+http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62

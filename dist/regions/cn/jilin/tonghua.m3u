@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="吉林通化县综合" tvg-country="CN" group-title="综合",吉林通化县综合
+http://stream5.jlntv.cn/thx/sd/live.m3u8
+#EXTINF:-1 tvg-name="集安综合" tvg-country="CN" group-title="综合",集安综合
+https://stream2.jlntv.cn/ja/sd/live.m3u8
+#EXTINF:-1 tvg-name="柳河综合" tvg-country="CN" group-title="综合",柳河综合
+http://stream5.jlntv.cn/lh/sd/live.m3u8
+#EXTINF:-1 tvg-name="梅河口综合" tvg-country="CN" group-title="综合",梅河口综合
+http://stream4.jlntv.cn/mhk/sd/live.m3u8
+#EXTINF:-1 tvg-name="辉南新闻" tvg-id="辉南新闻" tvg-logo="https://tb.zbds.top/logo/辉南新闻.png" tvg-country="CN" group-title="新闻",辉南新闻
+http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-name="通化新闻" tvg-country="CN" group-title="新闻",通化新闻
+https://stream2.jlntv.cn/tonghua1/sd/live.m3u8

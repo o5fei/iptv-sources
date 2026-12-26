@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="安阳新闻综合" tvg-country="CN" group-title="综合",安阳新闻综合
+http://zhpull.dxhmt.cn:80/anyang/7e3b40563af54e2f9f48e2c67c5d9fab/playlist.m3u8
+#EXTINF:-1 tvg-name="安阳科教" tvg-country="CN" group-title="科教",安阳科教
+http://zhpull.dxhmt.cn:80/anyang/24edb37167474b17948c6fbaf09890b8/playlist.m3u8

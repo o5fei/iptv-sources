@@ -1,23 +1,25 @@
 #!/usr/bin/env node
-// 对 items-zh.json 的 URL 做可用性探测（按主机分组调度 + 主机熔断）
+// 对 items.json 的 URL 做可用性探测（按主机分组调度 + 主机熔断）
 process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildHeaders, itemByUrl, hostOf as hOf, sleep as wait } from './lib/net.mjs';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-const items = JSON.parse(fs.readFileSync(path.join(ROOT, 'items-zh.json'), 'utf8'));
 const args = Object.fromEntries(process.argv.slice(2).map((a) => { const [k, v] = a.replace(/^--/, '').split('='); return [k, v ?? '1']; }));
+const items = JSON.parse(fs.readFileSync(path.join(ROOT, args.items || 'items.json'), 'utf8'));
+const ITEM = itemByUrl(items);
 const LIMIT = parseInt(args.limit || '0', 10);
 const GLOBAL = parseInt(args.concurrency || '300', 10);
 const HOST_LIMIT = parseInt(args.hostlimit || '8', 10);
 const TIMEOUT = parseInt(args.timeout || '8000', 10);
-const FAIL_STREAK = parseInt(args.failstreak || '25', 10);
+const FAIL_STREAK = parseInt(args.failstreak || '80', 10);
 const OUT = args.out || "check.json";
 
 const todo = LIMIT ? items.slice(0, LIMIT) : items;
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const hostOf = (u) => { try { return new URL(u).host; } catch { return '?'; } };
+const sleep = wait;
+const hostOf = hOf;
 
 // 按 host 分桶
 const byHost = new Map();
@@ -54,11 +56,7 @@ async function probe(it) {
     const r = await fetch(it.url, {
       redirect: 'follow',
       signal: ctrl.signal,
-      headers: {
-        Range: 'bytes=0-2047',
-        'User-Agent': 'Mozilla/5.0 (Linux; Android 6.0.1; MiTV4-ANSM0) ExoPlayerLib/2.18.1',
-        Accept: '*/*',
-      },
+      headers: buildHeaders(ITEM.get(it.url) || it, { Range: 'bytes=0-2047' }),
     });
     clearTimeout(timer);
     const ct = (r.headers.get('content-type') || '').toLowerCase();

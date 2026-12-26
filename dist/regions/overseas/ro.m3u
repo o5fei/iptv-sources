@@ -1,0 +1,95 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="罗马尼亚TLC" tvg-id="TLC.ro@SD" tvg-country="RO" group-title="综合",罗马尼亚TLC
+http://91.235.165.117:8001/play/a08f/index.m3u8
+#EXTINF:-1 tvg-name="罗马尼亚Warner TV" tvg-id="WarnerTV.ro@SD" tvg-country="RO" group-title="综合",罗马尼亚Warner TV
+http://91.235.165.117:8001/play/a08h/index.m3u8
+#EXTINF:-1 tvg-name="Acasa" tvg-id="Acasa.ro@SD" tvg-country="RO" group-title="综合",Acasa
+http://91.235.165.117:8002/play/a024/index.m3u8
+#EXTINF:-1 tvg-name="Acasa Gold" tvg-id="AcasaGold.ro@SD" tvg-country="RO" group-title="综合",Acasa Gold
+http://91.235.165.117:8002/play/a026/index.m3u8
+#EXTINF:-1 tvg-name="Antena Stars" tvg-id="AntenaStars.ro@SD" tvg-country="RO" group-title="综合",Antena Stars
+http://edge02.cdn.omxx.net/live/ro/ro/unit/antena_stars/index.m3u8
+#EXTINF:-1 tvg-name="Beauty ON" tvg-id="BeautyON.ro@SD" tvg-country="RO" group-title="综合",Beauty ON
+http://91.235.165.117:8002/play/bautyon_hd/index.m3u8
+#EXTINF:-1 tvg-name="Duck TV" tvg-id="DuckTV.ro@SD" tvg-country="RO" group-title="综合",Duck TV
+http://91.235.165.117:8002/play/a014/index.m3u8
+#EXTINF:-1 tvg-name="Exploris" tvg-id="Exploris.ro@SD" tvg-country="RO" group-title="综合",Exploris
+http://89.38.8.130:39419
+#EXTINF:-1 tvg-name="Favorit TV2" tvg-id="FavoritTV2.ro@SD" tvg-country="RO" group-title="综合",Favorit TV2
+http://91.235.165.117:8002/play/a00o/index.m3u8
+#EXTINF:-1 tvg-name="Hora TV" tvg-id="HoraTV.ro@SD" tvg-country="RO" group-title="综合",Hora TV
+http://91.235.165.117:8001/play/a02f/index.m3u8
+#EXTINF:-1 tvg-name="LightChannel" tvg-country="RO" group-title="综合",LightChannel
+http://streamer1.streamhost.org:1935/salive/GMIlcbgM/playlist.m3u8
+#EXTINF:-1 tvg-name="mditv" tvg-id="mditv.ro@SD" tvg-country="RO" group-title="综合",mditv
+http://91.235.165.117:8001/play/a01p/index.m3u8
+#EXTINF:-1 tvg-name="Mooz Dance" tvg-id="MoozDance.ro@HD" tvg-country="RO" group-title="综合",Mooz Dance
+http://91.235.165.117:8001/play/a07s/index.m3u8
+#EXTINF:-1 tvg-name="Mooz Hits" tvg-id="MoozHits.ro@SD" tvg-country="RO" group-title="综合",Mooz Hits
+http://91.235.165.117:8001/play/a06g/index.m3u8
+#EXTINF:-1 tvg-name="Mooz Ro!" tvg-id="MoozRo.ro@SD" tvg-country="RO" group-title="综合",Mooz Ro!
+http://91.235.165.117:8001/play/a06f/index.m3u8
+#EXTINF:-1 tvg-name="National TV2" tvg-id="NationalTV2.ro@SD" tvg-country="RO" group-title="综合",National TV2
+http://91.235.165.117:8002/play/a098/index.m3u8
+#EXTINF:-1 tvg-name="Prima TV" tvg-id="PrimaTV.ro@HD" tvg-country="RO" group-title="综合",Prima TV
+http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_tv/index.m3u8
+#EXTINF:-1 tvg-name="Pro Arena" tvg-id="ProArena.ro@HD" tvg-country="RO" group-title="综合",Pro Arena
+http://91.235.165.117:8001/play/a082/index.m3u8
+#EXTINF:-1 tvg-name="PRO TV" tvg-id="PROTV.ro@HD" tvg-country="RO" group-title="综合",PRO TV
+http://91.235.165.117:8001/play/a08s/index.m3u8
+#EXTINF:-1 tvg-name="TeleM Botosani" tvg-id="TeleMBotosani.ro@SD" tvg-country="RO" group-title="综合",TeleM Botosani
+http://89.137.197.15:8080/testing/pl5/playlist/ram/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Buzau" tvg-id="TVBuzau.ro@SD" tvg-country="RO" group-title="综合",TV Buzau
+http://78.96.33.89:8080
+#EXTINF:-1 tvg-name="TV SE" tvg-id="TVSE.ro@SD" tvg-country="RO" group-title="综合",TV SE
+http://91.235.165.117:8001/play/a00p/index.m3u8
+#EXTINF:-1 tvg-name="TVPlus Suceava" tvg-id="TVPlusSuceava.ro@SD" tvg-country="RO" group-title="综合",TVPlus Suceava
+http://85.186.22.140/testing/pl5/playlist/ram/playlist.m3u8
+#EXTINF:-1 tvg-name="TVR Iasi" tvg-id="TVRIasi.ro@SD" tvg-country="RO" group-title="综合",TVR Iasi
+http://82.208.141.70:8778/1.m3u8
+#EXTINF:-1 tvg-name="TVR International" tvg-id="TVRInternational.ro@SD" tvg-country="RO" group-title="综合",TVR International
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tvr_international/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="TVSat" tvg-id="TVSat.ro@SD" tvg-country="RO" group-title="综合",TVSat
+http://89.38.8.130:39443
+#EXTINF:-1 tvg-name="UTV" tvg-id="UTV.ro@SD" tvg-country="RO" group-title="综合",UTV
+http://85.122.151.4:2323
+#EXTINF:-1 tvg-name="Antena 3 CNN" tvg-id="Antena3CNN.ro@SD" tvg-country="RO" group-title="新闻",Antena 3 CNN
+http://edge02.cdn.omxx.net/live/ro/ro/unit/antena_3/index.m3u8
+#EXTINF:-1 tvg-name="Digi Sport 1" tvg-id="DigiSport1.ro@HD" tvg-country="RO" group-title="体育",Digi Sport 1
+http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_1_hd/index.m3u8
+#EXTINF:-1 tvg-name="Digi Sport 2" tvg-id="DigiSport2.ro@HD" tvg-country="RO" group-title="体育",Digi Sport 2
+http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_2_hd/index.m3u8
+#EXTINF:-1 tvg-name="Digi Sport 3" tvg-id="DigiSport3.ro@SD" tvg-country="RO" group-title="体育",Digi Sport 3
+http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8
+#EXTINF:-1 tvg-name="Digi Sport 4" tvg-id="DigiSport4.ro@SD" tvg-country="RO" group-title="体育",Digi Sport 4
+http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8
+#EXTINF:-1 tvg-name="Prima Sport 1" tvg-id="PrimaSport1.ro@SD" tvg-country="RO" group-title="体育",Prima Sport 1
+http://91.235.165.117:8001/play/a07x/index.m3u8
+#EXTINF:-1 tvg-name="Prima Sport 2" tvg-id="PrimaSport2.ro@SD" tvg-country="RO" group-title="体育",Prima Sport 2
+http://91.235.165.117:8001/play/a07y/index.m3u8
+#EXTINF:-1 tvg-name="Prima Sport 3" tvg-id="PrimaSport3.ro@SD" tvg-country="RO" group-title="体育",Prima Sport 3
+http://91.235.165.117:8001/play/a07z/index.m3u8
+#EXTINF:-1 tvg-name="Prima Sport 4" tvg-id="PrimaSport4.ro@SD" tvg-country="RO" group-title="体育",Prima Sport 4
+http://91.235.165.117:8001/play/a080/index.m3u8
+#EXTINF:-1 tvg-name="Prima Sport 5" tvg-id="PrimaSport5.ro@HD" tvg-country="RO" group-title="体育",Prima Sport 5
+http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8
+#EXTINF:-1 tvg-name="Sport Extra" tvg-id="SportExtra.ro@SD" tvg-country="RO" group-title="体育",Sport Extra
+http://91.235.165.117:8001/play/a087/index.m3u8
+#EXTINF:-1 tvg-name="Pro Cinema" tvg-id="ProCinema.ro@SD" tvg-country="RO" group-title="影视剧场",Pro Cinema
+http://edge02.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8
+#EXTINF:-1 tvg-name="Viasat Kino" tvg-id="ViasatKino.ro@SD" tvg-country="RO" group-title="影视剧场",Viasat Kino
+http://91.235.165.117:8001/play/a055/index.m3u8
+#EXTINF:-1 tvg-name="罗马尼亚History" tvg-id="History.ro@SD" tvg-country="RO" group-title="纪录",罗马尼亚History
+http://91.235.165.117:8001/play/a08t/index.m3u8
+#EXTINF:-1 tvg-name="罗马尼亚Nick Jr." tvg-id="NickJr.ro@SD" tvg-country="RO" group-title="少儿",罗马尼亚Nick Jr.
+http://91.235.165.117:8001/play/a038/index.m3u8
+#EXTINF:-1 tvg-name="罗马尼亚Nickelodeon" tvg-id="Nickelodeon.ro@SD" tvg-country="RO" group-title="少儿",罗马尼亚Nickelodeon
+http://91.235.165.117:8001/play/a05z/index.m3u8
+#EXTINF:-1 tvg-name="罗马尼亚Nicktoons" tvg-id="Nicktoons.ro@SD" tvg-country="RO" group-title="少儿",罗马尼亚Nicktoons
+http://91.235.165.117:8001/play/a061/index.m3u8
+#EXTINF:-1 tvg-name="H!t Music Channel" tvg-id="HtMusicChannel.ro@SD" tvg-country="RO" group-title="音乐",H!t Music Channel
+http://91.235.165.117:8001/play/a01e/index.m3u8
+#EXTINF:-1 tvg-name="Music Channel" tvg-id="MusicChannel.ro@SD" tvg-country="RO" group-title="音乐",Music Channel
+http://91.235.165.117:8001/play/a01u/index.m3u8
+#EXTINF:-1 tvg-name="Travel Mix" tvg-id="TravelMix4K.ro@SD" tvg-country="RO" group-title="生活",Travel Mix
+http://91.235.165.117:8001/play/a08c/index.m3u8

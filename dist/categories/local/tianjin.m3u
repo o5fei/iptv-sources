@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="滨海新闻综合" tvg-id="滨海新闻综合" tvg-logo="https://www.xn--rgv465a.top/tvlogo/滨海新闻综合.png" tvg-country="CN" group-title="地方台·天津",滨海新闻综合
+http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8
+#EXTINF:-1 tvg-name="津南一套" tvg-country="CN" group-title="地方台·天津",津南一套
+http://play.jinnantv.top/live/JNTV1.m3u8

@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="奎屯汉语综合" tvg-country="CN" group-title="综合",奎屯汉语综合
+http://218.84.12.186:8001/hls/main/playlist.m3u8

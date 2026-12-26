@@ -1,0 +1,103 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="13 Ulica" tvg-id="13Ulica.pl@SD" tvg-country="PL" group-title="海外·波兰",13 Ulica
+http://edge02.cdn.omxx.net/live/pl/pl/unit/13_ulica_hd/index.m3u8
+#EXTINF:-1 tvg-name="波兰Fox" tvg-id="Fox.pl@SD" tvg-country="PL" group-title="海外·波兰",波兰Fox
+http://edge02.cdn.omxx.net/live/pl/pl/fox/fox_hd/index.m3u8
+#EXTINF:-1 tvg-name="波兰TV Kujawy" tvg-country="PL" group-title="海外·波兰",波兰TV Kujawy
+http://stream.tvkujawy.pl:8080/live/broadcast.m3u8
+#EXTINF:-1 tvg-name="波兰TVN" tvg-id="TVN.pl@SD" tvg-country="PL" group-title="海外·波兰",波兰TVN
+http://91.226.96.110:5555/tvn/index.m3u8
+#EXTINF:-1 tvg-name="AXN Black Poland Ⓢ" tvg-id="AXNBlack.us" tvg-logo="https://i.imgur.com/Peo1QiZ.png" tvg-country="PL" group-title="海外·波兰",AXN Black Poland Ⓢ
+http://185.227.34.179:8080/axn-black/index.m3u8
+#EXTINF:-1 tvg-name="AXN White Poland Ⓢ" tvg-id="AXNWhite.us" tvg-logo="https://i.imgur.com/47IKxmt.png" tvg-country="PL" group-title="海外·波兰",AXN White Poland Ⓢ
+http://185.227.34.179:8080/axn-white/index.m3u8
+#EXTINF:-1 tvg-name="Da Vinci" tvg-id="DaVinci.pl@SD" tvg-country="PL" group-title="海外·波兰",Da Vinci
+http://edge02.cdn.omxx.net/live/pl/pl/unit/da_vinci_learning/index.m3u8
+#EXTINF:-1 tvg-name="Eska Rock TV" tvg-id="EskaRockTV.pl@SD" tvg-country="PL" group-title="海外·波兰",Eska Rock TV
+http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_rock_tv/index.m3u8
+#EXTINF:-1 tvg-name="Eska TV" tvg-id="EskaTV.pl@SD" tvg-country="PL" group-title="海外·波兰",Eska TV
+http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv/index.m3u8
+#EXTINF:-1 tvg-name="Eska TV Extra" tvg-id="EskaTVExtra.pl@SD" tvg-country="PL" group-title="海外·波兰",Eska TV Extra
+http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv_extra/index.m3u8
+#EXTINF:-1 tvg-name="Polonia 1" tvg-id="Polonia1.pl@SD" tvg-country="PL" group-title="海外·波兰",Polonia 1
+http://edge02.cdn.omxx.net/live/pl/pl/unit/polonia_1/index.m3u8
+#EXTINF:-1 tvg-name="Polsat JimJam" tvg-id="PolsatJimJam.pl@SD" tvg-country="PL" group-title="海外·波兰",Polsat JimJam
+http://edge02.cdn.omxx.net/live/pl/pl/unit/polsat_jim_jam/index.m3u8
+#EXTINF:-1 tvg-name="Polsat JimJam Ⓢ" tvg-id="PolsatJimJam.pl" tvg-logo="https://i.imgur.com/GjppUlg.png" tvg-country="PL" group-title="海外·波兰",Polsat JimJam Ⓢ
+http://185.227.34.179:8080/jimjam/index.m3u8
+#EXTINF:-1 tvg-name="TTV" tvg-id="TTV.pl@SD" tvg-country="PL" group-title="海外·波兰",TTV
+http://91.226.96.110:5555/TTV/index.m3u8
+#EXTINF:-1 tvg-name="TV Torun" tvg-id="TVTorun.pl" tvg-logo="https://i.imgur.com/ZJ0yDWI.png" tvg-country="PL" group-title="海外·波兰",TV Torun
+http://217.173.176.107:1935/live/tvk.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="TVN 7" tvg-id="TVN7.pl@SD" tvg-country="PL" group-title="海外·波兰",TVN 7
+http://91.226.96.110:5555/tvn7/index.m3u8
+#EXTINF:-1 tvg-name="TVN Fabula" tvg-id="TVNFabula.pl@SD" tvg-country="PL" group-title="海外·波兰",TVN Fabula
+http://91.226.96.110:5555/tvnfabula/index.m3u8
+#EXTINF:-1 tvg-name="TVN Style" tvg-id="TVNStyle.pl@SD" tvg-country="PL" group-title="海外·波兰",TVN Style
+http://91.226.96.110:5555/tvnstyle/index.m3u8
+#EXTINF:-1 tvg-name="TVN Turbo" tvg-id="TVNTurbo.pl@SD" tvg-country="PL" group-title="海外·波兰",TVN Turbo
+http://91.226.96.110:5555/tvnturbo/index.m3u8
+#EXTINF:-1 tvg-name="TVN24" tvg-id="TVN24.pl@SD" tvg-country="PL" group-title="海外·波兰",TVN24
+http://91.226.96.110:5555/tvn24/index.m3u8
+#EXTINF:-1 tvg-name="TVP Rozrywka Ⓢ" tvg-id="TVPRozrywka.pl" tvg-logo="https://i.imgur.com/05Vx5px.png" tvg-country="PL" group-title="海外·波兰",TVP Rozrywka Ⓢ
+http://185.227.34.179:8080/tvp-rozrywka/index.m3u8
+#EXTINF:-1 tvg-name="TVP1" tvg-id="TVP1.pl@SD" tvg-country="PL" group-title="海外·波兰",TVP1
+http://91.226.96.110:5555/tvp1/index.m3u8
+#EXTINF:-1 tvg-name="TVP Sport" tvg-id="TVPSport.pl@SD" tvg-country="PL" group-title="海外·波兰",TVP Sport
+http://91.226.96.110:5555/tvpsport/index.m3u8
+#EXTINF:-1 tvg-name="波兰HBO 2" tvg-id="HBO2.pl" tvg-logo="https://i.imgur.com/2e3muOJ.png" tvg-country="PL" group-title="海外·波兰",波兰HBO 2
+http://185.227.34.179:8080/hbo-2-hd/index.m3u8
+#EXTINF:-1 tvg-name="波兰HBO 3" tvg-id="HBO3.pl" tvg-logo="https://i.imgur.com/3QIHh2V.png" tvg-country="PL" group-title="海外·波兰",波兰HBO 3
+http://185.227.34.179:8080/hbo-3-hd/index.m3u8
+#EXTINF:-1 tvg-name="波兰Paramount Network" tvg-id="ParamountNetwork.pl@SD" tvg-country="PL" group-title="海外·波兰",波兰Paramount Network
+http://edge02.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Action" tvg-id="FILMBOXPlusAction.pl@HD" tvg-country="PL" group-title="海外·波兰",FILMBOX+ Action
+http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_action/index.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Comedy" tvg-id="FILMBOXPlusComedy.pl@Poland" tvg-country="PL" group-title="海外·波兰",FILMBOX+ Comedy
+http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_family/index.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Comedy Czechia" tvg-id="FILMBOXPlusComedy.pl@Czechia" tvg-country="PL" group-title="海外·波兰",FILMBOX+ Comedy Czechia
+http://88.212.15.50/live/test_filmbox_family_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Comedy Magyar" tvg-id="FILMBOXPlusComedy.pl@Magyar" tvg-country="PL" group-title="海外·波兰",FILMBOX+ Comedy Magyar
+http://88.212.15.50/live/test_filmbox_family_hun_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Emotion" tvg-id="FILMBOXPlusEmotion.pl@Poland" tvg-country="PL" group-title="海外·波兰",FILMBOX+ Emotion
+http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_extra/index.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Emotion Bulgaria" tvg-id="FILMBOXPlusEmotion.pl@Bulgaria" tvg-country="PL" group-title="海外·波兰",FILMBOX+ Emotion Bulgaria
+http://213.91.179.28:8000/play/a04r
+#EXTINF:-1 tvg-name="FILMBOX+ Emotion Czechia" tvg-id="FILMBOXPlusEmotion.pl@Czechia" tvg-country="PL" group-title="海外·波兰",FILMBOX+ Emotion Czechia
+http://88.212.15.50/live/test_film_boxextra_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Emotion Hungary" tvg-id="FILMBOXPlusEmotion.pl@Hungary" tvg-country="PL" group-title="海外·波兰",FILMBOX+ Emotion Hungary
+http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Hits" tvg-id="FILMBOXPlusHits.pl@Poland" tvg-country="PL" group-title="海外·波兰",FILMBOX+ Hits
+http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_premium_hd/index.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Hits Czechia" tvg-id="FILMBOXPlusHits.pl@Czechia" tvg-country="PL" group-title="海外·波兰",FILMBOX+ Hits Czechia
+http://88.212.15.50/live/test_film_boxpremium_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Hits Hungary" tvg-id="FILMBOXPlusHits.pl@Hungary" tvg-country="PL" group-title="海外·波兰",FILMBOX+ Hits Hungary
+http://88.212.7.14/live/fb_premium_hungary/index.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Love &amp; Crime" tvg-id="FILMBOXPlusLoveCrime.pl@Czechia" tvg-country="PL" group-title="海外·波兰",FILMBOX+ Love &amp; Crime
+http://88.212.15.50/live/test_filmbox_plus_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ Love &amp; Crime Bulgaria" tvg-id="FILMBOXPlusLoveCrime.pl@Bulgaria" tvg-country="PL" group-title="海外·波兰",FILMBOX+ Love &amp; Crime Bulgaria
+http://213.91.179.28:8000/play/a066
+#EXTINF:-1 tvg-name="FILMBOX+ Love &amp; Crime Magyar" tvg-id="FILMBOXPlusLoveCrime.pl@Magyar" tvg-country="PL" group-title="海外·波兰",FILMBOX+ Love &amp; Crime Magyar
+http://88.212.7.14/live/test_filmbox_plus_hun_atk_1200/playlist.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ One" tvg-id="FILMBOXPlusOne.pl@Poland" tvg-country="PL" group-title="海外·波兰",FILMBOX+ One
+http://edge02.cdn.omxx.net/live/pl/pl/unit/kino_tv_fhd/index.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ One Bulgaria" tvg-id="FILMBOXPlusOne.pl@Bulgaria" tvg-country="PL" group-title="海外·波兰",FILMBOX+ One Bulgaria
+http://213.91.179.28:8000/play/a06i
+#EXTINF:-1 tvg-name="FILMBOX+ One Czechia" tvg-id="FILMBOXPlusOne.pl@Czechia" tvg-country="PL" group-title="海外·波兰",FILMBOX+ One Czechia
+http://88.212.15.50/live/test_filmbox/playlist.m3u8
+#EXTINF:-1 tvg-name="FILMBOX+ One Magyar" tvg-id="FILMBOXPlusOne.pl@Magyar" tvg-country="PL" group-title="海外·波兰",FILMBOX+ One Magyar
+http://88.212.7.14/live/filmbox_hungary/index.m3u8
+#EXTINF:-1 tvg-name="Crime + Investigation Polsat" tvg-id="CrimePlusInvestigationPolsat.pl@SD" tvg-country="PL" group-title="海外·波兰",Crime + Investigation Polsat
+http://185.227.34.179:8080/ci_polsat_hd/index.m3u8
+#EXTINF:-1 tvg-name="Polsat Viasat History" tvg-id="PolsatViasatHistory.pl" tvg-logo="https://i.imgur.com/X16UGUf.png" tvg-country="PL" group-title="海外·波兰",Polsat Viasat History
+http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8
+#EXTINF:-1 tvg-name="波兰Disney Channel" tvg-id="DisneyChannel.pl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="PL" group-title="海外·波兰",波兰Disney Channel
+http://185.227.34.179:8080/disney-channel-hd/index.m3u8
+#EXTINF:-1 tvg-name="波兰Nickelodeon" tvg-id="Nickelodeon.pl@SD" tvg-country="PL" group-title="海外·波兰",波兰Nickelodeon
+http://edge02.cdn.omxx.net/live/pl/pl/nickelodeon/nickelodeon/index.m3u8
+#EXTINF:-1 tvg-name="Disney XD Ⓢ" tvg-id="DisneyXD.pl" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg" tvg-country="PL" group-title="海外·波兰",Disney XD Ⓢ
+http://185.227.34.179:8080/disney-xd/index.m3u8
+#EXTINF:-1 tvg-name="Disco Polo Music" tvg-id="DiscoPoloMusic.pl" tvg-logo="https://i.imgur.com/ZZbuTv7.png" tvg-country="PL" group-title="海外·波兰",Disco Polo Music
+http://185.227.34.179:8080/disco-polo-music/index.m3u8
+#EXTINF:-1 tvg-name="Music TV PL" tvg-id="MusicTVPL.pl@SD" tvg-country="PL" group-title="海外·波兰",Music TV PL
+http://edge02.cdn.omxx.net/live/pl/pl/unit/nuta_tv/index.m3u8
